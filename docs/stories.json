@@ -1,11 +1,912 @@
 {
-  "updated": "2026-11-29T20:34+00:00",
+  "updated": "2026-11-30T08:27+00:00",
   "errors": [
-    "Markets: HTTPError",
-    "Politics: HTTPError",
     "Economy: HTTPError"
   ],
   "stories": [
+    {
+      "title": "Asian markets extend gains as tech firms build on recovery",
+      "url": "https://www.philstar.com/business/2026/11/30/2573679/asian-markets-extend-gains-tech-firms-build-recovery",
+      "source": "philstar.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Jindal Drilling shares surge 17 % after ONGC awards 2 rig contracts ; experts see further upside | Key levels to watch",
+      "url": "https://www.livemint.com/market/stock-market-news/jindal-drilling-shares-surge-17-after-ongc-awards-2-rig-contracts-experts-see-further-upside-key-levels-to-watch-11796015621915.html",
+      "source": "livemint.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Should you buy Tata Steel , APL Apollo Tubes shares ? Stocks jump ahead of important board meeting amid SEBI review news",
+      "url": "https://www.livemint.com/market/stock-market-news/should-you-buy-tata-steel-apl-apollo-tubes-shares-stocks-jump-ahead-of-important-board-meeting-amid-sebi-review-news-11796013214382.html",
+      "source": "livemint.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Stock Market Today : How Did Sensex Jump Nearly 700 Points and Nifty Open Near 25 , 800 ? 5 Key Factors Driving the Rally",
+      "url": "https://www.jagranjosh.com/general-knowledge/stock-market-today-how-did-sensex-jump-nearly-700-points-and-nifty-open-near-25800-5-key-factors-driving-the-rally-1820014281-1",
+      "source": "jagranjosh.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Lean hogs edge up as pork cutout rises - CME",
+      "url": "https://www.thepigsite.com/news/2026/11/cattle-futures-turn-higher-on-light-trade-and-equity-strength-cme",
+      "source": "thepigsite.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "SP Group asks Tata Sons for ₹25 , 000 - crore buyback to allow stake sale | Inside Shapoor Mistry Nov 23 letter",
+      "url": "https://www.livemint.com/companies/sp-group-asks-tata-sons-for-25-000-crore-buyback-to-allow-stake-sale-inside-shapoor-mistry-s-nov-23-letter-11796010917506.html",
+      "source": "livemint.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Trump helped bring Nvidia CEO back . But Washington is making its business more complicated",
+      "url": "https://investinglive.com/news/trump-helped-bring-nvidia-s-ceo-back-but-washington-is-making-its-business-more-complicated",
+      "source": "investinglive.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Modi childhood friend wins 19 - year land battle : How a meeting with the PM changed the course of the dispute",
+      "url": "https://www.livemint.com/news/india/modis-childhood-friend-wins-19-year-land-battle-how-a-meeting-with-the-pm-changed-the-course-of-the-dispute-11796013406910.html",
+      "source": "livemint.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "ITC Hotels shares jump 7 % as BAT eyes full exit via ₹2 , 288 - cr block deal ; stock up 28 % in 6 months ; Buy , sell or hold ?",
+      "url": "https://www.livemint.com/market/itc-hotels-shares-jump-7-as-bat-eyes-full-exit-via-rs-2-288-cr-block-deal-stock-up-28-in-6-months-buy-sell-or-hold-11796011495374.html",
+      "source": "livemint.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Instead of trying to predict market - cap shifts , stick to diversified portfolios",
+      "url": "https://www.livemint.com/money/personal-finance/sankaran-naren-rajeev-thakkar-equity-market-outlook-mint-money-festival-2026-11795975837839.html",
+      "source": "livemint.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Best Free Gold IRA Kits Rankings Released 2026 in New Industry Report",
+      "url": "http://www.theusnews.com/news/279474208/best-free-gold-ira-kits-rankings-released-2026-in-new-industry-report",
+      "source": "theusnews.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Markets extend gains as technology firms build on recovery",
+      "url": "https://www.euronews.com/2026/11/30/markets-extend-gains-as-technology-firms-build-on-recovery",
+      "source": "euronews.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Anthropic Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang . Is That Reason Alone to Buy the Stock ?",
+      "url": "https://www.aol.com/articles/anthropic-unique-corporate-governance-structure-052002000.html",
+      "source": "aol.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Follow the Smart Money : This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
+      "url": "https://www.aol.com/articles/smart-money-top-tech-billionaire-055002000.html",
+      "source": "aol.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "For the first time , Tukaram Mundhe suspends an FDA officer for failing to act on Goras Bhandar inspection reports",
+      "url": "https://www.livemint.com/news/india/for-the-first-time-tukaram-mundhe-suspends-an-fda-officer-for-failing-to-act-on-goras-bhandar-inspection-reports-11796017535278.html",
+      "source": "livemint.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Three forces dragging global markets into the red",
+      "url": "https://www.aol.com/articles/three-forces-dragging-global-markets-060000000.html",
+      "source": "aol.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Gaza Grifters™ , Inc . announces new initiative :  Please send more money !",
+      "url": "https://www.israelnationalnews.com/news/437429",
+      "source": "israelnationalnews.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities , Expanded AI Tools , Wider Payment Reach and a Broader Creator Ecosystem",
+      "url": "http://www.hongkongherald.com/news/279474234/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem",
+      "source": "hongkongherald.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Odisha Governor calls for preserving state maritime heritage for future generations",
+      "url": "http://www.southeastasiapost.com/news/279473912/odisha-governor-calls-for-preserving-state-maritime-heritage-for-future-generations",
+      "source": "southeastasiapost.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Tesla Makes an Unsafe Pitch to Senior Drivers Clinging to Car Keys",
+      "url": "https://www.claimsjournal.com/news/national/2026/11/30/341487.htm",
+      "source": "claimsjournal.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Bethesda Says Nobody Forcing Anybody to Build Anything They Dont Want to Amid Focus on Major Franchises Like Fallout",
+      "url": "https://www.ign.com/articles/bethesda-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-amid-focus-on-major-franchises-like-fallout",
+      "source": "ign.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Nvidia stock is dancing around $150 . What should investors make of it ?",
+      "url": "https://investinglive.com/stocks/nvidia-stock-is-dancing-around-150-what-should-investors-make-of-it",
+      "source": "investinglive.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "NiobiumX Prepares To Fly an Airborne Survey at Shipshaw After Closing $3 . 25 Million in Flow - Through Financing , Amid Growing Research Interest in Superconducting Niobium for AI Chips",
+      "url": "http://www.theusnews.com/news/279474138/niobiumx-prepares-to-fly-an-airborne-survey-at-shipshaw-after-closing-325-million-in-flow-through-financing-amid-growing-research-interest-in-superconducting-niobium-for-ai-chips",
+      "source": "theusnews.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Morning Bid : Mr Huang goes to Washington",
+      "url": "https://www.aol.com/articles/morning-bid-mr-huang-goes-053106000.html",
+      "source": "aol.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Kuwait Business : GCC companies net record profits of $78 . 3bn in Q3 : Kamco Invest",
+      "url": "https://www.gdnonline.com:443/Details/1414394/GCC-companies-net-record-profits-of-$783bn-in-Q3-Kamco-Invest",
+      "source": "gdnonline.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Top Lynn News stories over last week include Esquires coffee shop opens in King Lynn , concerns over Walpole Highway school merger and Pilates studio Luco Wellness expands",
+      "url": "https://www.lynnnews.co.uk/news/top-headlines-coffee-shop-opens-in-town-centre-parents-sc-9493256",
+      "source": "lynnnews.co.uk",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "ZentrumHub Acquires Techspian",
+      "url": "https://www.business-standard.com/content/press-releases-ani/zentrumhub-acquires-techspian-126113000314_1.html",
+      "source": "business-standard.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Coal India enters the race for Actis - owned BluPine Energy in $1 . 8 billion deal",
+      "url": "https://www.livemint.com/companies/news/coal-india-blupine-energy-actis-blackstone-renewable-energy-acquisitions-solar-power-battery-energy-storage-11796009928427.html",
+      "source": "livemint.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Day after Kakoli Ghosh issues whip to Abhishek Banerjee , Mahua Moitra questions Om Birla over Lok Sabha proceedings",
+      "url": "https://www.moneycontrol.com/news/india/day-after-kakoli-ghosh-issues-whip-to-abhishek-banerjee-mahua-moitra-questions-om-birla-over-lok-sabha-proceedings-14091600.html",
+      "source": "moneycontrol.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Spain conservative party wins , but will need far - right to govern",
+      "url": "https://www.wyomingpublicmedia.org/2026-11-29/spains-conservative-party-wins-but-will-need-far-right-to-govern",
+      "source": "wyomingpublicmedia.org",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Manickam Tagore warns delimitation could weaken TN political voice , calls RSS agenda supporters  Ettappan of 21st century",
+      "url": "http://www.britainnews.net/news/279474014/manickam-tagore-warns-delimitation-could-weaken-tn-political-voice-calls-rss-agenda-supporters-ettappans-of-21st-century",
+      "source": "britainnews.net",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Trump administration faces lawsuit over changes to George Washington slavery exhibit",
+      "url": "https://www.canadianlawyermag.com/news/international/trump-administration-faces-lawsuit-over-changes-to-george-washington-slavery-exhibit/394982",
+      "source": "canadianlawyermag.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Spain conservative party wins , but will need far - right to govern",
+      "url": "https://www.wbaa.org/npr-news/2026-11-29/spains-conservative-party-wins-but-will-need-far-right-to-govern",
+      "source": "wbaa.org",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Arjun Ram Meghwal tables Delimitation ( Second ) Bill in Lok Sabha , introduces 132nd Constitution Amendment Bill",
+      "url": "http://www.bignewsnetwork.com/news/279474298/arjun-ram-meghwal-tables-delimitation-second-bill-in-lok-sabha-introduces-132nd-constitution-amendment-bill",
+      "source": "bignewsnetwork.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Taiwan Local Elections Reshape Political Landscape Ahead of 2028 : 5 Takeaways",
+      "url": "https://www.theepochtimes.com/china/taiwans-local-elections-reshape-political-landscape-ahead-of-2028-5-takeaways-6130680",
+      "source": "theepochtimes.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Van Hollen Claims Support In Bid To Replace Schumer",
+      "url": "https://klvi.iheart.com/content/2026-11-30-van-hollen-claims-support-in-bid-to-replace-schumer",
+      "source": "klvi.iheart.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Mayor keen to work with new MPs",
+      "url": "https://www.krock.com.au/local-news/mayor-keen-to-work-with-new-mps",
+      "source": "krock.com.au",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Delimitation Bill : 50 % Seat Hike , SC / ST Quotas and the 2011 Census Row",
+      "url": "https://www.asianage.com/nation/current-affairs/delimitation-bill-50-seat-hike-scst-quotas-and-the-2011-census-row-2009281",
+      "source": "asianage.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Spain conservative party wins , but will need far - right to govern",
+      "url": "https://www.kpcw.org/npr-news/2026-11-29/spains-conservative-party-wins-but-will-need-far-right-to-govern",
+      "source": "kpcw.org",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Election rivals hone in on potential One Nation seats",
+      "url": "https://www.muswellbrookchronicle.com.au/story/9400484/election-rivals-hone-in-on-potential-one-nation-seats",
+      "source": "muswellbrookchronicle.com.au",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Constitution 132nd Amendment Bill 2026 GK Quiz : How Well Do You Know Parliament Delimitation Bill & Quota ?",
+      "url": "https://www.jagranjosh.com/general-knowledge/constitution-132nd-amendment-bill-delimitation-womens-quota-gk-quiz-1820014279-1",
+      "source": "jagranjosh.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "NKorea Kim to visit China , amid Trump speculation",
+      "url": "https://www.centralwesterndaily.com.au/story/9400655/nkoreas-kim-to-visit-china-amid-trump-speculation",
+      "source": "centralwesterndaily.com.au",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Bank holidays in December : SBI , HDFC , ICICI branches to be closed on 17 days this month ; Check full RBI calendar here",
+      "url": "https://www.livemint.com/money/bank-holidays-in-december-2026-sbi-hdfc-icici-yes-branch-closed-17-days-month-check-full-rbi-calendar-christmas-namsoong-11796014254112.html",
+      "source": "livemint.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Kim Jong Un to Visit China at Xi Jinping Invitation : State Media",
+      "url": "https://www.theepochtimes.com/china/north-korean-leader-to-visit-china-at-chinese-leader-xis-invitation-state-media-says-6130756",
+      "source": "theepochtimes.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Small businesses in Minnesota look to rally after difficult year",
+      "url": "https://www.kimt.com/news/small-businesses-in-minnesota-look-to-rally-after-difficult-year/article_7105f492-5324-512c-a9a4-7a08487e54fa.html",
+      "source": "kimt.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Congress returns Monday : Shutdown deadline , leadership race and Nvidia hearings",
+      "url": "https://www.fox32chicago.com/news/congress-returns-monday-shutdown-deadline-leadership-race-nvidia-hearings",
+      "source": "fox32chicago.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Spain conservative party wins , but will need far - right to govern",
+      "url": "https://www.wboi.org/npr-news/2026-11-29/spains-conservative-party-wins-but-will-need-far-right-to-govern",
+      "source": "wboi.org",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "KARHI WALKS OUT : Communications Minister Pulls His Staff From Knesset Panel Moving To Scrap Broadcast Reform",
+      "url": "https://www.theyeshivaworld.com/news/israel-news/2629826/karhi-walks-out-communications-minister-pulls-his-staff-from-knesset-panel-moving-to-scrap-broadcast-reform.html",
+      "source": "theyeshivaworld.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Gábor Stier : Azerbaijan  indispensable  as Hungary seeks to end Russian gas imports by 2027 -  INTERVIEW",
+      "url": "https://news.az/news/gbor-stier-azerbaijan-indispensable-as-hungary-seeks-to-end-russian-gas-imports-by-2027-interview",
+      "source": "news.az",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Congress returns from Thanksgiving recess with little time to prevent government shutdown",
+      "url": "https://www.kcra.com/article/congress-thanksgiving-recess-little-time-government-shutdown/74556373",
+      "source": "kcra.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "North Korea leader vows to deepen strategic cooperation with China",
+      "url": "https://news.az/news/north-korea-s-leader-vows-to-deepen-strategic-cooperation-with-china",
+      "source": "news.az",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Tech companies reckon London the perfect testing ground for  driverles cars . Tell that to my mate Pete | Christian Wolmar",
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/tech-companies-london-driverless-cars-automated-taxis",
+      "source": "theguardian.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Van Hollen Claims Support In Bid To Replace Schumer | Newstalk 1400 , 104 . 5 , and 105 . 9 WJMX",
+      "url": "https://newstalk1400online.iheart.com/content/2026-11-30-van-hollen-claims-support-in-bid-to-replace-schumer",
+      "source": "newstalk1400online.iheart.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "RJD , JMM reaffirm opposition to Delimitation Bill despite skipping INDIA bloc meeting",
+      "url": "http://www.bignewsnetwork.com/news/279474299/rjd-jmm-reaffirm-opposition-to-delimitation-bill-despite-skipping-india-bloc-meeting",
+      "source": "bignewsnetwork.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "India Economy Is Good ; Im a Big Modi fan : Donald Trump",
+      "url": "https://www.oneindia.com/international/india-s-economy-is-good-im-a-big-modi-fan-donald-trump-8274075.html",
+      "source": "oneindia.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Rep . Chip Roy challenges the GOP to show up and deliver in Congress",
+      "url": "https://attackofthefanboy.com/news/outgoing-texas-rep-chip-roy-blasts-republicans-for-failing-to-show-up-after-midterm-losses-urges-them-to-deliver-on-a-stock-trading-ban",
+      "source": "attackofthefanboy.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Canadian coalition urges Ottawa to defend international justice",
+      "url": "https://www.canadianlawyermag.com/news/general/canadian-coalition-urges-ottawa-to-defend-international-justice/394981",
+      "source": "canadianlawyermag.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Segments : Future Perfect : Sean Kelly On The Victorian Election Fallout And Labor Disaster Triple R 102 . 7FM , Melbourne Independent Radio",
+      "url": "https://www.rrr.org.au/on-demand/segments/future-perfect-sean-kelly-on-the-victorian-election-fallout-and-labors-disaster",
+      "source": "rrr.org.au",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Spain Election : Right - Wing Alliance Defeats PM Pedro Sánchez",
+      "url": "https://www.asianage.com/world/europe/spain-election-right-wing-alliance-defeats-pm-pedro-snchez-2009256",
+      "source": "asianage.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "BJP leaders urge MPs to support Women Reservation Bill ahead of Parliament debate",
+      "url": "http://www.bignewsnetwork.com/news/279474292/bjp-leaders-urge-mps-to-support-women-reservation-bill-ahead-of-parliament-debate",
+      "source": "bignewsnetwork.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "SA Mashaba calls for vandalism of municipal infrastructure to be treated as treason",
+      "url": "https://www.channelafrica.co.za/channelafrica/news/sas-mashaba-calls-for-vandalism-of-municipal-infrastructure-to-be-treated-as-treason",
+      "source": "channelafrica.co.za",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "United Torah Judaism demands draft exemption without targets or sanctions",
+      "url": "https://www.israelnationalnews.com/news/437428",
+      "source": "israelnationalnews.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "North Korea Kim to Visit China , Signaling Closer Bilateral Relations - Jowhar News Leader",
+      "url": "https://jowhar.com/north-koreas-kim-to-visit-china-signaling-closer-bilateral-relations",
+      "source": "jowhar.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Tamil Nadu : Vijay to roll out CM Elderly Health Insurance scheme on tomorrow",
+      "url": "https://www.moneycontrol.com/news/india/tamil-nadu-vijay-to-roll-out-cm-s-elderly-health-insurance-scheme-on-tomorrow-14091586.html",
+      "source": "moneycontrol.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Manickam Tagore warns delimitation could weaken TN political voice , calls RSS agenda supporters  Ettappan of 21st century",
+      "url": "http://www.tennesseedaily.com/news/279474014/manickam-tagore-warns-delimitation-could-weaken-tn-political-voice-calls-rss-agenda-supporters-ettappans-of-21st-century",
+      "source": "tennesseedaily.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Social Security changes under new law ; Sheriff warns parents about GTA 6 | Nightly Roundup",
+      "url": "https://www.aol.com/articles/social-security-changes-under-law-015126000.html",
+      "source": "aol.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Haim Ramon : Unity is not an option , it all a blame game",
+      "url": "https://www.israelnationalnews.com/news/437431",
+      "source": "israelnationalnews.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Bhupesh Baghel Questions Lok Sabha Delimitation ; Arun Sao Hits Back Over Women Reservation CGKhabar",
+      "url": "https://cgkhabar.com/news/chhattisgarh-bhupesh-baghel-bjp-must-explain-how-increasing-ls-seats-benefits-common-man-20261130",
+      "source": "cgkhabar.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Van Hollen Claims Support In Bid To Replace Schumer",
+      "url": "https://newsradio1049.iheart.com/content/2026-11-30-van-hollen-claims-support-in-bid-to-replace-schumer",
+      "source": "newsradio1049.iheart.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Could Marine Le Pen break the EU ?",
+      "url": "https://www.breakingnews.ie/world/could-marine-le-pen-break-the-eu-1960677.html",
+      "source": "breakingnews.ie",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Van Hollen Claims Support In Bid To Replace Schumer",
+      "url": "https://800wvhu.iheart.com/content/2026-11-30-van-hollen-claims-support-in-bid-to-replace-schumer",
+      "source": "800wvhu.iheart.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Iran Rejects IAEA Inspection Demands , Seeks Condemnation of US - Israeli Strikes",
+      "url": "https://www.asianage.com/west-asia/iran-rejects-iaea-inspection-demands-seeks-condemnation-of-us-israeli-strikes-2009259",
+      "source": "asianage.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Ready to govern : One Nation quest after state heist",
+      "url": "https://www.bendigoadvertiser.com.au/story/9400840/ready-to-govern-one-nations-quest-after-state-heist",
+      "source": "bendigoadvertiser.com.au",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Spain election : Right - wing parties win majority as PM Pedro Sánchez concedes",
+      "url": "https://news.az/news/spain-election-right-wing-parties-win-majority-as-pm-pedro-snchez-concedes",
+      "source": "news.az",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "US Analyst Urges Australia to Have  Honest and Open Debate  About CCP Threat",
+      "url": "https://www.theepochtimes.com/world/us-analyst-urges-australia-to-have-honest-and-open-debate-about-ccp-threat-6130011",
+      "source": "theepochtimes.com",
+      "published": "2026-11-30T06:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Buying scrap iron , old battery buying",
+      "url": "https://www.guardian.co.tt/opinion/buying-scrap-iron-old-battery-buying-6.2.2721149.9c7569390a",
+      "source": "guardian.co.tt",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Ramesh Damani says staying out of Indian markets is biggest risk , sees bull run continuing",
+      "url": "https://www.moneycontrol.com/news/business/markets/ramesh-damani-says-staying-out-of-indian-markets-is-biggest-risk-sees-bull-run-continuing-14091449.html",
+      "source": "moneycontrol.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Crypto $2 trillion question : What comes after the hype ?",
+      "url": "https://www.thenationalnews.com/future/technology/2026/11/30/cryptos-2-trillion-question-what-comes-after-the-hype",
+      "source": "thenationalnews.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Investors Should Expect Reasonable Returns , Not Outsized Gains In 2027 : JioBlackRock CIO",
+      "url": "https://www.businessworld.in/article/investors-should-expect-reasonable-returns-not-outsized-gains-in-2027-jioblackrock-cio-635755",
+      "source": "businessworld.in",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Odisha Governor calls for preserving state maritime heritage for future generations",
+      "url": "http://www.nepalnational.com/news/279473912/odisha-governor-calls-for-preserving-state-maritime-heritage-for-future-generations",
+      "source": "nepalnational.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "The long view wins : KWV claims a massive global brandy producer honours",
+      "url": "https://cbn.co.za/industry-news/breweries-distillers-news/the-long-view-wins-kwv-claims-a-massive-global-brandy-producer-honours",
+      "source": "cbn.co.za",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Tata Investment shares rise 4 % as Bombay HC allows Tata Sons board meeting today",
+      "url": "https://www.moneycontrol.com/news/business/markets/tata-investment-shares-rise-4-as-bombay-hc-allows-tata-sons-board-meeting-today-14091525.html",
+      "source": "moneycontrol.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Rupee climbs 19 paise to 92 . 81 against US dollar during early trade",
+      "url": "https://www.business-standard.com/finance/news/rupee-climbs-19-paise-to-92-81-against-us-dollar-during-early-trade-126113000173_1.html",
+      "source": "business-standard.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "December 2026 monthly tarot horoscope : Your star sign forecast",
+      "url": "https://metro.co.uk/2026/11/30/december-2026-monthly-tarot-horoscope-star-signs-forecast-29822544",
+      "source": "metro.co.uk",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Losing $50 , 000 at 25 was financial  tuition  for this business development director",
+      "url": "https://www.asiaone.com:443/lifestyle/losing-50000-25-was-financial-tuition-business-development-director",
+      "source": "asiaone.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "What next for Sensex after 10 , 000 points rally in Nov ? Analysts expect this",
+      "url": "https://www.business-standard.com/markets/news/what-next-for-sensex-after-10-000-points-rally-in-nov-analysts-expect-this-126113000197_1.html",
+      "source": "business-standard.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Americans Say It Takes $2 . 3 Million To Be Wealthy . Kevin OLeary Magic Number Is Much Higher",
+      "url": "https://247wallst.com/investing/2026/11/29/americans-say-it-takes-2-3-million-to-be-wealthy-kevin-olearys-magic-number-is-much-higher",
+      "source": "247wallst.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Small mutual funds outperform bigger rivals as stock picks drive returns",
+      "url": "https://www.business-standard.com/markets/mutual-fund/small-mutual-funds-outperform-bigger-rivals-as-stock-picks-drive-returns-126113000166_1.html",
+      "source": "business-standard.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "The Custodian Burden At Tata - BW Businessworld",
+      "url": "https://www.businessworld.in/article/the-custodian-s-burden-at-tata-635757",
+      "source": "businessworld.in",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Alibaba Investors Face Jan . 19 Lead - Plaintiff Deadline in Proposed U . S . Suit",
+      "url": "https://econotimes.com/Alibaba-Investors-Face-Jan-19-Lead-Plaintiff-Deadline-in-Proposed-U-S-Suit-1781599",
+      "source": "econotimes.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Hyperliquid Perpetual Volume Falls 16 . 8 % to $65 . 34 Billion During U . S . Holiday - Shortened Week",
+      "url": "https://econotimes.com/Hyperliquid-Perpetual-Volume-Falls-16-8-to-65-34-Billion-During-U-S-Holiday-Shortened-Week-1781613",
+      "source": "econotimes.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Gold Down About 5 . 4 % Month to Date as Dollar Strength Adds Pressure",
+      "url": "https://econotimes.com/Gold-Down-About-5-4-Month-to-Date-as-Dollar-Strength-Adds-Pressure-1781604",
+      "source": "econotimes.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Why Blackstone President Jon Gray Sees Compares A . I . Chips to Airplanes",
+      "url": "https://observer.com/2026/11/why-blackstones-president-jon-gray-sees-compares-a-i-chips-to-airplanes",
+      "source": "observer.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Thanksgiving Trading in Solana Tokenized Stocks Totaled About $104 Million",
+      "url": "https://econotimes.com/Thanksgiving-Trading-in-Solana-Tokenized-Stocks-Totaled-About-104-Million-1781607",
+      "source": "econotimes.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Sensex surges over 750 points , Nifty gains 0 . 78 % as global rally lifts sentiment",
+      "url": "http://www.nepalnational.com/news/279474156/sensex-surges-over-750-points-nifty-gains-078-as-global-rally-lifts-sentiment",
+      "source": "nepalnational.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "South Korea KOSPI Tops 5 , 000 During Monday Trading After Friday Gain",
+      "url": "https://econotimes.com/South-Korea-s-KOSPI-Tops-5-000-During-Monday-Trading-After-Friday-Gain-1781615",
+      "source": "econotimes.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Mukul Agrawal portfolio textile stock : Indo Count soars 189 % from March low",
+      "url": "https://www.business-standard.com/markets/news/mukul-agrawal-portfolio-textile-stock-indo-count-soars-189-from-march-low-126113000188_1.html",
+      "source": "business-standard.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Asian markets advance following last week rally on Wall Street",
+      "url": "https://www.2news.com/news/national/asian-markets-advance-following-last-weeks-rally-on-wall-street/article_951b6408-044d-596f-8c76-5c0fdc9d6b19.html",
+      "source": "2news.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Oil heads for first monthly loss in five on Middle East exports",
+      "url": "https://www.asiaone.com:443/money/oil-heads-first-monthly-loss-five-middle-east-exports",
+      "source": "asiaone.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Bigg Boss Telugu 10 : Varshini Eliminated , Check Her Remuneratio",
+      "url": "https://www.sakshipost.com/news/entertainment/bigg-boss-telugu-10-varshini-eliminated-check-her-remuneration-483633",
+      "source": "sakshipost.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Pradeep Dwivedi steps down as Group CEO of Eros Media World",
+      "url": "https://www.adgully.com/post/24448/pradeep-dwivedi-steps-down-as-group-ceo-of-eros-media-world",
+      "source": "adgully.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Explained : Why Tata Steel is rethinking its proposed deal with APL Apollo",
+      "url": "https://www.business-standard.com/companies/news/explained-why-tata-steel-is-rethinking-its-proposed-deal-with-apl-apollo-126113000238_1.html",
+      "source": "business-standard.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Why Tata Son capital reduction proposal may prove costly for Shapoorji Pallonji Group",
+      "url": "https://www.moneycontrol.com/news/business/why-tata-sons-capital-reduction-proposal-may-prove-costly-for-shapoorji-pallonji-group-14091536.html",
+      "source": "moneycontrol.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "New Social Security law changes benefit age terminology",
+      "url": "https://www.mysuncoast.com/2026/11/30/new-law-helps-retirees-decide-when-claim-social-security-heres-what-know",
+      "source": "mysuncoast.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Kenyan civil servants to retain full pension contributions after early exit from public service",
+      "url": "https://kenya-today.com/report-kenyan-civil-servants-to-retain-full-pension-contributions-after-early-exit-from-public-service-35380",
+      "source": "kenya-today.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Nomura bullish on Tata Capital , Piramal Finance , Aadhar Housing as NBFC growth holds up despite rising competition",
+      "url": "https://www.moneycontrol.com/news/business/stocks/nomura-bullish-on-tata-capital-piramal-finance-aadhar-housing-as-nbfc-growth-holds-up-despite-rising-competition-14091510.html",
+      "source": "moneycontrol.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "APL Apollo Tubes shares rise 4 %, Tata Steel gains ahead of December 1 board meetings to review deal",
+      "url": "https://www.moneycontrol.com/news/business/markets/apl-apollo-tubes-shares-rise-4-tata-steel-gains-ahead-of-december-1-board-meetings-to-review-deal-14091515.html",
+      "source": "moneycontrol.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "London black cab fares could rise by 7 % under TfL plans",
+      "url": "https://www.london-now.co.uk/news/26769634.london-black-cab-fares-rise-7-tfl-plans",
+      "source": "london-now.co.uk",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "3 Electric Cars Most Likely To Last 250 , 000 Miles , Per iSeeCars",
+      "url": "https://www.slashgear.com/2326441/electric-cars-most-likely-to-last-250k-miles",
+      "source": "slashgear.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "APL Apollo Board To Review Shareholder Feedback On Tata Steel Deal On Dec 1",
+      "url": "https://www.businessworld.in/article/apl-apollo-board-to-review-shareholder-feedback-on-tata-steel-deal-on-dec-1-635756",
+      "source": "businessworld.in",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Done Running Cattle at 76 , He Leases His $1 . 8 Million Ranch to a Neighbor as Ranchland Values Hit Records . The Cash Rent Could Push Nearly All of It Against Medicaid $2 , 000 Limit",
+      "url": "https://247wallst.com/personal-finance/2026/11/29/done-running-cattle-at-76-he-leases-his-1-8-million-ranch-to-a-neighbor-as-ranchland-values-hit-records-the-cash-rent-could-push-nearly-all-of-it-against-medicaids-2000-limit",
+      "source": "247wallst.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Ottawa  disappointed  after Canada stripped of two World Cup aquatic events over Russia position",
+      "url": "https://www.theglobeandmail.com/canada/article-canada-stripped-of-two-world-cup-aquatic-events-over-russia-position",
+      "source": "theglobeandmail.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Ex - Philippine leader Duterte faces ICC murder trial",
+      "url": "https://www.asiaone.com:443/asia/ex-philippine-leader-duterte-faces-icc-murder-trial",
+      "source": "asiaone.com",
+      "published": "2026-11-30T05:45:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Odisha Governor calls for preserving state maritime heritage for future generations",
+      "url": "http://www.laosnews.net/news/279473912/odisha-governor-calls-for-preserving-state-maritime-heritage-for-future-generations",
+      "source": "laosnews.net",
+      "published": "2026-11-30T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Resouro reports on advancements at Tiros flagship",
+      "url": "https://www.standard-freeholder.com/press-releases/globe-newswire/resouro-reports-on-advancements-at-tiros-flagship",
+      "source": "standard-freeholder.com",
+      "published": "2026-11-30T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Bangladesh , Pakistan agree to trade essential goods",
+      "url": "https://asianews.network/bangladesh-pakistan-agree-to-trade-essential-goods",
+      "source": "asianews.network",
+      "published": "2026-11-30T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "US dollar surge : Why the  Sell America  trade is fizzling and what it means for global markets including the Aussie dollar",
+      "url": "https://www.afr.com/markets/debt-markets/sell-america-trade-hits-a-wall-sinking-the-aussie-dollar-20261130-p61hvc",
+      "source": "afr.com",
+      "published": "2026-11-30T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "HSBC AM launches Australian renewables platform , eyes bolt - on expansion",
+      "url": "https://www.dealstreetasia.com/stories/hsbc-am-launches-australian-renewables-platform-502603",
+      "source": "dealstreetasia.com",
+      "published": "2026-11-30T05:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Australia completes major systems upgrade for E - 7A Wedgetails",
+      "url": "https://www.flightglobal.com/fixed-wing/2026/11/australia-completes-major-systems-upgrade-for-e-7a-wedgetails",
+      "source": "flightglobal.com",
+      "published": "2026-11-30T05:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "FinMin hails freelancer contribution to economy",
+      "url": "https://tribune.com.pk/story/2643052/finmin-hails-freelancers-contribution-to-economy",
+      "source": "tribune.com.pk",
+      "published": "2026-11-30T05:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Not a mini - Tokyo : Osaka bids to become Japan second capital – Asia News Network",
+      "url": "https://asianews.network/not-a-mini-tokyo-osaka-bids-to-become-japans-second-capital",
+      "source": "asianews.network",
+      "published": "2026-11-30T05:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Aurizon open to NSW talks on returning passenger trains to Cessnock | The Maitland Mercury",
+      "url": "https://www.maitlandmercury.com.au/story/9398292/aurizon-open-to-nsw-talks-on-returning-passenger-trains-to-cessnock",
+      "source": "maitlandmercury.com.au",
+      "published": "2026-11-30T05:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Southwest Heritage Bank Announces Acquisition Agreement with Peak Credit Union",
+      "url": "http://www.nashvilleherald.com/news/279468811/southwest-heritage-bank-announces-acquisition-agreement-with-peak-credit-union",
+      "source": "nashvilleherald.com",
+      "published": "2026-11-30T05:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "What driving Sensex , Nifty higher at opening bell ? - The HinduBusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-open-higher-on-global-rebound/article71759683.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-11-30T05:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Rupee climbs 19 paise to 92 . 81 against US dollar in early trade",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-climbs-19-paise-to-9281-against-us-dollar-in-early-trade/article71759713.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-11-30T05:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Indian stock market today : Nifty outlook , GDP data and RBI policy",
+      "url": "https://www.thehindubusinessline.com/markets/nifty-set-for-positive-start-gdp-data-and-rbi-policy-in-focus/article71759596.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-11-30T05:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "US Treasury Secretary Bessent targets Iranian regime over  economic war ; vows to keep cutting Iran financial lifelines",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/us-treasury-secretary-bessent-targets-iranian-regime-over-economic-war-vows-to-keep-cutting-irans-financial-lifelines/articleshow/136280884.cms",
+      "source": "economictimes.indiatimes.com",
+      "published": "2026-11-30T05:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Black Friday finds a post - Diwali rhythm - The HinduBusinessLine",
+      "url": "https://www.thehindubusinessline.com/catalyst/black-friday-finds-a-post-diwali-rhythm/article71758557.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-11-30T05:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Bessent targets Iranian regime over  economic war ; vows to keep cutting Iran financial lifelines",
+      "url": "https://news.webindia123.com/news/Articles/World/20261130/4526235.html",
+      "source": "news.webindia123.com",
+      "published": "2026-11-30T05:15:00+00:00",
+      "category": "Business"
+    },
     {
       "title": "Alexander Skarsgård New Fantasy Cut From 2 , 000+ Theaters After Scoring Rotten Tomatoes Magic",
       "url": "https://movieweb.com/wicker-box-office-november-2026",
@@ -6102,909 +7003,6 @@
       "source": "dungogchronicle.com.au",
       "published": "2026-11-10T06:00:00+00:00",
       "category": "Economy"
-    },
-    {
-      "title": "Mood sours for business , consumers amid uncertainty",
-      "url": "https://www.narrominenewsonline.com.au/story/9389169/mood-sours-for-business-consumers-amid-uncertainty",
-      "source": "narrominenewsonline.com.au",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Berkshire buys back $9 . 6 billion in shares despite profit drop",
-      "url": "http://www.oklahomacitysun.com/news/279418777/berkshire-buys-back-usd9-6-billion-in-shares-despite-profit-drop",
-      "source": "oklahomacitysun.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "David Jones a lesson for retailers as staff reassured",
-      "url": "https://www.southcoastregister.com.au/story/9389144/david-jones-a-lesson-for-retailers-as-staff-reassured",
-      "source": "southcoastregister.com.au",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Berkshire buys back $9 . 6 billion in shares despite profit drop",
-      "url": "http://www.pittsburghstar.com/news/279418777/berkshire-buys-back-usd9-6-billion-in-shares-despite-profit-drop",
-      "source": "pittsburghstar.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Dubuque school board votes to close 2 middle schools , move to 1 high school",
-      "url": "https://www.kcrg.com/2026/11/10/dubuque-school-board-votes-close-2-middle-schools-move-1-high-school",
-      "source": "kcrg.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Oregon State Parks 2027 Changes | News Radio 1190 KEX",
-      "url": "https://1190kex.iheart.com/content/2026-11-09-oregon-state-parks-2027-changes",
-      "source": "1190kex.iheart.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Marcos govt on track to miss growth target for fourth straight year",
-      "url": "https://www.rappler.com/business/marcos-government-miss-2026-gdp-target",
-      "source": "rappler.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Employers stand ready to help solve the NEETs crisis - if government will let them",
-      "url": "https://www.cityam.com/employers-stand-ready-to-help-solve-the-neets-crisis-if-government-will-let-them",
-      "source": "cityam.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Do you really want your colleagues to know how much youre paid ?",
-      "url": "https://www.cityam.com/do-you-really-want-your-colleagues-to-know-how-much-youre-paid",
-      "source": "cityam.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Why Modern Marriage Needs Financial Partnership",
-      "url": "https://www.newzimbabwe.com/the-provider-myth-in-a-two-income-economy",
-      "source": "newzimbabwe.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cement Industry Faces Margin Pressure Despite 9 % Volume Growth : Jefferies",
-      "url": "https://www.businessworld.in/article/cement-industry-faces-margin-pressure-despite-9-volume-growth-jefferies-632874",
-      "source": "businessworld.in",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Mood sours for business , consumers amid uncertainty",
-      "url": "https://www.southcoastregister.com.au/story/9389169/mood-sours-for-business-consumers-amid-uncertainty",
-      "source": "southcoastregister.com.au",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "IRAEmpire LLC : New Gold IRA Investing Guide Explains How to Buy Gold in an IRA for American Consumers",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70081765-iraempire-llc-new-gold-ira-investing-guide-explains-how-to-buy-gold-in-an-ira-for-american-consumers-200.htm",
-      "source": "finanznachrichten.de",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Ayodhya Deepotsav Oil Row : Akhilesh Yadav Attacks BJP Over Humiliation of Poor",
-      "url": "https://www.rozanaspokesman.com/news/uttar-pradesh/101126/ayodhya-deepotsav-oil-row-akhilesh-yadav-attacks-bjp-over-humiliation.html",
-      "source": "rozanaspokesman.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "David Jones a lesson for retailers as staff reassured",
-      "url": "https://www.dungogchronicle.com.au/story/9389144/david-jones-a-lesson-for-retailers-as-staff-reassured",
-      "source": "dungogchronicle.com.au",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "IRS releases tax inflation adjustments for tax year 2027",
-      "url": "https://www.newsbug.info/newton_county_enterprise/news/irs-releases-tax-inflation-adjustments-for-tax-year-2027/article_d175aed0-4904-4ed0-aefd-703ff3c6c6bd.html",
-      "source": "newsbug.info",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Bihar to Host Global Convention on Transforming Bihar 2027 in Patna in January",
-      "url": "https://www.rozanaspokesman.com/news/bihar/101126/bihar-to-host-global-convention-on-transforming-bihar-2027-in-patna-on.html",
-      "source": "rozanaspokesman.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "5 Years In , Mustang Mach - E Battery Data Shows What Real - World Electric Vehicle Durability Looks Like",
-      "url": "https://cleantechnica.com/2026/11/09/5-years-in-mustang-mach-e-battery-data-shows-what-real-world-electric-vehicle-durability-looks-like",
-      "source": "cleantechnica.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Jaishankar extends national day greetings to Cambodia , hails strong civilisational ties",
-      "url": "http://www.nepalnational.com/news/279423158/jaishankar-extends-national-day-greetings-to-cambodia-hails-strong-civilisational-ties",
-      "source": "nepalnational.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Take it from a tax adviser for the ultra wealthy , this Budget did damage",
-      "url": "https://www.cityam.com/take-it-from-a-tax-adviser-for-the-ultra-wealthy-this-budget-did-damage",
-      "source": "cityam.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Berkshire buys back $9 . 6 billion in shares despite profit drop",
-      "url": "http://www.malaysiasun.com/news/279418777/berkshire-buys-back-usd9-6-billion-in-shares-despite-profit-drop",
-      "source": "malaysiasun.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Just a sick feeling : Union Grove community speaks about superintendent child pornography charges at school board meeting",
-      "url": "https://www.cbs58.com/news/just-a-sick-feeling-union-grove-community-speaks-about-superintendents-child-pornography-charges-at-school-board-meeting",
-      "source": "cbs58.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Former police officers who assaulted mentally ill woman have sentences reduced on appeal",
-      "url": "https://www.abc.net.au/news/2026-11-10/ex-police-officers-sentences-reduced-assault-on-woman/107367632",
-      "source": "abc.net.au",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "85 pc of Maharashtra gripped by drought as rural belt struggles during Diwali : Shiv Sena ( UBT ) in  Samaana",
-      "url": "https://bilkulonline.com/2026/11/10/85-pc-of-maharashtra-gripped-by-drought-as-rural-belt-struggles-during-diwali-shiv-senaubt-in-samaana",
-      "source": "bilkulonline.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "How corruption keeps power bills high , hurt households",
-      "url": "https://www.standardmedia.co.ke/business/financial-standard/article/2001561906/how-corruption-keeps-power-bills-high-hurt-households",
-      "source": "standardmedia.co.ke",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Berkshire buys back $9 . 6 billion in shares despite profit drop",
-      "url": "http://www.nepalnational.com/news/279418777/berkshire-buys-back-usd9-6-billion-in-shares-despite-profit-drop",
-      "source": "nepalnational.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "2027 : Tinubu projectsll transform South - East economy - Shettima",
-      "url": "https://www.vanguardngr.com/2026/11/2027-tinubus-projectsll-transform-south-east-economy-shettima",
-      "source": "vanguardngr.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "$69 . 3 billion IPO ? Anthropic shares price details with banks , then retracts",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/69-3-billion-ipo-anthropic-shares-price-details-with-banks-then-retracts/articleshow/135700013.cms",
-      "source": "timesofindia.indiatimes.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Workers over 21 given £910 cash boost by Andy Burnham",
-      "url": "https://www.worcesternews.co.uk/news/26713203.workers-21-given-910-cash-boost-andy-burnham",
-      "source": "worcesternews.co.uk",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Study finds Korean parent background increasingly shapes children jobs and pay",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_national/1286574.html",
-      "source": "english.hani.co.kr",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Jaishankar extends national day greetings to Cambodia , hails strong civilisational ties",
-      "url": "http://www.malaysiasun.com/news/279423158/jaishankar-extends-national-day-greetings-to-cambodia-hails-strong-civilisational-ties",
-      "source": "malaysiasun.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Young leaders can help solve the NEETs crisis",
-      "url": "https://www.cityam.com/young-leaders-can-help-solve-the-neets-crisis",
-      "source": "cityam.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Adhoc : LEM HOLDING SA : Ad hoc announcement pursuant to Art . 53 LR 10 November 2026",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70081772-adhoc-lem-holding-sa-ad-hoc-announcement-pursuant-to-art-53-lr-10-november-2026-023.htm",
-      "source": "finanznachrichten.de",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "mprovement works get underway at the Port of Mostyn | Denbighshire Free Press",
-      "url": "https://www.denbighshirefreepress.co.uk/news/26712962.mprovement-works-get-underway-port-mostyn",
-      "source": "denbighshirefreepress.co.uk",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Vodafone Deutschland to Lay Off 2 , 300 Employees Amid Cost - Cutting Strategy , ETTelecom",
-      "url": "https://telecom.economictimes.indiatimes.com/news/industry/vodafone-deutschland-to-axe-2300-jobs-as-it-steps-up-cost-cutting-efforts/135696496",
-      "source": "telecom.economictimes.indiatimes.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Money Matters : Why Am I Earning More but Still Feel Broke ?",
-      "url": "https://www.thelight.com.au/news/money-matters-why-am-i-earning-more-but-still-feel-broke",
-      "source": "thelight.com.au",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Backing required to develop export potential of Irish beer , whiskey and other drinks",
-      "url": "https://www.irishtimes.com/business/2026/11/10/potential-to-grow-exports-of-irish-beers-whiskey-and-other-drinks-with-right-supports",
-      "source": "irishtimes.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Mortgage holder confidence crashes to lowest level since 1994 as year that  feels like a recession  looms | Australian economy",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/10/mortgage-holders-confidence-crashes-to-lowest-level-since-1994-as-year-that-feels-like-a-recession-looms",
-      "source": "theguardian.com",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Liverpool City Council inquiry : Minister Ron Hoenig under pressure as inquiry finds no widespread or systemic failures",
-      "url": "https://www.brisbanetimes.com.au/national/nsw/this-sydney-council-was-called-the-state-s-worst-a-4m-inquiry-has-found-otherwise-20261110-p61cxd.html",
-      "source": "brisbanetimes.com.au",
-      "published": "2026-11-10T06:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "ANZ cost - cutting delivers bumper profit growth",
-      "url": "https://www.queanbeyanage.com.au/story/9387895/anzs-cost-cutting-delivers-bumper-profit-growth",
-      "source": "queanbeyanage.com.au",
-      "published": "2026-11-09T07:00:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Codan Announces Agreement to Acquire Eventide Communications",
-      "url": "https://www.northernnews.ca/press-releases/business-wire/codan-announces-agreement-to-acquire-eventide-communications",
-      "source": "northernnews.ca",
-      "published": "2026-11-09T07:00:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Yuan holds firm against dollar as seasonal corporate selling offsets greenback strength",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/yuan-holds-firm-against-dollar-as-seasonal-corporate-selling-offsets-greenback-strength/articleshow/135672314.cms",
-      "source": "economictimes.indiatimes.com",
-      "published": "2026-11-09T07:00:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "CVS announces major breakup , shares plunge 13 percent",
-      "url": "http://www.tennesseedaily.com/news/279411586/cvs-announces-major-breakup-shares-plunge-13-percent",
-      "source": "tennesseedaily.com",
-      "published": "2026-11-09T07:00:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "ANZ cost - cutting delivers bumper profit growth",
-      "url": "https://www.thecourier.com.au/story/9387895/anzs-cost-cutting-delivers-bumper-profit-growth",
-      "source": "thecourier.com.au",
-      "published": "2026-11-09T07:00:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Trump says deportations were  too tough , hurt him during midterms – NBC4 Washington",
-      "url": "https://www.nbcwashington.com/news/politics/trump-says-deportations-hurt-him-during-midterms/4179850",
-      "source": "nbcwashington.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "NASA awards $10B in contracts for Moon Base cargo , nuclear rover",
-      "url": "https://www.wjcl.com/article/nasa-awards-10b-contracts-moon-base-cargo-nuclear-rover/74371043",
-      "source": "wjcl.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Citi bullish on Indian equities , sees Nifty at 28 , 000 by end - 2027",
-      "url": "https://www.business-standard.com/markets/stock-market-news/citi-bullish-on-indian-equities-sees-nifty-at-28-000-by-end-2027-126110900222_1.html",
-      "source": "business-standard.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Blackstone - backed Aadhar Housing Finance sees limited El Niño risk to loan book",
-      "url": "https://www.livemint.com/companies/news/blackstone-backed-aadhar-housing-finance-sees-limited-el-ni-o-risk-to-loan-book-11794196156405.html",
-      "source": "livemint.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Menhaden Critics Ignore Weather that Kept Fishermen Off the Water",
-      "url": "http://www.californiatelegraph.com/news/279420858/menhaden-critics-ignore-weather-that-kept-fishermen-off-the-water",
-      "source": "californiatelegraph.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "NASA awards $10B in contracts for Moon Base cargo , nuclear rover",
-      "url": "https://www.wdsu.com/article/nasa-awards-10b-contracts-moon-base-cargo-nuclear-rover/74371043",
-      "source": "wdsu.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "What the global AI rout means for India | Stock Market News",
-      "url": "https://www.livemint.com/market/stock-market-news/india-ai-trade-global-shares-it-firms-data-centre-11794200311059.html",
-      "source": "livemint.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "NASA awards $10B in contracts for Moon Base cargo , nuclear rover",
-      "url": "https://www.wtae.com/article/nasa-awards-10b-contracts-moon-base-cargo-nuclear-rover/74371043",
-      "source": "wtae.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Reit - oriented funds : should you invest ?",
-      "url": "https://www.livemint.com/money/personal-finance/reitoriented-funds-should-you-invest-11793950701020.html",
-      "source": "livemint.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Takeaways from AP report on school closures in the US",
-      "url": "http://www.reflector.com/news/national/takeaways-from-aps-report-on-school-closures-in-the-us/article_badd8a47-2b78-5a49-a67e-10d13a5e1000.html",
-      "source": "reflector.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "NASA awards $10B in contracts for Moon Base cargo , nuclear rover",
-      "url": "https://www.koco.com/article/nasa-awards-10b-contracts-moon-base-cargo-nuclear-rover/74371043",
-      "source": "koco.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "CVS announces major breakup , shares plunge 13 percent",
-      "url": "http://www.californiatelegraph.com/news/279411586/cvs-announces-major-breakup-shares-plunge-13-percent",
-      "source": "californiatelegraph.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Trump says deportations were  too tough , hurt him during midterms – NBC 5 Dallas - Fort Worth",
-      "url": "https://www.nbcdfw.com/news/politics/trump-says-deportations-hurt-him-during-midterms/4103358",
-      "source": "nbcdfw.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "NASA awards $10B in contracts for Moon Base cargo , nuclear rover",
-      "url": "https://www.wisn.com/article/nasa-awards-10b-contracts-moon-base-cargo-nuclear-rover/74371043",
-      "source": "wisn.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Diwali 2026 : Global leaders – Anthony Albanese , Emmanuel Macron , Mark Carney – call for unity , peace , prosperity",
-      "url": "https://www.livemint.com/news/trends/diwali-2026-global-leaders-anthony-albanese-emmanuel-macron-mark-carney-call-for-unity-peace-prosperity-11794199917417.html",
-      "source": "livemint.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Trump says deportations were  too tough , hurt him during midterms – NBC New York",
-      "url": "https://www.nbcnewyork.com/news/politics/trump-says-deportations-hurt-him-during-midterms/6569401",
-      "source": "nbcnewyork.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "CVS announces major breakup , shares plunge 13 percent",
-      "url": "http://www.caribbeanherald.com/news/279411586/cvs-announces-major-breakup-shares-plunge-13-percent",
-      "source": "caribbeanherald.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Markets slip into red after opening in green , Sensex down 150 points , Nifty below 25 , 000",
-      "url": "https://news.webindia123.com/news/Articles/Business/20261109/4517531.html",
-      "source": "news.webindia123.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Bosch shares falls 3 % after stock split , bonus issue , Q2 results announcement | What should investors do ?",
-      "url": "https://www.livemint.com/market/stock-market-news/bosch-shares-falls-3-after-stock-split-bonus-issue-q2-results-announcement-what-should-investors-do-11794201416845.html",
-      "source": "livemint.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "ACR 2026 : Dapirolizumab Pegol Associated with Greater Treatment Response Rates Versus Placebo in SLE Using Novel Treatment Response Measure",
-      "url": "https://www.simcoereformer.ca/press-releases/globe-newswire/acr-2026-dapirolizumab-pegol-associated-with-greater-treatment-response-rates-versus-placebo-in-sle-using-novel-treatment-response-measure",
-      "source": "simcoereformer.ca",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Trump says deportations were  too tough , hurt him during midterms – NBC Bay Area",
-      "url": "https://www.nbcbayarea.com/news/politics/trump-says-deportations-hurt-him-during-midterms/4172671",
-      "source": "nbcbayarea.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Nvidia to probe CEO links with alleged Chinese spy",
-      "url": "https://www.narrominenewsonline.com.au/story/9387872/nvidia-to-probe-ceos-links-with-alleged-chinese-spy",
-      "source": "narrominenewsonline.com.au",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "CVS announces major breakup , shares plunge 13 percent",
-      "url": "http://www.sandiegosun.com/news/279411586/cvs-announces-major-breakup-shares-plunge-13-percent",
-      "source": "sandiegosun.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Voltas dips 8 % in two sessions post Q2 earnings ; Emkay retains  Buy  rating",
-      "url": "https://www.business-standard.com/markets/news/voltas-dips-8-in-two-sessions-post-q2-earnings-emkay-retains-buy-rating-126110900238_1.html",
-      "source": "business-standard.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "PSU Banks in focus ; SBI , BOI , PNB , Indian Bank , Canara , UBI gain up to 3 %",
-      "url": "https://www.business-standard.com/markets/news/psu-banks-in-focus-sbi-boi-pnb-indian-bank-canara-ubi-gain-up-to-3-126110900233_1.html",
-      "source": "business-standard.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Vedanta bets on captive bauxite amid pricing dispute with Odisha Mining Corp",
-      "url": "https://www.livemint.com/companies/vedanta-bets-on-captive-bauxite-amid-pricing-dispute-with-odisha-mining-corp-11793969808137.html",
-      "source": "livemint.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "CVS announces major breakup , shares plunge 13 percent",
-      "url": "http://www.nepalnational.com/news/279411586/cvs-announces-major-breakup-shares-plunge-13-percent",
-      "source": "nepalnational.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "CVS announces major breakup , shares plunge 13 percent",
-      "url": "http://www.trinidadtimes.com/news/279411586/cvs-announces-major-breakup-shares-plunge-13-percent",
-      "source": "trinidadtimes.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Asset management industry push for tax cuts to stem foreign exodus",
-      "url": "https://www.business-standard.com/industry/news/asset-management-industry-push-for-tax-cuts-to-stem-foreign-exodus-126110900242_1.html",
-      "source": "business-standard.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "ADNOC Distribution nine - month net profit jumps 37pc to $791m",
-      "url": "https://tradearabia.com:443/News/489375/ADNOC-Distribution%E2%80%99s-nine-month-net-profit-jumps-37pc-to-$791m/OGN",
-      "source": "tradearabia.com",
-      "published": "2026-11-09T06:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Top 50 MCQs for CBSE Class 10 Social Science Pre - Board Exam 2027 : Important Questions with Answers",
-      "url": "https://www.jagranjosh.com/articles/top-mcqs-for-cbse-class-10-social-science-pre-board-exam-2027-important-questions-with-answers-1800018859-1",
-      "source": "jagranjosh.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Election Boxing Day : Unwrapping NZ Murky Result",
-      "url": "http://www.rhema.co.nz/media/podcast/election-boxing-day-unwrapping-nzs-murky-result",
-      "source": "rhema.co.nz",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Johnson County finishes counting 2 , 000 missed absentee ballots , finds no effect on final results",
-      "url": "https://www.kcrg.com/2026/11/09/johnson-county-finishes-counting-2000-missed-absentee-ballots-finds-no-effect-final-results",
-      "source": "kcrg.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Bridgwater debate on tougher anti - social behaviour plan",
-      "url": "https://www.bridgwatermercury.co.uk/news/26707584.bridgwater-debate-tougher-anti-social-behaviour-plan",
-      "source": "bridgwatermercury.co.uk",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Sanders scheduled to appear on ABC  The View",
-      "url": "https://www.4029tv.com/article/sanders-scheduled-to-appear-on-abcs-the-view/74371204",
-      "source": "4029tv.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Trump says his deportation policy  might have been too tough  for voters",
-      "url": "https://www.bucksfreepress.co.uk/news/national/26710164.trump-says-deportation-policy-might-tough-voters",
-      "source": "bucksfreepress.co.uk",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Deputy who challenged Divide County Sheriff in election no longer with office",
-      "url": "https://www.kfyrtv.com/2026/11/09/deputy-who-challenged-divide-county-sheriff-election-no-longer-with-office",
-      "source": "kfyrtv.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Trump says his deportation policy  might have been too tough  for voters",
-      "url": "https://www.hackneygazette.co.uk/news/national/26710164.trump-says-deportation-policy-might-tough-voters",
-      "source": "hackneygazette.co.uk",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "US asks Iraq to shut most border crossings with Iran : Iraqi FM",
-      "url": "http://www.newzealandstar.com/news/279420827/us-asks-iraq-to-shut-most-border-crossings-with-iran-iraqi-fm",
-      "source": "newzealandstar.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Caguioa questions Supreme Court ruling upholding BSKE postponement",
-      "url": "https://tribune.net.ph/2026/11/08/caguioa-questions-supreme-court-ruling-upholding-bske-postponement",
-      "source": "tribune.net.ph",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Outrageous , racist : One Nation replacement speech",
-      "url": "https://www.inverelltimes.com.au/story/9387907/outrageous-racist-one-nations-replacement-speech",
-      "source": "inverelltimes.com.au",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Somerset Council leader rules out Wessex mayor bid | Somerset County Gazette",
-      "url": "https://www.somersetcountygazette.co.uk/news/26703216.somerset-council-leader-rules-wessex-mayor-bid",
-      "source": "somersetcountygazette.co.uk",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Trump says his deportation policy  might have been too tough  for voters",
-      "url": "https://www.bridgwatermercury.co.uk/news/national/26710164.trump-says-deportation-policy-might-tough-voters",
-      "source": "bridgwatermercury.co.uk",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Democrats Eye Senate Expansion In 2028 After Midterm Wins",
-      "url": "https://720thevoice.iheart.com/content/2026-11-09-democrats-eye-senate-expansion-in-2028-after-midterm-wins",
-      "source": "720thevoice.iheart.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "China extends suspensions of 24 % tariff on US goods , port fees on US ships for two months",
-      "url": "https://www.thedailystar.net/business/news/china-extends-suspensions-24-tariff-us-goods-port-fees-us-ships-two-months-4318946",
-      "source": "thedailystar.net",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Trump says immigration crackdown was  too tough  after midterm setback",
-      "url": "https://www.thedailystar.net/news/world/united-states/news/trump-says-immigration-crackdown-was-too-tough-after-midterm-setback-4318926",
-      "source": "thedailystar.net",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "AP News in Brief at 11 : 04 p . m . EST",
-      "url": "https://www.idahostatejournal.com/news/national/ap-news-in-brief-at-11-04-p-m-est/article_81422da3-fc0c-52da-a824-ba6117eea82f.html",
-      "source": "idahostatejournal.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "South Africa ANC Hit by Worst - Ever Performance in Local Elections",
-      "url": "https://allafrica.com/stories/202611090087.html",
-      "source": "allafrica.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Democrats Eye Senate Expansion In 2028 After Midterm Wins | NewsTalk WMEQ",
-      "url": "https://wmeq.iheart.com/content/2026-11-09-democrats-eye-senate-expansion-in-2028-after-midterm-wins",
-      "source": "wmeq.iheart.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Trump says his deportation policy  might have been too tough  for voters",
-      "url": "https://www.warringtonguardian.co.uk/news/national/26710164.trump-says-deportation-policy-might-tough-voters",
-      "source": "warringtonguardian.co.uk",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Democrats Eye Senate Expansion In 2028 After Midterm Wins",
-      "url": "https://newsradio1290wtks.iheart.com/content/2026-11-09-democrats-eye-senate-expansion-in-2028-after-midterm-wins",
-      "source": "newsradio1290wtks.iheart.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Malaysian ex - PM may soon leave prison , go under house arrest",
-      "url": "http://www.australiannews.net/news/279416426/malaysian-ex-pm-may-soon-leave-prison-go-under-house-arrest",
-      "source": "australiannews.net",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "ChronoScale Shareholders Back All Board Nominees , Executive Pay at Annual Meeting",
-      "url": "https://www.tickerreport.com/banking-finance/13655794/chronoscale-shareholders-back-all-board-nominees-executive-pay-at-annual-meeting.html",
-      "source": "tickerreport.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "World Watch | The Shillong Times",
-      "url": "https://theshillongtimes.com/2026/11/09/world-watch-931",
-      "source": "theshillongtimes.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Punishment for Trump , Victory for Democracy",
-      "url": "https://watchingamerica.com/2026/11/08/punishment-for-trump-victory-for-democracy",
-      "source": "watchingamerica.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Trinidad and Tobago , Malaysia PMs extend Diwali greetings , call for unity , responsible celebrations",
-      "url": "http://www.venezuelastar.com/news/279420888/trinidad-and-tobago-malaysia-pms-extend-diwali-greetings-call-for-unity-responsible-celebrations",
-      "source": "venezuelastar.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Somerset Council leader rules out Wessex mayor bid",
-      "url": "https://www.bridgwatermercury.co.uk/news/26703216.somerset-council-leader-rules-wessex-mayor-bid",
-      "source": "bridgwatermercury.co.uk",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Arab News | Rubio will discuss Iran , Ukraine , AI and more with G7 allies in France",
-      "url": "https://www.arabnews.com/world/rubio-will-discuss-iran-ukraine-ai-and-more-with-g7-allies-in-france-3010608",
-      "source": "arabnews.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Trump says his deportation policy  might have been too tough  for voters in the election",
-      "url": "https://www.idahostatejournal.com/news/national/trump-says-his-deportation-policy-might-have-been-too-tough-for-voters-in-the-election/article_d0074bb3-be2b-56fb-9e63-cd8c0a0afd62.html",
-      "source": "idahostatejournal.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Trump says his deportation policy  might have been too tough  for voters in the election",
-      "url": "https://mymotherlode.com/news/national/general-election/11293330/trump-says-his-deportation-policy-might-have-been-too-tough-for-voters-in-the-election.html",
-      "source": "mymotherlode.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Post - Election Verdict : Why The Left Cant Win This",
-      "url": "http://www.rhema.co.nz/media/podcast/post-election-verdict-why-the-left-cant-win-this",
-      "source": "rhema.co.nz",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Malaysian ex - PM wins house arrest order in 1MDB case",
-      "url": "http://www.londonmercury.com/news/279416426/malaysian-ex-pm-wins-house-arrest-order-in-1mdb-case",
-      "source": "londonmercury.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Big Build Royal Commission hearings underway",
-      "url": "https://www.abc.net.au/listen/programs/worldtoday/big-build-royal-commission-hearings-underway/107364360",
-      "source": "abc.net.au",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "South Africa : Trump Trade Decision Could Hurt Rural Families , Warns Azania Movement",
-      "url": "https://allafrica.com/stories/202611090073.html",
-      "source": "allafrica.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Rubio says Trump war against Iran not  necessarily popular  but needed to stop a nuclear threat",
-      "url": "https://mymotherlode.com/news/national/11293302/rubio-says-trumps-war-against-iran-not-necessarily-popular-but-needed-to-stop-a-nuclear-threat.html",
-      "source": "mymotherlode.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Trump says his deportation policy  might have been too tough  for voters",
-      "url": "https://www.cotswoldjournal.co.uk/news/national/26710164.trump-says-deportation-policy-might-tough-voters",
-      "source": "cotswoldjournal.co.uk",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Strathcona Resources Ltd . Announces Agreement to Acquire Greenfire Resources Ltd .",
-      "url": "https://www.prnewswire.com/news-releases/strathcona-resources-ltd-announces-agreement-to-acquire-greenfire-resources-ltd-302932925.html",
-      "source": "prnewswire.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Arab News | Trump asked Netanyahu to move on Gaza peace plan in post - election call – Axios",
-      "url": "https://www.arabnews.com/middle-east/trump-asked-netanyahu-to-move-on-gaza-peace-plan-in-post-election-call-axios-3010662",
-      "source": "arabnews.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Trump  only kidding  over press role offer to Dana White",
-      "url": "https://www.rte.ie/news/world/2026/1109/1598470-trump-dana-joke",
-      "source": "rte.ie",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "An era of Zionism , solidarity , friendship : Eisenkot after he receives mandate to form Israel next govt",
-      "url": "http://www.arabherald.com/news/279420917/an-era-of-zionism-solidarity-friendship-eisenkot-after-he-receives-mandate-to-form-israel-next-govt",
-      "source": "arabherald.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "2027 : Fubara has betrayed Rivers people , committed political suicide – Akpobari – The Sun Nigeria",
-      "url": "https://thesun.ng/2027-fubara-has-betrayed-rivers-people-committed-political-suicide-akpobari",
-      "source": "thesun.ng",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Malaysian ex - PM wins house arrest order in 1MDB case",
-      "url": "http://www.arabherald.com/news/279416426/malaysian-ex-pm-wins-house-arrest-order-in-1mdb-case",
-      "source": "arabherald.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "( CIIE ) Economic Watch : Buoyed by zero tariffs , African exporters eye bigger China market - Xinhua",
-      "url": "https://english.news.cn/20261109/9d06adfacfa54171b78aa2f99ae86760/c.html",
-      "source": "english.news.cn",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Trump says his deportation policy  might have been too tough  for voters",
-      "url": "https://www.clactonandfrintongazette.co.uk/news/national/26710164.trump-says-deportation-policy-might-tough-voters",
-      "source": "clactonandfrintongazette.co.uk",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Trump says his deportation policy  might have been too tough  for voters",
-      "url": "https://www.ealingtimes.co.uk/news/national/26710164.trump-says-deportation-policy-might-tough-voters",
-      "source": "ealingtimes.co.uk",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "China extends suspension of 24 pct additional tariff on U . S . goods for two months - Xinhua",
-      "url": "https://english.news.cn/20261109/4c85025bfdf944c5aab884cc444abb7c/c.html",
-      "source": "english.news.cn",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Somerset housing target could be cut by around 15 , 000 homes",
-      "url": "https://www.somersetcountygazette.co.uk/news/26707715.somerset-housing-target-cut-around-15-000-homes",
-      "source": "somersetcountygazette.co.uk",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Democrats Eye Senate Expansion In 2028 After Midterm Wins",
-      "url": "https://wtkg.iheart.com/content/2026-11-09-democrats-eye-senate-expansion-in-2028-after-midterm-wins",
-      "source": "wtkg.iheart.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Saline County voters reject ballot measure to cut property tax funding for library system | The Arkansas Democrat - Gazette",
-      "url": "https://www.arkansasonline.com/news/2026/nov/08/saline-county-voters-reject-cut-funding-library-system",
-      "source": "arkansasonline.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "South Africa : Kabila Accused of Betraying South Africa Over Congo Rebel Links",
-      "url": "https://allafrica.com/stories/202611090083.html",
-      "source": "allafrica.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Trump says deportations were  too tough , hurt him during midterms – NBC 6 South Florida",
-      "url": "https://www.nbcmiami.com/news/politics/trump-says-deportations-hurt-him-during-midterms/3885473",
-      "source": "nbcmiami.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Head to Head Comparison : Mattel ( NASDAQ : MAT ) & Interactive Strength ( NASDAQ : TRNR )",
-      "url": "https://www.tickerreport.com/banking-finance/13655798/head-to-head-comparison-mattel-nasdaqmat-interactive-strength-nasdaqtrnr.html",
-      "source": "tickerreport.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "WeRide to Report Third Quarter 2026 Financial Results on Friday , November 20 , 2026",
-      "url": "https://www.manilatimes.net/2026/11/09/tmt-newswire/globenewswire/weride-to-report-third-quarter-2026-financial-results-on-friday-november-20-2026/2464881",
-      "source": "manilatimes.net",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "CVS to separate pharmacy chain from Aetna , Caremark businesses",
-      "url": "http://www.australiannews.net/news/279411586/cvs-to-separate-pharmacy-chain-from-aetna-caremark-businesses",
-      "source": "australiannews.net",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Comparing Caleres ( NYSE : CAL ) & Lovesac ( NASDAQ : LOVE )",
-      "url": "https://www.dailypolitical.com/2026/11/08/comparing-caleres-nysecal-lovesac-nasdaqlove.html",
-      "source": "dailypolitical.com",
-      "published": "2026-11-09T06:00:00+00:00",
-      "category": "Business"
     }
   ]
 }
