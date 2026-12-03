@@ -1,10 +1,968 @@
 {
-  "updated": "2026-12-02T02:36+00:00",
+  "updated": "2026-12-03T07:26+00:00",
   "errors": [
-    "Business: HTTPError",
     "Politics: HTTPError"
   ],
   "stories": [
+    {
+      "title": "Big Christmas parties are slowly disappearing , and that a good thing",
+      "url": "https://www.brisbanetimes.com.au/business/workplace/big-christmas-parties-are-slowly-disappearing-and-that-s-a-good-thing-20261203-p61jjh.html",
+      "source": "brisbanetimes.com.au",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Just one more hurdle before markets face the US jobs report",
+      "url": "https://investinglive.com/news/just-one-more-hurdle-before-markets-face-the-us-jobs-report",
+      "source": "investinglive.com",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Bengaluru may face drinking water crisis in 90 days , says MLA CN Ashwath Narayan | Bengaluru News",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-may-face-drinking-water-crisis-in-90-days-says-mla-cn-ashwath-narayan/articleshow/136385670.cms",
+      "source": "timesofindia.indiatimes.com",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "China and North Korea draw closer as Xi and Kim agree to deepen co - operation",
+      "url": "https://www.asiaone.com/china/china-and-north-korea-draw-closer-xi-and-kim-agree-deepen-co-operation",
+      "source": "asiaone.com",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "NZ Govt Bond tender number 1020 results",
+      "url": "https://www.interest.co.nz/bonds/141324/nz-govt-bond-tender-1020-tender-date-3-dec-2026",
+      "source": "interest.co.nz",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "For Warren Buffett , 55th and Farnam Street was home sweet home",
+      "url": "https://www.chicoer.com/2026/12/02/warren-buffett-home",
+      "source": "chicoer.com",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Street Art Doesnt Always Make a City Better",
+      "url": "https://flaglerlive.com/street-art",
+      "source": "flaglerlive.com",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Texas burglary suspect said he was on a  Grand Theft Auto  mission , police say",
+      "url": "https://www.fox26houston.com/news/texas-burglary-suspect-said-he-was-grand-theft-auto-mission-police-say",
+      "source": "fox26houston.com",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "What happens to Berkshire Hathaway after Warren Buffett death ?",
+      "url": "https://www.straitstimes.com/world/united-states/warren-buffetts-death-isnt-expected-to-lead-to-big-changes-at-berkshire-hathaway-right-away",
+      "source": "straitstimes.com",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "35 - year - old repeat violent offender accused of committing murder while free from jail on 4 felony bonds",
+      "url": "https://www.fox26houston.com/news/35-year-old-repeat-violent-offender-accused-committing-murder-while-free-from-jail-4-felony-bonds",
+      "source": "fox26houston.com",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "TCS , Grasim , LTM : Top stocks to trade Check key levels , target price & stop loss",
+      "url": "https://www.businesstoday.in/markets/trending-stocks/story/tcs-grasim-ltm-top-stocks-to-trade-check-key-levels-target-price-stop-loss-570880-2026-12-03",
+      "source": "businesstoday.in",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "For Warren Buffett , 55th and Farnam Street was home sweet home",
+      "url": "https://www.advocate-news.com/2026/12/02/warren-buffett-home",
+      "source": "advocate-news.com",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Amazon lays off hundreds in HR , corporate and retail roles",
+      "url": "https://www.columbian.com/news/2026/dec/02/amazon-lays-off-hundreds-in-hr-corporate-and-retail-roles",
+      "source": "columbian.com",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Teams getting a lot more done : As job markets become more uncertain , Zerodha Nikhil Kamath warns fresh graduates",
+      "url": "https://www.businesstoday.in/jobs/story/teams-getting-a-lot-more-done-as-job-markets-become-more-uncertain-zerodhas-nikhil-kamath-warns-freshers-570881-2026-12-03",
+      "source": "businesstoday.in",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Dr Rajendra Prasad Birth Anniversary : The first President of India",
+      "url": "https://organiser.org/2026/12/03/429842/bharat/dr-rajendra-prasad-birth-anniversary-first-president-who-chose-simplicity-over-power-and-service-over-privilege",
+      "source": "organiser.org",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Are there more victims ? Where the investigation stands after remains of 4 missing women found in Michigan home",
+      "url": "https://www.fox61.com/article/news/nation-world/missing-women-remains-found-michigan-investigation/507-1820f416-e19e-4e21-b981-4e651b4ac1ac",
+      "source": "fox61.com",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Forget Antalya : London Is Where The EU Really Has To Stand Its Ground",
+      "url": "https://cleantechnica.com/2026/12/02/forget-antalya-london-is-where-the-eu-really-has-to-stand-its-ground",
+      "source": "cleantechnica.com",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "China central bank to assess AI impact , keep policy supportive , governor says",
+      "url": "https://ksevradio.com/chinas-central-bank-to-assess-ai-impact-keep-policy-supportive-governor-says",
+      "source": "ksevradio.com",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "The NFL Needs a Free Speech Encroachment Rule",
+      "url": "https://hotair.com/headlines/2026/12/02/the-nfl-needs-a-free-speech-encroachment-rule-n3821493",
+      "source": "hotair.com",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Norristown passes nearly $48 . 6M 2027 budget without tax increase",
+      "url": "https://www.mainlinemedianews.com/2026/12/02/norristown-passes-nearly-48-6m-2027-budget-without-tax-increase",
+      "source": "mainlinemedianews.com",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Bendemeer General Store to close before the end of the year . | Glen Innes Examiner",
+      "url": "https://www.gleninnesexaminer.com.au/story/9396214/bendemeer-general-store-to-close-before-the-end-of-the-year",
+      "source": "gleninnesexaminer.com.au",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Watchdog finds ICE  weakened officer readines by sharply cutting training for hiring spree",
+      "url": "https://www.troyrecord.com/2026/12/02/us-ice-training",
+      "source": "troyrecord.com",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Hot Water , Done Right : Meet the 2026 Excellence in Advanced Water Heating Award Winners",
+      "url": "https://cleantechnica.com/2026/12/02/hot-water-done-right-meet-the-2026-excellence-in-advanced-water-heating-award-winners",
+      "source": "cleantechnica.com",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "ICE hiring surge cut officer training , watchdog finds",
+      "url": "https://www.straitstimes.com/world/united-states/trumps-ice-hiring-surge-came-with-steep-cuts-to-officer-training-watchdog-finds",
+      "source": "straitstimes.com",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Trained electricians earn more than entry - level engineers due to shortage of those skill : FICCI President",
+      "url": "https://www.thehindu.com/incoming/trained-electricians-earn-more-than-entry-level-engineers-due-to-shortage-of-those-skills-ficci-president/article71769183.ece",
+      "source": "thehindu.com",
+      "published": "2026-12-03T03:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "South Africa niche Islamic finance market is regionally significant",
+      "url": "https://tradearabia.com:443/News/490785/South-Africa%E2%80%99s-niche-Islamic-finance-market-is-regionally-significant/BANK",
+      "source": "tradearabia.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "For Warren Buffett , 55th and Farnam Street was home sweet home",
+      "url": "https://www.wral.com/news/ap/229f4-for-warren-buffett-55th-and-farnam-street-was-home-sweet-home",
+      "source": "wral.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Americans gave $4 . 4B on GivingTuesday as participation rose for the annual day of nonprofit support",
+      "url": "https://www.wral.com/news/ap/2a374-americans-gave-4-4b-on-givingtuesday-as-participation-rose-for-the-annual-day-of-nonprofit-support",
+      "source": "wral.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Buzzing stocks : Jio Platforms , Accenture venture , Happiest Minds merger , NTPC deal ; 12 stocks to watch",
+      "url": "https://www.thehindubusinessline.com/markets/buzzing-stocks-bse-happiest-minds-spicejet-kpi-green-shakti-pumps-among-12-stocks-in-focus/article71771709.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Illinois lawmakers file new Bears stadium bill : Here what we know",
+      "url": "https://www.fox32chicago.com/news/illinois-lawmakers-unveil-new-bears-stadium-bill-heres-what-we-know",
+      "source": "fox32chicago.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Stock Market Today Live , December 3 : Stock to buy today : ABB India",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-3rd-december-2026/article71769399.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Chicago Bears stadium bill unveiled in Illinois Senate",
+      "url": "https://www.chicagotribune.com/2026/12/02/bears-stadium-veto-session-legislation",
+      "source": "chicagotribune.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Asian Market Rebound Battles Into Sixth Day as Nvidia and Fed Loom Large",
+      "url": "https://english.kontan.co.id/news/asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large",
+      "source": "english.kontan.co.id",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Senegal migrant boat disaster leaves dozens dead",
+      "url": "http://www.milwaukeesun.com/news/279477775/senegal-migrant-boat-disaster-leaves-dozens-dead",
+      "source": "milwaukeesun.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Analysis : The cost of defending the Rupiah - Academia",
+      "url": "http://www.thejakartapost.com/opinion/2026/12/03/analysis-the-cost-of-defending-the-rupiah",
+      "source": "thejakartapost.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "5 On Your Side : Why do 90 % of Trump accounts remain unclaimed ?",
+      "url": "https://www.wral.com/consumer/5onyourside/unclaimed-investment-accounts-trump-530a-savings-money-december-2026",
+      "source": "wral.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "For Warren Buffett , 55th and Farnam Street was home sweet home",
+      "url": "https://www.citizensvoice.com/2026/12/02/warren-buffett-home",
+      "source": "citizensvoice.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "When we uphold Article 33 but turn a blind eye to Article 27 - Academia",
+      "url": "http://www.thejakartapost.com/opinion/2026/12/03/when-we-uphold-article-33-but-turn-a-blind-eye-to-article-27",
+      "source": "thejakartapost.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Besse Lofts , Pittsburg new student housing , comes with no city cost",
+      "url": "https://www.koamnewsnow.com/news/top-stories/besse-lofts-pittsburgs-new-student-housing-comes-with-no-city-cost/article_bdca674f-ebc4-46d5-96f9-53b86eaf6122.html",
+      "source": "koamnewsnow.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Is SEBI moving too fast ? - The HinduBusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/is-sebi-moving-too-fast/article71770208.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "VUSD approves agreements with labor unions at special meeting , avoiding strike",
+      "url": "https://www.ojaivalleynews.com/news/county/vusd-approves-agreements-with-labor-unions-at-special-meeting-avoiding-strike/article_1f979be1-1ddc-4641-a4f7-1dea65c9fbba.html",
+      "source": "ojaivalleynews.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Wages , jobs natural fallout of investment and manufacturing increasing , says FICCI President Sankar",
+      "url": "https://www.thehindubusinessline.com/todays-paper/tp-economy/wages-jobs-natural-fallout-of-investment-and-manufacturing-increasing-says-ficci-president-sankar/article71769045.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Amazon latest layoffs may affect 100 - 150 employees in India",
+      "url": "https://economictimes.indiatimes.com/tech/technology/amazons-latest-layoffs-may-affect-100-150-employees-in-india/articleshow/136382884.cms",
+      "source": "economictimes.indiatimes.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Amazon cuts more jobs across Kindle , books , HR and other divisions",
+      "url": "https://www.fox32chicago.com/news/amazon-job-cuts-across-divisions",
+      "source": "fox32chicago.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "WV American Water begins Kanawha Falls PSD repairs ; controversial PSD sales still not finalized",
+      "url": "https://woay.com/wv-american-water-begins-kanawha-falls-psd-repairs-controversial-psd-sales-still-not-finalized",
+      "source": "woay.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Nada Miami asks : who gets to work here ?",
+      "url": "https://www.theartnewspaper.com/2026/12/02/nada-miami-asks-who-gets-to-work-here",
+      "source": "theartnewspaper.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Amazon cuts more jobs across Kindle , books , HR and other divisions",
+      "url": "https://www.fox13seattle.com/news/amazon-job-cuts-across-divisions",
+      "source": "fox13seattle.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Stearns County Residents Push Back on 6 . 8 % Property Tax Levy Increase",
+      "url": "https://knsiradio.com/2026/12/02/stearns-county-residents-push-back-on-6-8-property-tax-levy-increase",
+      "source": "knsiradio.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Dan Clancy to step down as Twitch CEO : Here why the former NASA researcher is leaving and how much he earned at the live streamer",
+      "url": "https://economictimes.indiatimes.com/world/us/dan-clancy-to-step-down-as-twitch-ceo-heres-why-the-former-nasa-researcher-is-leaving-and-how-much-he-earned-at-the-live-streamer/articleshow/136396897.cms",
+      "source": "economictimes.indiatimes.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Petrol Pumps Have Become Pakistan Favourite Tax Collector",
+      "url": "https://dailytimes.com.pk/1590409/petrol-pumps-have-become-pakistans-favourite-tax-collector",
+      "source": "dailytimes.com.pk",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "OpenAI and SpaceX strike deal to bring GPT - 6 models to Grok Build",
+      "url": "https://www.thenews.com.pk/latest/1426154-openai-and-spacex-strike-deal-to-bring-gpt-6-models-to-grok-build",
+      "source": "thenews.com.pk",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "County committee advances plan to merge Central Cass and Mapleton school districts",
+      "url": "https://froggyweb.com/2026/12/02/county-committee-advances-plan-to-merge-central-cass-and-mapleton-school-districts",
+      "source": "froggyweb.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Cleveland - Cliffs to undergo leadership changes in 2027",
+      "url": "https://wtov9.com/news/local/cleveland-cliffs-to-undergo-leadership-changes-in-2027",
+      "source": "wtov9.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Gov . Kotek $45B recommended budget pushes for major economic development , education investments",
+      "url": "https://portlandtribune.com/2026/12/02/gov-koteks-45b-recommended-budget-pushes-for-major-economic-development-education-investments",
+      "source": "portlandtribune.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Christopher Nolan defends Tom Cruise box office failure  Digger",
+      "url": "https://dailytimes.com.pk/1590561/christopher-nolan-defends-tom-cruises-box-office-failure-digger",
+      "source": "dailytimes.com.pk",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Tata Steel to retain high - margin businesses in revised APL Apollo deal",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-steel-to-retain-high-margin-businesses-in-revised-apl-apollo-deal/articleshow/136396382.cms",
+      "source": "economictimes.indiatimes.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "B . C . orders hundreds of thousands of public sector workers back to office",
+      "url": "https://vancouversun.com/news/b-c-orders-hundreds-of-thousands-of-public-sector-workers-back-to-office",
+      "source": "vancouversun.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Jersey City hospital operator accused of  illegal  actions to face reckoning from state",
+      "url": "https://gothamist.com/news/jersey-city-hospital-operator-facing-state-crackdown-after-latest-attempt-to-reopen",
+      "source": "gothamist.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "WA university merger : Curtin Vice Chancellor Harlene Hayne slams business case as flawed",
+      "url": "https://www.smh.com.au/national/western-australia/curtin-vice-chancellor-lashes-wa-s-uni-merger-case-as-magic-pudding-20261203-p61ji4.html",
+      "source": "smh.com.au",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Best Buy Reverses Course and Will Restock Blu - rays Nationwide",
+      "url": "https://www.cnet.com/tech/home-entertainment/best-buy-4k-blu-rays",
+      "source": "cnet.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Johnny Depp  Ebenezer  Hits Major Box Office Milestone After Leaving 500+ Theaters",
+      "url": "https://movieweb.com/ebenezer-december-2026-box-office",
+      "source": "movieweb.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "What Philadelphia needs to do to keep Gen Z residents",
+      "url": "https://whyy.org/articles/philadelphia-gen-z-residents",
+      "source": "whyy.org",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "AI cuts startup R & D costs ; Investors trim tech stakes",
+      "url": "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/ai-cuts-startups-rd-costs-investors-trim-tech-stakes/articleshow/136396886.cms",
+      "source": "economictimes.indiatimes.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "ROSEN , A TOP RANKED LAW FIRM , Encourages Guggenheim Strategic Opportunities ...",
+      "url": "https://www.pr-inside.com/rosen-a-top-ranked-law-firm-encourages-guggenheim-strategic-opportunities-r5250075.htm",
+      "source": "pr-inside.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Smartphone Companies Staring Down Double - Digit Drops Due to RAM Constraints",
+      "url": "https://www.cnet.com/tech/mobile/smartphone-companies-double-digit-drops-ramageddon",
+      "source": "cnet.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "New Westmoreland prison warden commits to change and stability",
+      "url": "https://www.wtae.com/article/new-westmoreland-prison-warden/74593018",
+      "source": "wtae.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Are there more victims ? Where the investigation stands after remains of 4 missing women found in Michigan home",
+      "url": "https://www.wltx.com/article/news/nation-world/missing-women-remains-found-michigan-investigation/507-1820f416-e19e-4e21-b981-4e651b4ac1ac",
+      "source": "wltx.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Trump keeps donating his $400K salary for the cameras . Billions made from crypto , ordinary investors left holding the bag . Now a possible capital gains tax cut . Convenient timing .",
+      "url": "https://www.investmentwatchblog.com/trump-keeps-donating-his-400k-salary-for-the-cameras-billions-made-from-crypto-ordinary-investors-left-holding-the-bag-now-a-possible-capital-gains-tax-cut-convenient-timing",
+      "source": "investmentwatchblog.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Django The Boxer Mix Is Up For Adoption In Billings",
+      "url": "https://mooseradio.com/ixp/109/p/django-boxer-mix-adoption-billings",
+      "source": "mooseradio.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Bradley County new $60M rehabilitation hospital to begin admitting patients this month , officials say",
+      "url": "https://www.timesfreepress.com/news/2026/dec/02/clevelands-new-60m-rehabilitation-hospital-to-begin-admitting-patients-this-month-officials-say",
+      "source": "timesfreepress.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Report details potential labor market impact of AI in Washington state",
+      "url": "http://www.chronline.com/stories/report-details-potential-labor-market-impact-of-ai-in-washington-state,412667",
+      "source": "chronline.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "India growth defies global headwinds - The HinduBusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/indias-growth-defies-global-headwinds/article71770226.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Trump ICE hiring surge came with steep cuts to officer training , watchdog finds | Nation & World",
+      "url": "http://www.hngnews.com/nation_world/trump-s-ice-hiring-surge-came-with-steep-cuts-to-officer-training-watchdog-finds/article_021880d5-a9f7-58ed-bf56-94ddac48d9ab.html",
+      "source": "hngnews.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Definition issues in Census urban data - The HinduBusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/definition-issues-in-census-urban-data/article71770115.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Unfair dismissal : Are employers ready for the new rules ?",
+      "url": "https://www.personneltoday.com/hr/unfair-dismissal-are-employers-ready-for-the-new-rules",
+      "source": "personneltoday.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Django The Boxer Mix Is Up For Adoption In Billings",
+      "url": "https://kmmsam.com/ixp/109/p/django-boxer-mix-adoption-billings",
+      "source": "kmmsam.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Watchdog : Trump ICE hiring surge came with steep cuts to officer training",
+      "url": "https://www.wtae.com/article/ice-hiring-surge-cuts-to-training-watchdog/74594949",
+      "source": "wtae.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "New rules could help California workers , but state opposes",
+      "url": "https://nypost.com/2026/12/02/opinion/new-rules-could-help-california-workers-but-the-state-stands-in-the-way",
+      "source": "nypost.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Prez Murmu to confer national awards for empowerment of persons with disabilities today",
+      "url": "https://www.prokerala.com/news/articles/a1844089.html",
+      "source": "prokerala.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Australia fending off another economic slowdown - with rising inflation , interest rates and unemployment , and falling house prices - 03 - Dec - 2026",
+      "url": "https://home.nzcity.co.nz/news/article.aspx?id=459168",
+      "source": "home.nzcity.co.nz",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Eurozone unemployment unexpectedly surges to 6 . 6 %, its highest level in 3 years .",
+      "url": "https://www.investmentwatchblog.com/eurozone-unemployment-unexpectedly-surges-to-6-6-its-highest-level-in-3-years",
+      "source": "investmentwatchblog.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Iran warns it will target regional infrastructure if its facilities are attacked",
+      "url": "https://dailytimes.com.pk/1590445/iran-warns-it-will-target-regional-infrastructure-if-its-facilities-are-attacked",
+      "source": "dailytimes.com.pk",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Rapid Transit expands on - demand service across Macon - Bibb County 41NBC News",
+      "url": "https://www.41nbc.com/macon-bibb-rapid-transit-expanded-service-area",
+      "source": "41nbc.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "AP News in Brief at 9 : 04 p . m . EST",
+      "url": "http://www.hngnews.com/nation_world/ap-news-in-brief-at-9-04-p-m-est/article_bc0fdbf1-f6c3-5aee-b3a8-c42a0fdf9e0c.html",
+      "source": "hngnews.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Are there more victims ? Criminologist weighs in after remains of 4 missing women found at Michigan home",
+      "url": "https://www.wzzm13.com/article/news/investigations/are-there-more-victims-criminologist-weighs-in-after-four-missing-women-found-dead-at-michigan-home/69-18d2c187-726e-443c-9a65-4cf386927cd6",
+      "source": "wzzm13.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "HasJames Franco loosened woke chokehold on cinema ?",
+      "url": "https://www.spiked-online.com/2026/12/03/has-james-franco-helped-kill-off-woke-cinema",
+      "source": "spiked-online.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "où sont les neiges dantan ? | Your Democracy",
+      "url": "https://www.yourdemocracy.net.au/drupal/node/62073",
+      "source": "yourdemocracy.net.au",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "South Carolina military community generates $44 . 8 billion in annual economic impact , study finds",
+      "url": "https://www.wltx.com/article/news/local/south-carolina-military-economic-impact-study/101-8520c9a2-5266-4f9c-881f-6c3504cb825b",
+      "source": "wltx.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "World Watch | The Shillong Times",
+      "url": "https://theshillongtimes.com/2026/12/03/world-watch-954",
+      "source": "theshillongtimes.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Django The Boxer Mix Is Up For Adoption In Billings",
+      "url": "https://bozemanskissfm.com/ixp/109/p/django-boxer-mix-adoption-billings",
+      "source": "bozemanskissfm.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Ontario court approves $140 - million sale of Eagle Gold Mine , years after waste spill",
+      "url": "https://www.pentictonherald.ca/news/national_news/article_bf9108c7-e422-5969-a922-6a711d7feada.html",
+      "source": "pentictonherald.ca",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Are there more victims ? Where the investigation stands after remains of 4 missing women found in Michigan home",
+      "url": "https://www.wbir.com/article/news/nation-world/missing-women-remains-found-michigan-investigation/507-1820f416-e19e-4e21-b981-4e651b4ac1ac",
+      "source": "wbir.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Watchdog finds ICE  weakened officer readines by sharply cutting training for hiring spree",
+      "url": "https://www.citizensvoice.com/2026/12/02/us-ice-training",
+      "source": "citizensvoice.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Are there more victims ? Where the investigation stands after remains of 4 missing women found in Michigan home",
+      "url": "https://www.10tv.com/article/news/nation-world/missing-women-remains-found-michigan-investigation/507-1820f416-e19e-4e21-b981-4e651b4ac1ac",
+      "source": "10tv.com",
+      "published": "2026-12-03T02:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "For Warren Buffett , 55th and Farnam Street was home sweet home",
+      "url": "https://www.dailyherald.com/2026/12/02/warren-buffett-home",
+      "source": "dailyherald.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Pantabangan reservoir eyed as major tilapia hub",
+      "url": "https://www.manilatimes.net/2026/12/03/business/agribusiness/pantabangan-reservoir-eyed-as-major-tilapia-hub/2482580",
+      "source": "manilatimes.net",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Global Market Today : Asian stocks post modest gains , oil advances",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-post-modest-gains-oil-advances/articleshow/136396125.cms",
+      "source": "economictimes.indiatimes.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Warren Buffett Mastered And Outlived The Age Of Fundamental Investing",
+      "url": "https://www.zerohedge.com/markets/warren-buffett-mastered-and-outlived-age-fundamental-investing",
+      "source": "zerohedge.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "For Warren Buffett , 55th and Farnam Street was home sweet home",
+      "url": "https://www.republicanherald.com/2026/12/02/warren-buffett-home",
+      "source": "republicanherald.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "First Nations warn Carney government to stay the course on open - net fish farm ban | The Interior News",
+      "url": "https://interior-news.com/2026/12/02/first-nations-warn-carney-government-to-stay-the-course-on-open-net-fish-farm-ban",
+      "source": "interior-news.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "GMG Engages Fundamental Research Corp . to Initiate Equity Research Coverage",
+      "url": "https://www.northernnews.ca/press-releases/newsfile/gmg-engages-fundamental-research-corp-to-initiate-equity-research-coverage",
+      "source": "northernnews.ca",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Supreme Court Weighs Whether AR - 15 Bans Violate Second Amendment",
+      "url": "https://www.wandtv.com/2026/12/02/dozen-states-could-be-affected-by-this-supreme-court-gun-case",
+      "source": "wandtv.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "GMG Engages Fundamental Research Corp . to Initiate Equity Research Coverage",
+      "url": "https://www.owensoundsuntimes.com/press-releases/newsfile/gmg-engages-fundamental-research-corp-to-initiate-equity-research-coverage",
+      "source": "owensoundsuntimes.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "First Nations warn Carney government to stay the course on open - net fish farm ban",
+      "url": "https://mapleridgenews.com/2026/12/02/first-nations-warn-carney-government-to-stay-the-course-on-open-net-fish-farm-ban",
+      "source": "mapleridgenews.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "EIA weekly data : ethanol production up 1 %, stocks down 1 %, exports unchanged",
+      "url": "https://ethanolproducer.com/articles/eia-weekly-data-ethanol-production-up-1-stocks-down-1-exports-unchanged",
+      "source": "ethanolproducer.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Pre - market action : Here the trade setup for today session",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/pre-market-action-heres-the-trade-setup-for-todays-session/articleshow/136388873.cms",
+      "source": "economictimes.indiatimes.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "MGM CEO Bill Hornbuckle : U . S . Policy Is Driving Away Visitors",
+      "url": "https://skift.com/2026/12/02/mgm-ceo-bill-hornbuckle-u-s-policy-is-driving-away-visitors",
+      "source": "skift.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Dan Houser and Lazlow Reunite on an Open - World Satire",
+      "url": "https://bravenewcoin.com/insights/dan-houser-lazlow-absurdaverse-open-world-game",
+      "source": "bravenewcoin.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "First Nations warn Carney government to stay the course on open - net fish farm ban",
+      "url": "https://peacearchnews.com/2026/12/02/first-nations-warn-carney-government-to-stay-the-course-on-open-net-fish-farm-ban",
+      "source": "peacearchnews.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Supreme Court seems split on whether assault weapons bans violate the Second Amendment",
+      "url": "https://www.pressherald.com/2026/12/02/supreme-court-seems-split-on-whether-assault-weapons-bans-violate-the-second-amendment",
+      "source": "pressherald.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "House Republicans close in on stock trading ban that would include the White House",
+      "url": "https://www.channel3000.com/news/house-republicans-close-in-on-stock-trading-ban-that-would-include-the-white-house/article_c2968d66-9140-59e3-b332-582df8f3e0e8.html",
+      "source": "channel3000.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "What next after the AI - led sell - off ?",
+      "url": "https://www.businesstimes.com.sg/opinion-features/what-next-after-ai-led-sell",
+      "source": "businesstimes.com.sg",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Land transfer would allow city to build parking garage on Valley Ave .",
+      "url": "https://www.winchesterstar.com/winchester_star/land-transfer-would-allow-city-to-build-parking-garage-on-valley-ave/article_9eb8a160-524c-5643-932a-521c8a25e2c3.html",
+      "source": "winchesterstar.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Largecaps lead market rally as mid , smallcaps lag behind",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/bluechips-lead-mid-smallcaps-play-second-fiddle/articleshow/136396025.cms",
+      "source": "economictimes.indiatimes.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "New stock trading restrictions for Congress show signs of life – NBC10 Philadelphia",
+      "url": "https://www.nbcphiladelphia.com/news/politics/new-stock-trading-restrictions-congress-president/4506514",
+      "source": "nbcphiladelphia.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Dean Murray promoted at RiverStone International",
+      "url": "https://www.royalgazette.com/reinsurance/business/article/20261202/dean-murray-promoted-at-riverstone-international",
+      "source": "royalgazette.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Platypus and Hype DC owner Accent Group reports $2 . 6m loss for NZ business as takeover fight continues",
+      "url": "https://www.nzherald.co.nz/business/platypus-and-hype-dc-owner-accent-group-reports-26m-loss-for-nz-business-as-takeover-fight-continues/premium/PSC44TSXDZBJXLSVHWYPCVWCEU",
+      "source": "nzherald.co.nz",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Ventas Prices Cdn$400 Million of 4 . 60 % Senior Notes Due 2032",
+      "url": "https://www.northernnews.ca/press-releases/business-wire/ventas-prices-cdn400-million-of-4-60-senior-notes-due-2032",
+      "source": "northernnews.ca",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "AJA Newsbites – December 3 , 2026",
+      "url": "https://theasian.asia/archives/205719",
+      "source": "theasian.asia",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Goldrea Resources Corp .: Goldrea Adds Another Golden Triangle Property",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70290542-goldrea-resources-corp-goldrea-adds-another-golden-triangle-property-296.htm",
+      "source": "finanznachrichten.de",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Budget cuts and closures ? NYC public schools face an uncertain future in Mamdani era as enrollment plunges",
+      "url": "https://www.amny.com/politics/budget-cuts-school-closures-mamdani-nyc",
+      "source": "amny.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Flock Safety lays off 28 % of staff",
+      "url": "https://www.channel3000.com/news/flock-safety-lays-off-28-of-staff/article_3dbd5d2a-c5eb-4de1-9e74-8db520fca304.html",
+      "source": "channel3000.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Why Warren Buffett largely stayed away from India booming economy",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-legacy-one-visit-the-paytm-loss-and-ajit-jain/articleshow/136395704.cms",
+      "source": "economictimes.indiatimes.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "FarMart raises $35 million months after turning Ebitda profitable",
+      "url": "https://www.business-standard.com/companies/start-ups/farmart-raises-35-million-months-after-turning-ebitda-profitable-126120200810_1.html",
+      "source": "business-standard.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Asia - Pacific IPOs dont perform well after their debuts , says a study",
+      "url": "https://www.businesstimes.com.sg/companies-markets/asia-pacific-weakest-region-ipos-aftermarket-capital-group",
+      "source": "businesstimes.com.sg",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Mayor Brandon Johnson campaign questions CFL endorsement",
+      "url": "https://www.dailyherald.com/2026/12/02/cfl-endorsement",
+      "source": "dailyherald.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Delta Air Lines announces Seattle - Singapore route for Q4 2027 with more premium seats",
+      "url": "https://www.businesstimes.com.sg/singapore/delta-air-lines-unveils-seattle-singapore-route-focus-premium-seats-q4-2027",
+      "source": "businesstimes.com.sg",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Can Encube Ethicals IPO deliver long - term growth for high - risk investors ?",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-encube-ethicals-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136396261.cms",
+      "source": "economictimes.indiatimes.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Ventas Prices Cdn$400 Million of 4 . 60 % Senior Notes Due 2032",
+      "url": "https://www.owensoundsuntimes.com/press-releases/business-wire/ventas-prices-cdn400-million-of-4-60-senior-notes-due-2032",
+      "source": "owensoundsuntimes.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "The Hindu Morning Digest : December 3 , 2026",
+      "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-3-2026/article71770620.ece",
+      "source": "thehindu.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "PharmaCorp Enters Into Definitive Agreement to Acquire a PharmaChoice Canada - Bannered Pharmacy in Western Canada and Provides Acquisition Pipeline Update",
+      "url": "https://www.northernnews.ca/press-releases/globe-newswire/pharmacorp-enters-into-definitive-agreement-to-acquire-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update",
+      "source": "northernnews.ca",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "iSpecimen Launches AI Agent to Identify Disease - Linked Proteins in Its Marketplace",
+      "url": "https://www.northernnews.ca/press-releases/newsfile/ispecimen-launches-ai-agent-to-identify-disease-linked-proteins-in-its-marketplace",
+      "source": "northernnews.ca",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Descartes Announces Fiscal 2027 Third Quarter Financial Results",
+      "url": "https://www.northernnews.ca/press-releases/globe-newswire/descartes-announces-fiscal-2027-third-quarter-financial-results",
+      "source": "northernnews.ca",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Hillel International Sarah Fried tapped to lead RootOne",
+      "url": "https://ejewishphilanthropy.com/hillel-internationals-sarah-fried-tapped-to-lead-rootone",
+      "source": "ejewishphilanthropy.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Lessons on wealth , work , life from the financial philosophy of Warren Buffett",
+      "url": "https://www.hindustantimes.com/india-news/lessons-on-wealth-work-life-from-the-financial-philosophy-of-warren-buffett-101796259597452.html",
+      "source": "hindustantimes.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "What kind of legacy did Warren Buffett leave behind ?",
+      "url": "https://www.themarysue.com/warren-buffett-changed-wall-street-forever-before-dying-at-96-yet-those-who-knew-him-say-his-greatest-legacy-extended-far-beyond-the-money",
+      "source": "themarysue.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "B . C . orders hundreds of thousands of public sector workers back to office",
+      "url": "https://vancouversun.com:443/news/b-c-orders-hundreds-of-thousands-of-public-sector-workers-back-to-office",
+      "source": "vancouversun.com",
+      "published": "2026-12-03T01:30:00+00:00",
+      "category": "Business"
+    },
     {
       "title": "Legendary investor Warren Buffett dies",
       "url": "https://www.ksmu.org/2026-12-01/legendary-investor-warren-buffett-dies",
@@ -6045,965 +7003,6 @@
       "source": "tribune.com.pk",
       "published": "2026-11-19T19:30:00+00:00",
       "category": "Politics"
-    },
-    {
-      "title": "UN Inquiry finds Israel committed crimes against humanity in West Bank and Gaza",
-      "url": "http://www.pittsburghstar.com/news/279442010/un-inquiry-finds-israel-committed-crimes-against-humanity-in-west-bank-and-gaza",
-      "source": "pittsburghstar.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Rubio and Hegseth  Swords  Comments Should Sicken Sane People",
-      "url": "https://newrepublic.com/article/218189/rubio-hegseth-comments-swords-sicken-sane-people",
-      "source": "newrepublic.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Walmart raises its outlook for the year for the 3rd time after a solid quarter , fuled by e - commerce",
-      "url": "https://www.mesabitribune.com/ap/business/walmart-raises-its-outlook-for-the-year-for-the-3rd-time-after-a-solid-quarter/article_560e0cc8-a85e-5ba9-bacd-2aeac656ffbc.html",
-      "source": "mesabitribune.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "What the 2026 midterm election results mean for your property taxes",
-      "url": "https://www.1073theeagle.com/news/what-2026-midterm/3EVW4L7CUU7GPMB2PCMLLG6WMI",
-      "source": "1073theeagle.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "ADG reviews security preparations for Assembly polls | Varanasi News",
-      "url": "https://timesofindia.indiatimes.com/city/varanasi/adg-reviews-security-preparations-for-assembly-polls/articleshow/136003273.cms",
-      "source": "timesofindia.indiatimes.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Dirty trick : Labor accused of duping early voters",
-      "url": "https://www.easternriverinachronicle.com.au/story/9395014/dirty-tricks-labor-accused-of-duping-early-voters",
-      "source": "easternriverinachronicle.com.au",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Domestic violence murders : After her daughter was stabbed to death , Tabitha Acret chose to take on the system",
-      "url": "https://www.brisbanetimes.com.au/national/after-her-daughter-was-stabbed-to-death-tabitha-acret-was-faced-with-two-options-she-chose-to-take-on-the-system-20261120-p61b8v.html",
-      "source": "brisbanetimes.com.au",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Red Mist : Are we next ? Why Maranello needs a broom , not a censor .",
-      "url": "https://www.grandprix247.com/f1-opinion/red-mist-are-we-next-why-maranello-needs-a-broom-not-a-censor",
-      "source": "grandprix247.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Cheaper E15 Gas Could Soon Be Available Year - Round Nationwide",
-      "url": "https://y105music.com/oil-ethanol-producers-unite-e15",
-      "source": "y105music.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "The post - midterm Thanksgiving : How to share a table with differing political opinions",
-      "url": "https://www.mesabitribune.com/around_the_web/health/the-post-midterm-thanksgiving-how-to-share-a-table-with-differing-political-opinions/article_038930fa-b323-5443-934a-00dca0f0079f.html",
-      "source": "mesabitribune.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Ed Miliband expels Myanmar defence attache after UN genocide ruling",
-      "url": "https://www.lbc.co.uk/article/ed-miliband-expels-myanmar-defence-attache-5HjdnJd_2",
-      "source": "lbc.co.uk",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "ICJ finds Myanmar responsible for genocide against Rohingya , orders reparations , safe return of displaced community",
-      "url": "http://www.mexicostar.com/news/279443820/icj-finds-myanmar-responsible-for-genocide-against-rohingya-orders-reparations-safe-return-of-displaced-community",
-      "source": "mexicostar.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Dirty trick : Labor accused of duping early voters",
-      "url": "https://www.mandurahmail.com.au/story/9395014/dirty-tricks-labor-accused-of-duping-early-voters",
-      "source": "mandurahmail.com.au",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Sustainable Green Team , Ltd .: Sustainable Green Team , Ltd Announces the Passing of CEO , Anthony J . Raynor",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70182413-sustainable-green-team-ltd-sustainable-green-team-ltd-announces-the-passing-of-ceo-anthony-j-raynor-200.htm",
-      "source": "finanznachrichten.de",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Musk Is in the Dem Crosshairs | The Patriot Post",
-      "url": "https://patriotpost.us/articles/1002935-musk-is-in-the-dems-crosshairs",
-      "source": "patriotpost.us",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "What the 2026 midterm election results mean for your property taxes",
-      "url": "https://www.wsoctv.com/news/what-2026-midterm/3EVW4L7CUU7GPMB2PCMLLG6WMI",
-      "source": "wsoctv.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Premier Vows to Pass Gas Tax Legislation Tonight",
-      "url": "https://vocm.com/2026/11/19/317151",
-      "source": "vocm.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "The midterms were the largest win for either party in 50 years",
-      "url": "https://www.kazu.org/npr-news/2026-11-19/the-midterms-were-the-largest-win-for-either-party-in-50-years",
-      "source": "kazu.org",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Republican reset appears unlikely as party leaders dodge blame for midterm losses",
-      "url": "https://fox4beaumont.com/news/nation-world/gop-republican-reset-appears-unlikely-as-senate-house-congress-party-leaders-john-thune-mike-johnson-president-trump-dodge-blame-for-midterm-election-losses-rrt",
-      "source": "fox4beaumont.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "The midterms were the largest win for either party in 50 years",
-      "url": "https://www.iowapublicradio.org/news-from-npr/2026-11-19/the-midterms-were-the-largest-win-for-either-party-in-50-years",
-      "source": "iowapublicradio.org",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Trump Threatens to Take on the ICC With Xi and Putin",
-      "url": "https://newrepublic.com/post/218174/trump-icc-international-criminal-court-xi-putin-china-russia-israel",
-      "source": "newrepublic.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "3 world leaders walked into a room and took aim at international law and institutions",
-      "url": "https://www.cbc.ca/news/world/xi-putin-trump-9.7428276",
-      "source": "cbc.ca",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Thursday Executive News Summary",
-      "url": "https://patriotpost.us/articles/1002928-thursday-executive-news-summary",
-      "source": "patriotpost.us",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Vance says it  morally and electorally disastrou to give amnesty to illegal migrants",
-      "url": "https://kpic.com/news/nation-world/vance-says-its-morally-and-electorally-disastrous-to-give-amnesty-to-illegal-migrants-washington-dc-markwayne-mullin-homeland-security-rrt",
-      "source": "kpic.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "UK and EU plan first talks on sending refused asylum seekers to third countries",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/19/uk-eu-talks-asylum-seekers-third-country-hubs",
-      "source": "theguardian.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Investors scramble for a piece of AI giant Anthropic in blockbuster IPO",
-      "url": "https://www.kazu.org/npr-news/2026-11-19/investors-scramble-for-a-piece-of-ai-giant-anthropic-in-blockbuster-ipo",
-      "source": "kazu.org",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Victoria board approves $150K grant for team that helps youth facing gang recruitment , sexual exploitation",
-      "url": "https://grandforksgazette.ca/2026/11/19/victoria-board-approves-150k-grant-for-team-that-helps-youth-facing-gang-recruitment-sexual-exploitation",
-      "source": "grandforksgazette.ca",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Victoria board approves $150K grant for team that helps youth facing gang recruitment , sexual exploitation",
-      "url": "https://missioncityrecord.com/2026/11/19/victoria-board-approves-150k-grant-for-team-that-helps-youth-facing-gang-recruitment-sexual-exploitation",
-      "source": "missioncityrecord.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Head of the B . C . teacher union pans O Canada plans , wants input on grade changes",
-      "url": "https://grandforksgazette.ca/2026/11/19/head-of-the-b-c-teachers-union-pans-o-canada-plans-wants-input-on-grade-changes",
-      "source": "grandforksgazette.ca",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Mississippi saw a spike in  inactive  voters for the midterms . Democrats want answers",
-      "url": "https://www.wxxv25.com/mississippi-saw-a-spike-in-inactive-voters-for-the-midterms-democrats-want-answers",
-      "source": "wxxv25.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Trump Has Super Normal Reaction to Seeing Authoritarian Dictator Putin",
-      "url": "https://newrepublic.com/post/218176/donald-trump-spends-summit-fangirl-vladimir-putin",
-      "source": "newrepublic.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Data centers loomed large in local elections , as Kentucky lawmakers eye new policies",
-      "url": "https://www.wkms.org/2026-11-19/data-centers-loomed-large-in-local-elections-as-kentucky-lawmakers-eye-new-policies",
-      "source": "wkms.org",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Where there is trade , there is mutual benefit  -- perspectives from APEC CEO Summit",
-      "url": "http://www.mexicostar.com/news/279442982/where-there-is-trade-there-is-mutual-benefit-perspectives-from-apec-ceo-summit",
-      "source": "mexicostar.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Where What When - Israel 2026 Elections : Biblical Problems , Biblical Solutions",
-      "url": "https://www.wherewhatwhen.com/article/israel-s-2026-elections-biblical-problems-biblical-solutions",
-      "source": "wherewhatwhen.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Kenyan Olympic marathon champion Jepchirchir banned three years for doping",
-      "url": "http://thepeninsulaqatar.com/article/19/11/2026/kenyan-olympic-marathon-champion-jepchirchir-banned-three-years-for-doping",
-      "source": "thepeninsulaqatar.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Reader Comments",
-      "url": "https://patriotpost.us/articles/1002929-reader-comments",
-      "source": "patriotpost.us",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Ukraine - Russia war latest : Putin threatens  painful response  after Kyiv strikes Crimean bridge for third time",
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-crimea-bridge-putin-zelensky-b3087642.html",
-      "source": "independent.co.uk",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "The midterms were the largest win for either party in 50 years",
-      "url": "https://www.kwit.org/2026-11-19/the-midterms-were-the-largest-win-for-either-party-in-50-years",
-      "source": "kwit.org",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "I Dont Know : Trump Judicial Nominee Has Stunning Answer on Jan . 6",
-      "url": "https://newrepublic.com/post/218193/donald-trump-judicial-nominee-january-6-attack-i-dont-know",
-      "source": "newrepublic.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Head of the B . C . teacher union pans O Canada plans , wants input on grade changes",
-      "url": "https://mapleridgenews.com/2026/11/19/head-of-the-b-c-teachers-union-pans-o-canada-plans-wants-input-on-grade-changes",
-      "source": "mapleridgenews.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Republican reset appears unlikely as party leaders dodge blame for midterm losses",
-      "url": "https://kpic.com/news/nation-world/gop-republican-reset-appears-unlikely-as-senate-house-congress-party-leaders-john-thune-mike-johnson-president-trump-dodge-blame-for-midterm-election-losses-rrt",
-      "source": "kpic.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Chamber executives see business challenges , opportunities in midterm results",
-      "url": "https://www.parkrapidsenterprise.com/business/chamber-executives-see-business-challenges-opportunities-in-midterm-results",
-      "source": "parkrapidsenterprise.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "UN Inquiry finds Israel committed crimes against humanity in West Bank and Gaza",
-      "url": "http://www.mexicostar.com/news/279442010/un-inquiry-finds-israel-committed-crimes-against-humanity-in-west-bank-and-gaza",
-      "source": "mexicostar.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Amazon Threatens Higher NYC Fees If Delivery Act Passes",
-      "url": "https://www.businessinsider.com/amazon-threatens-higher-nyc-fees-if-delivery-act-passes-2026-11",
-      "source": "businessinsider.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Incomplete remedies : On Special Summary Revision of electoral rolls",
-      "url": "https://www.thehindu.com/opinion/editorial/incomplete-remedies-on-special-summary-revision-of-electoral-rolls/article71721539.ece",
-      "source": "thehindu.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "The Guardian view on the international court of justice : the ruling against Myanmar should be only the start for the Rohingya | Editorial",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/19/the-guardian-view-on-the-international-court-of-justice-the-ruling-against-myanmar-should-be-only-the-start-for-the-rohingya",
-      "source": "theguardian.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "DeLong Wins Assembly GOP Leadership on the Luck of the Draw",
-      "url": "https://nevadanewsandviews.com/delong-wins-assembly-gop-leadership-on-the-luck-of-the-draw",
-      "source": "nevadanewsandviews.com",
-      "published": "2026-11-19T19:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-      "source": "Federal Reserve: monetary policy",
-      "published": "2026-11-18T19:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Raptors could put Anthony Davis back on their trade radar with a big game Wednesday",
-      "url": "https://raptorsrapture.com/raptors-could-put-anthony-davis-back-on-their-trade-radar-with-a-big-game-wednesday",
-      "source": "raptorsrapture.com",
-      "published": "2026-11-18T17:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "AI stocks rally as Nvidia outlook calms demand fears",
-      "url": "https://www.mvariety.com/business/business_news/ai-stocks-rally-as-nvidia-outlook-calms-demand-fears/article_6c481692-4806-4da6-97aa-0586c00f1639.html",
-      "source": "mvariety.com",
-      "published": "2026-11-18T17:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Peace in a Humbler Form",
-      "url": "https://www.ncregister.com/commentaries/weigel-peace-in-a-humbler-form",
-      "source": "ncregister.com",
-      "published": "2026-11-18T17:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Diesel : The fuel that affects everything",
-      "url": "https://hpr1.com/diesel-the-fuel-that-affects-everything",
-      "source": "hpr1.com",
-      "published": "2026-11-18T17:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Difficult decision update as Rick Stein losses hit over £800 , 000",
-      "url": "https://www.witneygazette.co.uk/news/26741674.difficult-decisions-update-rick-stein-losses-hit-800-000",
-      "source": "witneygazette.co.uk",
-      "published": "2026-11-18T17:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Bank chief says interest rates not  pre - set  amid further potential rise",
-      "url": "https://www.witneygazette.co.uk/news/national/26742400.bank-chief-says-interest-rates-not-pre-set-amid-potential-rise",
-      "source": "witneygazette.co.uk",
-      "published": "2026-11-18T17:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Rupee strength , not weakness , may pose challenge in FY28 : CEA Nageswaran",
-      "url": "https://www.business-standard.com/economy/news/lower-crude-oil-prices-could-bring-huge-windfall-for-india-in-fy28-cea-126111801445_1.html",
-      "source": "business-standard.com",
-      "published": "2026-11-18T17:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "How to Government Better : Free Ideas You Should Steal",
-      "url": "https://fas.org/publication/steal-this-to-make-government-work-better",
-      "source": "fas.org",
-      "published": "2026-11-18T17:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Open Enrollment meeting",
-      "url": "https://www.centenary.edu/events/details/open-enrollment-meeting-2/2026-11-18",
-      "source": "centenary.edu",
-      "published": "2026-11-18T17:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "SBP Governor Calls for Structural Reforms , Export - Led Growth",
-      "url": "https://pakobserver.net/sbp-governor-calls-for-structural-reforms-export-led-growth",
-      "source": "pakobserver.net",
-      "published": "2026-11-18T17:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "IRS Reveals 2027 Tax Bracket , Deduction Increases For Americans",
-      "url": "https://1190talkradio.iheart.com/content/2026-11-18-irs-reveals-2027-tax-bracket-deduction-increases-for-americans",
-      "source": "1190talkradio.iheart.com",
-      "published": "2026-11-18T17:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "IRS Reveals 2027 Tax Bracket , Deduction Increases For Americans",
-      "url": "https://veropatriot.iheart.com/content/2026-11-18-irs-reveals-2027-tax-bracket-deduction-increases-for-americans",
-      "source": "veropatriot.iheart.com",
-      "published": "2026-11-18T17:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Pretty Wednesday",
-      "url": "https://www.centenary.edu/events/details/pretty-wednesday/2026-11-18",
-      "source": "centenary.edu",
-      "published": "2026-11-18T17:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Michael Burry Dumps Alphabet Stake And Pivots Put Strategy While Doubling Down On Adobe ( NASDAQ : ADBE ) And MercadoLibre ( NASDAQ : MELI )",
-      "url": "https://www.foreignpolicyjournal.com/2026/11/17/michael-burry-dumps-alphabet-stake-and-pivots-put-strategy-while-doubling-down-on-adobe-nasdaq-adbe-and-mercadolibre-nasdaq-meli",
-      "source": "foreignpolicyjournal.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "A research blade in Germany sheds its worn front edge after erosion , and the spar underneath stays bolted to the turbine for a second life",
-      "url": "https://www.ecoportal.net/en/worn-front-edge-research-blade-germany/46636",
-      "source": "ecoportal.net",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "The Nasdaq - 100 Is Down More Than 10 % From Its High , but the Broad Market Is Down Far Less . Here How Gaps Like This Have Ended Since 1986 .",
-      "url": "https://www.fool.com/investing/2026/11/17/the-nasdaq-100-is-down-more-than-10-from-its-high-but-the-broad-market-is-down-far-less-here-s-how-gaps-like-this-have-ended-since-1986",
-      "source": "fool.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Cherokee Nation launches youth agriculture task force",
-      "url": "https://www.publicradiotulsa.org/local-regional/2026-11-17/cherokee-nation-launches-youth-agriculture-task-force",
-      "source": "publicradiotulsa.org",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "A Week Of Tech Failures Hammers Markets As Apple ( NASDAQ : AAPL ), Banks And Airlines All Face Disruptions",
-      "url": "https://www.foreignpolicyjournal.com/2026/11/17/a-week-of-tech-failures-hammers-markets-as-apple-nasdaq-aapl-banks-and-airlines-all-face-disruptions",
-      "source": "foreignpolicyjournal.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Billionaire Stanley Druckenmiller Says He  Staying Away  From Stocks . Here What He Bought and Sold Last Quarter",
-      "url": "https://www.fool.com/investing/2026/11/17/billionaire-stanley-druckenmiller-says-he-s-staying-away-from-stocks-here-s-what-he-bought-and-sold-last-quarter",
-      "source": "fool.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Octopus Stocks Recover Five Years After Red Tide Disaster",
-      "url": "https://newsonjapan.com/article/151424.php",
-      "source": "newsonjapan.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Ford Motor vs . Stellantis : Which Automaker Titan Stock Is a Better Buy for 2027 ?",
-      "url": "https://www.fool.com/coverage/better-buy/2026/11/17/ford-motor-vs-stellantis-which-automaker-titan-stock-is-a-better-buy-for-2027",
-      "source": "fool.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "AI Agents vs . Banks : Who Will Win ? Im Betting on Banks .",
-      "url": "https://www.fool.com/investing/2026/11/17/ai-agents-vs-banks-who-will-win-i-m-betting-on-banks",
-      "source": "fool.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Massive Sulphide Discovery at the Rockley Project",
-      "url": "https://www.brantfordexpositor.ca/press-releases/globe-newswire/massive-sulphide-discovery-at-the-rockley-project",
-      "source": "brantfordexpositor.ca",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Here What $10 , 000 Invested in MP Materials Could Be Worth by 2030 as EV Demand Accelerates",
-      "url": "https://www.fool.com/investing/2026/11/17/heres-what-10000-invested-in-mp-materials-could-be-worth-by-2030-as-ev-demand-accelerates",
-      "source": "fool.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Jensen Huang scandal illustrates why human nature is cybersecurity weakest link | National",
-      "url": "https://www.lebanondemocrat.com/maconcounty/news/national/jensen-huang-scandal-illustrates-why-human-nature-is-cybersecurity-s-weakest-link/article_9ebfe951-d807-5261-ab6a-3a9041fe6799.html",
-      "source": "lebanondemocrat.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Chevron Says AI Has Already Captured Over $100 Million in Value . Here Where It Might Find an Even Bigger Payoff .",
-      "url": "https://www.fool.com/investing/2026/11/17/chevron-says-ai-has-already-captured-over-usd100-million-in-value-here-s-where-it-might-find-an-even-bigger-payoff",
-      "source": "fool.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Column | Give Thanksgiving a moment to shine",
-      "url": "https://pittnews.com/article/204661/opinions/column-give-thanksgiving-a-moment-to-shine",
-      "source": "pittnews.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Disney Beat Expectations , Home Depot has a new CEO , and the Defense Company Behind the Grounding - Motley Fool Hidden Gems Investing Podcast",
-      "url": "https://www.fool.com/podcasts/hidden-gems/2026-11-17-disneys-beat-expectations-home-has",
-      "source": "fool.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Van Hollen bid to replace Schumer as leader is putting pressure on Democrats to take sides - Boston News , Weather , Sports",
-      "url": "https://whdh.com/news/van-hollens-bid-to-replace-schumer-as-leader-is-putting-pressure-on-democrats-to-take-sides",
-      "source": "whdh.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Only 11 % of the Power Plants Vistra Just Bought Are in Texas . Here Why That Matters After the Election .",
-      "url": "https://www.fool.com/investing/2026/11/17/only-11-of-the-power-plants-vistra-just-bought-are",
-      "source": "fool.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Van Hollen bid to replace Schumer as leader is putting pressure on Democrats to take sides",
-      "url": "https://www.ksat.com/news/politics/2026/11/17/van-hollens-bid-to-replace-schumer-as-leader-is-putting-pressure-on-democrats-to-take-sides",
-      "source": "ksat.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Nvidia 103 % Revenue Growth Took a Backseat to Its Internal Drama",
-      "url": "https://www.fool.com/investing/2026/11/17/nvidias-103-revenue-growth-took-a-backseat-to-its-internal-drama",
-      "source": "fool.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Seoul stocks open sharply higher on bargain hunting after upbeat Nvidia earnings",
-      "url": "https://www.koreaherald.com/article/10940774",
-      "source": "koreaherald.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Seguin ISD tax rate election passes by 96 votes as most Texas school district measures fail",
-      "url": "https://www.ksat.com/news/local/2026/11/18/seguin-isd-tax-rate-election-passes-by-96-votes-as-most-texas-school-districts-measures-fail",
-      "source": "ksat.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Stock Market Down N2 . 3tn on Profit - taking in Dangote Cement – THISDAYLIVE",
-      "url": "https://www.thisdaylive.com/2026/11/18/stock-market-down-n2-3tn-on-profit-taking-in-dangote-cement",
-      "source": "thisdaylive.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Another wipeout hits Wall Street as Nvidia , other jittery AI stocks swing lower",
-      "url": "https://www.ky3.com/2026/11/17/another-wipeout-hits-wall-street-nvidia-other-jittery-ai-stocks-swing-lower",
-      "source": "ky3.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Johnson & Johnson vs . Vertex Pharmaceuticals : Which Healthcare Stock Is a Better Buy for 2027 ?",
-      "url": "https://www.fool.com/coverage/better-buy/2026/11/17/johnson-johnson-vs-vertex-pharmaceuticals-which-healthcare-stock-is-a-better-buy-for-2027",
-      "source": "fool.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Nvidia Has a $118 Billion Promise Tucked Inside Its Blowout Quarter . Here What It Means for the Stock",
-      "url": "https://www.fool.com/investing/2026/11/17/nvidia-has-a-usd118-billion-promise-tucked-inside-its-blowout-quarter-here-s-what-it-means-for-the-stock",
-      "source": "fool.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "AMPERA and Berto Announce Proposed Business Combination to Accelerate Advanced Energy Technology Development and Commercialization",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70160136-ampera-and-berto-announce-proposed-business-combination-to-accelerate-advanced-energy-technology-development-and-commercialization-008.htm",
-      "source": "finanznachrichten.de",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "3 Dividend Kings to Buy in November That Could Pay You for the Rest of Your Life",
-      "url": "https://www.fool.com/investing/2026/11/17/3-dividend-kings-to-buy-in-november-that-could-pay-you-for-the-rest-of-your-life",
-      "source": "fool.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Why M - tron Industries Topped the Market on Tuesday",
-      "url": "https://www.fool.com/investing/2026/11/17/why-m-tron-industries-topped-the-market-on-tuesday",
-      "source": "fool.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "2 of the Best Dividend Stocks to Buy With $5 , 000 in November",
-      "url": "https://www.fool.com/investing/2026/11/17/2-of-the-best-dividend-stocks-to-buy-with-usd5-000-in-november",
-      "source": "fool.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Stock Market Today , Nov . 17 : Stocks Slide on AI Chip and Tech Pressures , Salesforce Plummets 9 %",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/17/stock-market-today-nov-17-stocks-slide-on-ai-chip-and-tech-pressures-salesforce-plummets-9",
-      "source": "fool.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Portland thriving VHS scene brings film fans together for analog screenings and tape swaps",
-      "url": "https://www.klcc.org/arts-culture/2026-11-17/portland-vhs-revival-cinemagic-tape-swaps-physical-media",
-      "source": "klcc.org",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Super funds get Labor green light for riskier investing",
-      "url": "https://www.camdencourier.com.au/story/9393795/super-funds-get-labor-green-light-for-riskier-investing",
-      "source": "camdencourier.com.au",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Nearly half of Trussell Trust food banks warn supplies are  critically low  as they brace for winter",
-      "url": "https://www.mirror.co.uk/news/politics/trussell-food-bank-poverty-charity-37885851",
-      "source": "mirror.co.uk",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Southern Highlands home values drop as sale times hit 70 days",
-      "url": "https://www.yasstribune.com.au/story/9393178/southern-highlands-home-values-drop-as-sale-times-hit-70-days",
-      "source": "yasstribune.com.au",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Account Manager | Personal Lines at Oakbridge Insurance / Insurance Journal Jobs",
-      "url": "https://www.insurancejournal.com/jobs/892339-account-manager-personal-lines",
-      "source": "insurancejournal.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Burnham suggests Neet welfare reforms could also be applied to over - 25s",
-      "url": "https://www.harrowtimes.co.uk/news/national/26739210.burnham-suggests-neet-welfare-reforms-also-applied-over-25s",
-      "source": "harrowtimes.co.uk",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Burnham suggests Neet welfare reforms could also be applied to over - 25s",
-      "url": "https://www.thisisoxfordshire.co.uk/news/national/26739210.burnham-suggests-neet-welfare-reforms-also-applied-over-25s",
-      "source": "thisisoxfordshire.co.uk",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Burnham suggests Neet welfare reforms could also be applied to over - 25s",
-      "url": "https://www.ludlowadvertiser.co.uk/news/national/26739210.burnham-suggests-neet-welfare-reforms-also-applied-over-25s",
-      "source": "ludlowadvertiser.co.uk",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Jasper County Sheriff Office Employee Arrested",
-      "url": "https://kicks105.com/ixp/167/p/jasper-county-sheriffs-office-employee-arrested",
-      "source": "kicks105.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "AVRE celebrates 100 years of service , announces $400K in state funding for expansion",
-      "url": "https://www.wbng.com/2026/11/17/avre-celebrates-100-years-service-announces-400k-state-funding-expansion",
-      "source": "wbng.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Tinubu Education Reset : N372 . 62bn Student Loans , Technical Skills And Wider School Access – THISDAYLIVE",
-      "url": "https://www.thisdaylive.com/2026/11/18/tinubus-education-reset-n372-62bn-student-loans-technical-skills-and-wider-school-access",
-      "source": "thisdaylive.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "44 Cool Finds for Holiday Hosting That Make Entertaining Easier",
-      "url": "https://www.lebanondemocrat.com/maconcounty/news/national/44-cool-finds-for-holiday-hosting-that-make-entertaining-easier/article_e7177c21-76dc-595c-b3ae-1cd2324b55b0.html",
-      "source": "lebanondemocrat.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Super funds get Labor green light for riskier investing",
-      "url": "https://www.muswellbrookchronicle.com.au/story/9393795/super-funds-get-labor-green-light-for-riskier-investing",
-      "source": "muswellbrookchronicle.com.au",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Ask Eli : A deep dive into Arlington fall real estate market",
-      "url": "https://www.arlnow.com/2026/11/17/ask-eli-a-deep-dive-into-arlingtons-fall-real-estate-market-eli1",
-      "source": "arlnow.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Super funds get Labor green light for riskier investing",
-      "url": "https://www.newcastleherald.com.au/story/9393795/super-funds-get-labor-green-light-for-riskier-investing",
-      "source": "newcastleherald.com.au",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Burnham suggests Neet welfare reforms could also be applied to over - 25s",
-      "url": "https://www.thurrockgazette.co.uk/news/national/26739210.burnham-suggests-neet-welfare-reforms-also-applied-over-25s",
-      "source": "thurrockgazette.co.uk",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "44 Cool Finds for Holiday Hosting That Make Entertaining Easier",
-      "url": "https://www.hometownregister.com/news/national/44-cool-finds-for-holiday-hosting-that-make-entertaining-easier/article_df9af3b4-f2f0-5a91-a608-9c068ee28795.html",
-      "source": "hometownregister.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Why some surgeons charge thousands more for identical operations | Camden Haven Courier",
-      "url": "https://www.camdencourier.com.au/story/9393117/why-some-surgeons-charge-thousands-more-for-identical-operations",
-      "source": "camdencourier.com.au",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Senior official calls for tougher oversight to root out corruption in armed forces",
-      "url": "http://eng.chinamil.com.cn/2025xb/O_251451/16500413.html",
-      "source": "eng.chinamil.com.cn",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "44 Cool Finds for Holiday Hosting That Make Entertaining Easier",
-      "url": "https://www.wyomingnewsnow.tv/news/national/44-cool-finds-for-holiday-hosting-that-make-entertaining-easier/article_8c592b45-0c09-5ad2-9996-ed3728b2143b.html",
-      "source": "wyomingnewsnow.tv",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "European Commission expects EU economy to grow by 1 . 4 % in 2026 and 2027",
-      "url": "http://www.europesun.com/news/279439357/european-commission-expects-eu-economy-to-grow-by-14-in-2026-and-2027",
-      "source": "europesun.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Burnham suggests Neet welfare reforms could also be applied to over - 25s",
-      "url": "https://www.thisiswiltshire.co.uk/news/national/26739210.burnham-suggests-neet-welfare-reforms-also-applied-over-25s",
-      "source": "thisiswiltshire.co.uk",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Super funds get Labor green light for riskier investing",
-      "url": "https://www.dailyliberal.com.au/story/9393795/super-funds-get-labor-green-light-for-riskier-investing",
-      "source": "dailyliberal.com.au",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Why some surgeons charge thousands more for identical operations | Yass Tribune",
-      "url": "https://www.yasstribune.com.au/story/9393117/why-some-surgeons-charge-thousands-more-for-identical-operations",
-      "source": "yasstribune.com.au",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Nearly half of Trussell Trust food banks warn supplies are  critically low  as they brace for winter",
-      "url": "https://www.aol.co.uk/articles/nearly-half-trussell-trust-food-000640000.html",
-      "source": "aol.co.uk",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Burnham suggests Neet welfare reforms could also be applied to over - 25s",
-      "url": "https://www.hexham-courant.co.uk/news/national/26739210.burnham-suggests-neet-welfare-reforms-also-applied-over-25s",
-      "source": "hexham-courant.co.uk",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Durham police chief urges swift action to address persistent violence",
-      "url": "https://www.wral.com/news/local/durham-crime-prevention-strategy-response-chief-november-2026",
-      "source": "wral.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Burnham suggests Neet welfare reforms could also be applied to over - 25s",
-      "url": "https://www.wiltsglosstandard.co.uk/news/national/26739210.burnham-suggests-neet-welfare-reforms-also-applied-over-25s",
-      "source": "wiltsglosstandard.co.uk",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Ashburton Long - Term Plan Tipped To Be  One Of The Most Boring  Yet",
-      "url": "https://www.scoop.co.nz/stories/AK2611/S00534/ashburton-long-term-plan-tipped-to-be-one-of-the-most-boring-yet.htm",
-      "source": "scoop.co.nz",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Music Oregon working to keep live music playing in the state",
-      "url": "https://www.klcc.org/podcast/oregon-on-the-record/2026-11-17/music-oregon-working-to-keep-live-music-playing-in-the-state",
-      "source": "klcc.org",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Burnham suggests Neet welfare reforms could also be applied to over - 25s",
-      "url": "https://www.guardian-series.co.uk/news/national/26739210.burnham-suggests-neet-welfare-reforms-also-applied-over-25s",
-      "source": "guardian-series.co.uk",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Burnham hopes to extend welfare overhaul to over - 25s , after slamming the current system as  soul - destroying",
-      "url": "https://www.lbc.co.uk/article/andy-burnham-hopes-to-extend-welfare-overhaul-to-over-25s-neets-milburn-5HjdmTh_2",
-      "source": "lbc.co.uk",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Reserve Bank warns AI is speeding up cyber - attacks on NZ banks",
-      "url": "https://newswire.co.nz/2026/11/reserve-bank-of-new-zealand-warns-frontier-ai-is-speeding-up-cyber-attacks-and-giving-banks-less-time-to-fix-flaws",
-      "source": "newswire.co.nz",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Mansfield University closing : A Solomon choice between finances , community benefit – The Morning Call",
-      "url": "https://www.mcall.com/2026/11/17/mansfield-university-closing-commonwealth-history",
-      "source": "mcall.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Obiwulu : Nigeria is Making Significant Investments in Infrastructure – THISDAYLIVE",
-      "url": "https://www.thisdaylive.com/2026/11/18/obiwulu-nigeria-is-making-significant-investments-in-infrastructure",
-      "source": "thisdaylive.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Burnham suggests Neet welfare reforms could also be applied to over - 25s",
-      "url": "https://www.eveshamjournal.co.uk/news/national/26739210.burnham-suggests-neet-welfare-reforms-also-applied-over-25s",
-      "source": "eveshamjournal.co.uk",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "44 Cool Finds for Holiday Hosting That Make Entertaining Easier",
-      "url": "https://www.bransontrilakesnews.com/news/national/article_73bce543-2352-52ea-87c5-d52a565ae1a0.html",
-      "source": "bransontrilakesnews.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Resolving Uncredited Pension Funds Imbroglio – THISDAYLIVE",
-      "url": "https://www.thisdaylive.com/2026/11/18/resolving-uncredited-pension-funds-imbroglio",
-      "source": "thisdaylive.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Rising federal loan bills under new Trump rules put financial squeeze on California students",
-      "url": "https://www.capradio.org/articles/2026/11/17/rising-federal-loan-bills-under-new-trump-rules-put-financial-squeeze-on-california-students",
-      "source": "capradio.org",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Trump heads to China , betting on unscripted diplomacy with Xi and Putin",
-      "url": "https://www.wral.com/news/ap/3fc81-trump-heads-to-china-betting-on-unscripted-diplomacy-with-xi-and-putin",
-      "source": "wral.com",
-      "published": "2026-11-18T01:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Elders posts 187pc profit leap as new boss Dedoncker meets the team | The Land",
-      "url": "https://www.theland.com.au/story/9392452/elders-posts-187pc-profit-leap-as-new-boss-dedoncker-meets-the-team",
-      "source": "theland.com.au",
-      "published": "2026-11-16T08:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Bandhan vs Nippon India vs Invesco : Small - cap mutual fund inflows , returns and portfolio comparison",
-      "url": "https://www.moneycontrol.com/news/business/personal-finance/bandhan-nippon-or-invesco-which-small-cap-mutual-fund-attracted-more-money-and-delivered-better-returns-14081100.html",
-      "source": "moneycontrol.com",
-      "published": "2026-11-16T08:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "BOJ Takata calls for early rate hikes to curb inflation risks",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/bojs-takata-calls-for-early-rate-hikes-to-curb-inflation-risks/articleshow/135876217.cms",
-      "source": "economictimes.indiatimes.com",
-      "published": "2026-11-16T08:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "U . S . Trade negotiators still insisting on market access in Indian Agri - Foods sector",
-      "url": "https://thenorthlines.com/u-s-trade-negotiators-still-insisting-on-market-access-in-indian-agri-foods-sector",
-      "source": "thenorthlines.com",
-      "published": "2026-11-16T08:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Opinion : CT voters gave us a mandate . Let meet the moment .",
-      "url": "https://ctmirror.org/2026/11/16/ct-voters-gave-us-a-mandate-lets-meet-the-moment",
-      "source": "ctmirror.org",
-      "published": "2026-11-16T08:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "YES Bank shares gain amid review petition in SC over Rs 8 , 415 crore AT 1 bonds ruling",
-      "url": "https://www.businesstoday.in/markets/stocks/story/yes-bank-shares-gain-amid-review-petition-in-sc-over-rs-8415-crore-at-1-bonds-ruling-567554-2026-11-16",
-      "source": "businesstoday.in",
-      "published": "2026-11-16T08:15:00+00:00",
-      "category": "Markets"
     }
   ]
 }
