@@ -1,12 +1,661 @@
 {
-  "updated": "2026-12-06T07:37+00:00",
+  "updated": "2026-12-06T20:34+00:00",
   "errors": [
     "Markets: HTTPError",
-    "Business: HTTPError",
-    "Politics: HTTPError",
     "Economy: HTTPError"
   ],
   "stories": [
+    {
+      "title": "State pensioners receive extra £17 . 96 per week if they over 1 age | Personal Finance | Finance",
+      "url": "https://www.express.co.uk/finance/personalfinance/2272045/state-pensioners-receive-extra-1796",
+      "source": "express.co.uk",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Prediction : 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
+      "url": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now",
+      "source": "fool.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "WVU officials work on housing plans for the future",
+      "url": "https://wajr.com/2026/12/06/wvu-officials-work-on-housing-plans-for-the-future",
+      "source": "wajr.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Eisenkot weighs mandate extension as haredi talks remain unresolved",
+      "url": "https://www.israelnationalnews.com/news/437977",
+      "source": "israelnationalnews.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Statistically , President Donald Trump Tariffs Are Failing the U . S . Economy and Stock Market",
+      "url": "https://www.fool.com/investing/2026/12/06/statistically-president-donald-trump-tariffs-are-failing-the-us-economy-and-stock-market",
+      "source": "fool.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "This Hydrogen Stock Cut Its Cash Burn by More Than Half in 1 Quarter . Here How Long Its Cash Lasts .",
+      "url": "https://www.fool.com/investing/2026/12/06/this-hydrogen-stock-cut-its-cash-burn-by-more-than-half-in-one-quarter-heres-how-long-its-cash-lasts",
+      "source": "fool.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Where Could MercadoLibre Stock Be in 5 Years ? Start With the Money It Lends .",
+      "url": "https://www.fool.com/investing/2026/12/06/where-could-mercadolibre-stock-be-in-5-years-start-with-the-money-it-lends",
+      "source": "fool.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Huge car bomb was used in Pakistan gold mine attack , officals say",
+      "url": "http://www.jpost.com/international/article-917298",
+      "source": "jpost.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Tilbury Port jobs advertised with salaries up to £67k",
+      "url": "https://www.halsteadgazette.co.uk/news/26792592.tilbury-port-jobs-advertised-salaries-67k",
+      "source": "halsteadgazette.co.uk",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "3 Popular AI Stocks to Sell Before They Fall Up to 94 % in 2027 , According to Wall Street",
+      "url": "https://www.fool.com/investing/2026/12/06/3-popular-ai-stocks-to-sell-before-they-fall-up-to-94-in-2027-according-to-wall-street",
+      "source": "fool.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "NetNewsLedger - Garland Goes Perfect in Buffalo : Oklahoma Cowboy Rides to $10 , 000 PBR Victory",
+      "url": "https://www.netnewsledger.com/2026/12/06/garland-goes-perfect-in-buffalo-oklahoma-cowboy-rides-to-10000-pbr-victory",
+      "source": "netnewsledger.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Armenia ties with Iran draw scrutiny on Capitol Hill amid US sanctions push",
+      "url": "http://www.jpost.com/middle-east/iran-news/article-917289",
+      "source": "jpost.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Collector directs officials to complete HNSS works by August 2027",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/collector-directs-officials-to-complete-hnss-by-august-2027/article71783630.ece",
+      "source": "thehindu.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Market Sell - Off : 2 AI Memory Stocks to Buy Hand Over Fist",
+      "url": "https://www.fool.com/investing/2026/12/06/market-sell-off-2-ai-memory-stocks-to-buy-hand-over-fist",
+      "source": "fool.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing",
+      "url": "https://www.fool.com/investing/2026/12/06/broadcom-pairs-fast-ai-growth-with-a-dividend-that-keeps-growing",
+      "source": "fool.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "The Best 3 Healthcare Stocks to Buy for 2027",
+      "url": "https://www.fool.com/investing/2026/12/06/the-best-3-healthcare-stocks-to-buy-for-2027",
+      "source": "fool.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Nvidia Q - 10 Report Is Late . Here What You Need to Know .",
+      "url": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know",
+      "source": "fool.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Top Morgan Stanley Strategist Says : Buy U . S . Stocks Now . Should You Be Bullish ?",
+      "url": "https://www.fool.com/investing/2026/12/06/top-morgan-stanley-strategist-says-buy-u-s-stocks-now-should-you-be-bullish",
+      "source": "fool.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Tilbury Port jobs advertised with salaries up to £67k",
+      "url": "https://www.dunmowbroadcast.co.uk/news/26792592.tilbury-port-jobs-advertised-salaries-67k",
+      "source": "dunmowbroadcast.co.uk",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Arizona doctor fighting DEA for right to try psychedelic mushroom therapy",
+      "url": "https://reason.com/2026/12/06/do-you-have-a-right-to-try-magic-mushrooms",
+      "source": "reason.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "El Paso will you vote again ? 3 City Council races are counting on it",
+      "url": "https://lufkindailynews.com/news_reuters/state/el-paso-will-you-vote-again-3-city-council-races-are-counting-on-it/article_70b02a9a-cb42-58d1-8b0c-74d8cb2ced77.html",
+      "source": "lufkindailynews.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "NYT : Senator Schumer Will Not Seek Re - Election In 2028",
+      "url": "https://960weli.iheart.com/content/2026-12-06-nyt-senator-schumer-will-not-seek-re-election-in-2028",
+      "source": "960weli.iheart.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Chuck Schumer to retire and not seek a sixth Senate term , ending reelection plans for 2028",
+      "url": "https://nebraska.tv/news/nation-world/chuck-schumer-says-he-will-not-seek-a-sixth-senate-term-ending-reelection-plans-for-2028-new-york-city-aoc-house-senate-congress-biden-administration-obama",
+      "source": "nebraska.tv",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Nigeria : At least 80 killed in attacks in Plateau State",
+      "url": "https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240",
+      "source": "dw.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "UP gets over 63 lakh voter enrolment applications ahead of Dec 16 deadline",
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/up-gets-over-63-lakh-voter-enrolment-applications-ahead-of-dec-16-deadline/articleshow/136503105.cms",
+      "source": "timesofindia.indiatimes.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Chuck Schumer to retire and not seek a sixth Senate term , ending reelection plans for 2028",
+      "url": "https://bakersfieldnow.com/news/nation-world/chuck-schumer-says-he-will-not-seek-a-sixth-senate-term-ending-reelection-plans-for-2028-new-york-city-aoc-house-senate-congress-biden-administration-obama",
+      "source": "bakersfieldnow.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Inside a growing fight over regulating political influencers",
+      "url": "https://www.stcatharinesstandard.ca/news/world/inside-the-growing-fight-over-how-to-regulate-political-influencers/article_797943f8-e4a9-5fb4-af04-41cd258d8661.html",
+      "source": "stcatharinesstandard.ca",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "African Elections | Gambia Election 2026 : President Adama Barrow Takes Lead as Vote Counting Continues",
+      "url": "https://www.africanelections.org/news/gambia-election-2026-president-adama-barrow-takes-lead-as-vote-counting-continues",
+      "source": "africanelections.org",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "EFCC Trains 225 Code of Conduct Bureau Officers on Anti - Corruption , Investigations - Latest News In Nigeria , Nigeria News Today , Your Online Nigerian Newspaper",
+      "url": "https://www.nigerianeye.com/2026/12/efcc-trains-225-code-of-conduct-bureau.html",
+      "source": "nigerianeye.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Chuck Schumer will not seek re - election in 2028 after bid to oust him as Senate Democratic leader",
+      "url": "https://www.cinaradio.com/2026/12/06/chuck-schumer-will-not-seek-re-election-in-2028-after-bid-to-oust-him-as-senate-democratic-leader",
+      "source": "cinaradio.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "AOC Heaps Praise on Chuck Schumer in Full U - Turn After Retirement News",
+      "url": "https://www.tmz.com/2026/12/06/alexandria-ocasio-cortez-praises-chuck-schumer-after-criticizing-him",
+      "source": "tmz.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Chuck Schumer to retire and not seek a sixth Senate term , ending reelection plans for 2028",
+      "url": "https://cbs4local.com/news/nation-world/chuck-schumer-says-he-will-not-seek-a-sixth-senate-term-ending-reelection-plans-for-2028-new-york-city-aoc-house-senate-congress-biden-administration-obama",
+      "source": "cbs4local.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Equality Toledo makes last - minute pitch to governor to veto House Bill 249",
+      "url": "https://www.wtol.com/article/news/politics/equality-toledo-makes-little-minute-pitch-to-governor-to-veto-house-bill-249-ohio-drag-queen/512-23416b9b-b20c-4c85-9b20-39641dbdd292",
+      "source": "wtol.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Democrat Senate leader Chuck Schumer to retire in 2028",
+      "url": "https://www.thecourier.com.au/story/9404075/democrat-senate-leader-chuck-schumer-to-retire-in-2028",
+      "source": "thecourier.com.au",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "President Donald Trump Pledged Not to Touch Social Security , but Ended Up Delivering a Double Whammy to America Top Retirement Program",
+      "url": "https://www.fool.com/retirement/2026/12/06/donald-trump-pledged-not-touch-social-security-ended-up-delivering-double-whammy-to-top-retirement-program",
+      "source": "fool.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Column : Drama in Chicago Bears stadium saga never really ends",
+      "url": "https://www.chicagotribune.com/2026/12/06/chicago-bears-stadium-saga-mlb-lockout",
+      "source": "chicagotribune.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Sen . Chuck Schumer , longtime leader of Senate Democrats , will not seek reelection in 2028",
+      "url": "https://www.wtol.com/article/news/nation-world/senator-chuck-schumer-retirement-new-york-times-report/507-44e971f1-0169-453d-919b-000e8bcfadfc",
+      "source": "wtol.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Voters trust Mark Carney . Now he wants them to double down",
+      "url": "https://www.stcatharinesstandard.ca/opinion/columnists/voters-trust-mark-carney-now-he-s-asking-them-to-double-down/article_58d103cf-815b-5718-abeb-c73c8ddf6e06.html",
+      "source": "stcatharinesstandard.ca",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "NYT : Senator Schumer Will Not Seek Re - Election In 2028",
+      "url": "https://800wvhu.iheart.com/content/2026-12-06-nyt-senator-schumer-will-not-seek-re-election-in-2028",
+      "source": "800wvhu.iheart.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Attorney general Todd Blanche says he hasnt seen evidence that Nvidia CEO Jensen Huang committed crimes after tense congressional hearing",
+      "url": "https://www.aol.com/articles/attorney-general-todd-blanche-says-151046000.html",
+      "source": "aol.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Kwara Senator Denies Hoarding Transformers for 2027 Campaign - Latest News In Nigeria , Nigeria News Today , Your Online Nigerian Newspaper",
+      "url": "https://www.nigerianeye.com/2026/12/kwara-senator-denies-hoarding.html",
+      "source": "nigerianeye.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Makinde to Nigerians : Use Your PVC to Send Tinubu Back to Lagos - Latest News In Nigeria , Nigeria News Today , Your Online Nigerian Newspaper",
+      "url": "https://www.nigerianeye.com/2026/12/makinde-to-nigerians-use-your-pvc-to.html",
+      "source": "nigerianeye.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "34 Years After Babri Demolition , Temple Politics Still Defines Ayodhya And Mathura",
+      "url": "https://www.outlookindia.com/national/babri-masjid-demolition-anniversary-2026-ayodhya-ram-temple-mathura-krishna-janmabhoomi-shahi-eidgah-kar-seva",
+      "source": "outlookindia.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Sen . Chuck Schumer , longtime leader of Senate Democrats , will not seek reelection in 2028",
+      "url": "https://www.wthr.com/article/news/nation-world/senator-chuck-schumer-retirement-new-york-times-report/507-44e971f1-0169-453d-919b-000e8bcfadfc",
+      "source": "wthr.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Le Pen meets Meloni in Rome as Europe conservatives and far - right weigh their next moves",
+      "url": "https://kdhnews.com/news/world/le-pen-meets-meloni-in-rome-as-europes-conservatives-and-far-right-weigh-their-next/article_1d627b64-7e7e-53d2-baa5-43e4e01fc041.html",
+      "source": "kdhnews.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Woods : Legislators likely to look at ending state sales tax",
+      "url": "https://www.mountaineagle.com/news/woods-legislators-likely-to-look-at-ending-state-sales-tax/article_a44ef000-93b6-50b4-b2f5-dfd4a0e923db.html",
+      "source": "mountaineagle.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Desmond Elliot Backs Former APC Rival in Fresh Campaign - Latest News In Nigeria , Nigeria News Today , Your Online Nigerian Newspaper",
+      "url": "https://www.nigerianeye.com/2026/12/desmond-elliot-backs-former-apc-rival.html",
+      "source": "nigerianeye.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Chuck Schumer to Retire in 2028 After Nearly Five Decades in Congress",
+      "url": "https://time.com/article/2026/12/06/chuck-schumer-to-retire-in-2028-after-nearly-five-decades-in-congress",
+      "source": "time.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "As US Senator Schumer reportedly prepares to retire : His policy on Israel",
+      "url": "http://www.jpost.com/american-politics/article-917283",
+      "source": "jpost.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Schumer wont run in 2028 , ending career that shaped his party",
+      "url": "https://www.dailygazette.com/spotlightnews/news/schumer-wont-run-in-2028-ending-career-thats-shaped-his-party/article_00f6d2b8-5db3-456e-bde9-b4fe698e5e1f.html",
+      "source": "dailygazette.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Democrat Senate leader Chuck Schumer to retire in 2028",
+      "url": "https://www.bendigoadvertiser.com.au/story/9404075/democrat-senate-leader-chuck-schumer-to-retire-in-2028",
+      "source": "bendigoadvertiser.com.au",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Britain , early election rumors swirl as Labour leads in polls",
+      "url": "https://albeu.com/english/britain-early-election-rumors-swirl-as-labour-leads-in-polls/1130090",
+      "source": "albeu.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Connect to the Capitol : Johnson talks what next , Wilson wants state agency audit data",
+      "url": "https://abcnews4.com/news/state/connect-to-the-capitol-johnson-talks-whats-next-wilson-wants-state-agency-audit-data",
+      "source": "abcnews4.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Sen . Chuck Schumer , longtime leader of Senate Democrats , will not seek reelection in 2028",
+      "url": "https://www.12news.com/article/news/nation-world/senator-chuck-schumer-retirement-new-york-times-report/507-44e971f1-0169-453d-919b-000e8bcfadfc",
+      "source": "12news.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Ukraine Zelenskiy urges US to change tactics on Russia",
+      "url": "https://www.aol.com/articles/ukraines-zelenskiy-urges-us-change-143515000.html",
+      "source": "aol.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "A14 closure among five Suffolk public notices this week",
+      "url": "https://www.ipswichstar.co.uk/news/26790130.a14-closure-among-five-suffolk-public-notices-week",
+      "source": "ipswichstar.co.uk",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "State govt has gone bankrupt : Joshi | Hubballi News",
+      "url": "https://timesofindia.indiatimes.com/city/hubballi/state-govt-has-gone-bankrupt-joshi/articleshow/136503380.cms",
+      "source": "timesofindia.indiatimes.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "135 Years : First edition of The Chilliwack Progress shows insight into its own creation",
+      "url": "https://theprogress.com/2026/12/06/a-look-back-at-the-first-edition-of-the-chilliwack-progress",
+      "source": "theprogress.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Carney Liberals face NDP test in Montreal byelections",
+      "url": "https://www.stcatharinesstandard.ca/politics/federal/two-montreal-byelections-on-dec-7-could-test-whether-mark-carney-s-environmental-record-is-hurting-liberals/article_7b34866d-a1b9-53ba-bd90-f2435bab46db.html",
+      "source": "stcatharinesstandard.ca",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Senate Democratic leader Chuck Schumer wont run in 2028",
+      "url": "https://www.chicagotribune.com/2026/12/06/democratic-leader-chuck-schumer-retire-2028",
+      "source": "chicagotribune.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Tinubu Re - election Vital to Sustain $282m Ebonyi Cement Factory - Nwifuru - Latest News In Nigeria , Nigeria News Today , Your Online Nigerian Newspaper",
+      "url": "https://www.nigerianeye.com/2026/12/tinubus-re-election-vital-to-sustain.html",
+      "source": "nigerianeye.com",
+      "published": "2026-12-06T16:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Bitcoin Miners Face Record Pressure as Revenue Falls Below $20",
+      "url": "https://www.newsbtc.com/bitcoin-mining/bitcoin-miners-hashprice-below-20",
+      "source": "newsbtc.com",
+      "published": "2026-12-06T07:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "The Blue House is home again",
+      "url": "https://www.koreaherald.com/article/10960474",
+      "source": "koreaherald.com",
+      "published": "2026-12-06T07:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Thousands of shipwrecks to become protected places",
+      "url": "https://www.plymouthherald.co.uk/news/plymouth-news/thousands-shipwrecks-become-protected-places-11265041",
+      "source": "plymouthherald.co.uk",
+      "published": "2026-12-06T07:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "U . S . unexpectedly sheds jobs in November - Xinhua",
+      "url": "https://english.news.cn/20261206/e00701d3ec3b4228a32ed613affa1c4b/c.html",
+      "source": "english.news.cn",
+      "published": "2026-12-06T07:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Bennett principles on draft reform need a realistic political strategy",
+      "url": "http://www.jpost.com/opinion/article-917212",
+      "source": "jpost.com",
+      "published": "2026-12-06T07:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "JXG perturbed by negative and  misrepresenting  social media posts | Print Edition",
+      "url": "https://www.sundaytimes.lk/261206/business-times/jxg-perturbed-by-negative-and-misrepresenting-social-media-posts-665698.html",
+      "source": "sundaytimes.lk",
+      "published": "2026-12-06T04:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Revamped Suns face offensive juggernaut in Rockets",
+      "url": "https://www.joxfm.com/2026/12/05/revamped-suns-face-offensive-juggernaut-in-rockets",
+      "source": "joxfm.com",
+      "published": "2026-12-06T04:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "New federal plan would sell public lands ,  consolidate  staff",
+      "url": "https://www.spokanepublicradio.org/2026-12-05/new-federal-plan-would-sell-public-lands-consolidate-staff",
+      "source": "spokanepublicradio.org",
+      "published": "2026-12-06T04:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Revamped Suns face offensive juggernaut in Rockets",
+      "url": "https://www.921theticket.com/2026/12/05/revamped-suns-face-offensive-juggernaut-in-rockets",
+      "source": "921theticket.com",
+      "published": "2026-12-06T04:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "The NSA Quantum Warning Should Change What The World Buys - OpEd",
+      "url": "https://www.eurasiareview.com/06122026-the-nsas-quantum-warning-should-change-what-the-world-buys-oped",
+      "source": "eurasiareview.com",
+      "published": "2026-12-06T04:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "IMF praise offers no remedy for growing public sector worker discontent",
+      "url": "https://www.sundaytimes.lk/261206/columns/imf-praise-offers-no-remedy-for-growing-public-sector-worker-discontent-666127.html",
+      "source": "sundaytimes.lk",
+      "published": "2026-12-06T04:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Trump Media Got a Margin Call On A $200 Million Loan As Bitcoin Cratered . Could These Bitcoin Treasury Companies Be Next ?",
+      "url": "https://247wallst.com/investing/2026/12/05/trump-media-got-a-margin-call-on-a-200-million-loan-as-bitcoin-cratered-could-these-bitcoin-treasury-companies-be-next",
+      "source": "247wallst.com",
+      "published": "2026-12-06T04:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Bill Gates Just Warned AI Will Erase Jobs . His Foundation Sold Its Last Microsoft Share , and Garbage Trucks Now Pay Him and the Foundation About $1 Million a Day",
+      "url": "https://247wallst.com/investing/2026/12/05/bill-gates-just-warned-ai-will-erase-jobs-his-foundation-sold-its-last-microsoft-share-and-garbage-trucks-now-pay-him-and-the-foundation-about-1-million-a-day",
+      "source": "247wallst.com",
+      "published": "2026-12-06T04:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "An Ironworker Settles His Worker Comp Claim for $400 , 000 at 55 . The Wrong Wording Costs Him $2 , 000 a Month in Social Security Disability , About $154 , 000 Before It Ends",
+      "url": "https://247wallst.com/personal-finance/social-security/2026/12/05/an-ironworker-settles-his-workers-comp-claim-for-400000-at-55-the-wrong-wording-costs-him-2000-a-month-in-social-security-disability-about-154000-before-it-ends",
+      "source": "247wallst.com",
+      "published": "2026-12-06T04:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Pragmatic policies key to overcoming the formidable challenge of achieving higher growth",
+      "url": "https://www.sundaytimes.lk/261206/columns/pragmatic-policies-key-to-overcoming-the-formidable-challenge-of-achieving-higher-growth-666144.html",
+      "source": "sundaytimes.lk",
+      "published": "2026-12-06T04:15:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Nvidia Is 42 % Off Its All - Time High . What Would Make This Dip Worth Buying ?",
+      "url": "https://www.aol.com/articles/nvidia-42-off-time-high-201802000.html",
+      "source": "aol.com",
+      "published": "2026-12-05T21:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Elon Musk SpaceX Just Gave Bloom Energy Investors 4 . 3 Billion Reasons to Be Optimistic",
+      "url": "https://www.aol.com/articles/elon-musks-spacex-just-gave-203502000.html",
+      "source": "aol.com",
+      "published": "2026-12-05T21:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Somerset fire chief Jim Clark to retire after 45 years",
+      "url": "https://www.firerescue1.com/fire-chief/pa-fire-chief-who-helped-lead-flight-93-mine-rescue-responses-to-step-down-after-45-years",
+      "source": "firerescue1.com",
+      "published": "2026-12-05T21:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Arab News | Australian , South African nationals among eight killed in Pakistan Barrick gold mine attack",
+      "url": "https://www.arabnews.com/world/australian-south-african-nationals-among-eight-killed-in-pakistans-barricks-gold-mine-attack-3015378",
+      "source": "arabnews.com",
+      "published": "2026-12-05T21:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Iran Contradictory Inflation Figures Conceal a Deepening Economic Crisis",
+      "url": "https://irannewsupdate.com/news/economy/irans-contradictory-inflation-figures-conceal-a-deepening-economic-crisis",
+      "source": "irannewsupdate.com",
+      "published": "2026-12-05T21:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Obamacare tax trap could punish Americans for earning more",
+      "url": "https://www.aol.com/articles/obamacare-tax-trap-could-punish-180700000.html",
+      "source": "aol.com",
+      "published": "2026-12-05T21:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "What $5 , 000 Invested in Enterprise Products Partners Pays You in Dividends Every Year",
+      "url": "https://www.aol.com/articles/5-000-invested-enterprise-products-202002000.html",
+      "source": "aol.com",
+      "published": "2026-12-05T21:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Ring girl Sydney Thomas should get a starring role in the new Bond film , OSU fan is mad & crazy food prices",
+      "url": "https://www.aol.com/articles/ring-girl-sydney-thomas-starring-141337000.html",
+      "source": "aol.com",
+      "published": "2026-12-05T21:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "NetNewsLedger - Museum of Neon Art Partners Spotlight : Sign Restoration Craftsmanship",
+      "url": "https://www.netnewsledger.com/2026/12/05/museum-of-neon-art-partners-spotlight-sign-restoration-craftsmanship",
+      "source": "netnewsledger.com",
+      "published": "2026-12-05T21:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "DWP confirms 5 state pensioner groups wont get Winter Fuel Payment in December",
+      "url": "https://www.express.co.uk/finance/personalfinance/2271923/dwp-confirms-5-state-pensioner-groups",
+      "source": "express.co.uk",
+      "published": "2026-12-05T21:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "State pensioners on  higher income  urged to get £3 , 900 a year",
+      "url": "https://www.express.co.uk/finance/personalfinance/2271911/state-pensioners-higher-income-3900",
+      "source": "express.co.uk",
+      "published": "2026-12-05T21:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Billionaire Duan Yongping H & H International Has 78 % of Its $17 . 2 Billion Stock Portfolio in 3 Stocks , Led by Apple",
+      "url": "https://www.aol.com/articles/billionaire-duan-yongping-h-h-200132000.html",
+      "source": "aol.com",
+      "published": "2026-12-05T21:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "8 killed , including foreign workers , after militants seize hostages at Canadian - run mine in Pakistan",
+      "url": "https://krdo.com/news/national-world/cnn-world/2026/12/05/hostages-including-foreign-nationals-taken-in-pakistan-says-provincial-official",
+      "source": "krdo.com",
+      "published": "2026-12-05T21:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Roth vs . Traditional 401 ( k ): How Tax Strategy Hits a Savvy Saver Paycheck Plan",
+      "url": "https://www.aol.com/articles/roth-vs-traditional-401-k-200019000.html",
+      "source": "aol.com",
+      "published": "2026-12-05T21:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "J . M . Smucker Has Raised Its Dividend for 30 Consecutive Years . Here Why Id Buy It Before the 31st .",
+      "url": "https://www.aol.com/articles/j-m-smucker-raised-dividend-200502000.html",
+      "source": "aol.com",
+      "published": "2026-12-05T21:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Microsoft Stock Just Lost $320 Billion in a Week , More Than Nvidia . Here What Investors Should Do",
+      "url": "https://www.aol.com/articles/microsoft-stock-just-lost-320-201947000.html",
+      "source": "aol.com",
+      "published": "2026-12-05T21:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Elon Musk SpaceX Just Gave Bloom Energy Investors 4 . 3 Billion Reasons to Be Optimistic",
+      "url": "https://www.fool.com/investing/2026/12/05/elon-musk-spacex-just-gave-bloom-energy-investors-4-3-billion-reasons-to-be-optimistic",
+      "source": "fool.com",
+      "published": "2026-12-05T21:15:00+00:00",
+      "category": "Business"
+    },
     {
       "title": "Serbians in Malta have until Saturday to register for presidential election",
       "url": "https://timesofmalta.com/article/serbians-malta-saturday-register-presidential-election.1138111",
@@ -6355,657 +7004,6 @@
       "source": "home.nzcity.co.nz",
       "published": "2026-11-23T22:30:00+00:00",
       "category": "Markets"
-    },
-    {
-      "title": "If You Invest $1 , 000 in JEPQ Right Now and Never Add Another Dollar , Here What It Could Deliver in 10 Years",
-      "url": "https://www.aol.com/articles/invest-1-000-jepq-now-212602000.html",
-      "source": "aol.com",
-      "published": "2026-11-23T22:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Number Of Centimillionaires Working At Anthropic Is Larger Than The Number Living In Los Angeles",
-      "url": "https://alt1047.iheart.com/content/2026-11-23-number-of-centimillionaires-working-at-anthropic-is-larger-than-the-number-living-in-los-angeles",
-      "source": "alt1047.iheart.com",
-      "published": "2026-11-23T22:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Number Of Centimillionaires Working At Anthropic Is Larger Than The Number Living In Los Angeles",
-      "url": "https://wsrz.iheart.com/content/2026-11-23-number-of-centimillionaires-working-at-anthropic-is-larger-than-the-number-living-in-los-angeles",
-      "source": "wsrz.iheart.com",
-      "published": "2026-11-23T22:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Number Of Centimillionaires Working At Anthropic Is Larger Than The Number Living In Los Angeles",
-      "url": "https://jamn957.iheart.com/content/2026-11-23-number-of-centimillionaires-working-at-anthropic-is-larger-than-the-number-living-in-los-angeles",
-      "source": "jamn957.iheart.com",
-      "published": "2026-11-23T22:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Number Of Centimillionaires Working At Anthropic Is Larger Than The Number Living In Los Angeles",
-      "url": "https://wonw1280.iheart.com/content/2026-11-23-number-of-centimillionaires-working-at-anthropic-is-larger-than-the-number-living-in-los-angeles",
-      "source": "wonw1280.iheart.com",
-      "published": "2026-11-23T22:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Oil prices are lower , with the risk premium built into the market easing further",
-      "url": "https://www.interest.co.nz/currencies/141202/reinstatement-jensen-huang-ceo-nvidia-triggered-sharp-recovery-us-equities",
-      "source": "interest.co.nz",
-      "published": "2026-11-23T22:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-      "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios",
-      "source": "techcrunch.com",
-      "published": "2026-11-23T22:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Movie Review : Ariana Grande gives a moribund franchise a pair of shock paddles in  Focker In - Law",
-      "url": "http://www.idahostatejournal.com/news/national/movie-review-ariana-grande-gives-a-moribund-franchise-a-pair-of-shock-paddles-in-focker/article_21168f34-d51e-5656-a91a-5ae21595cb08.html",
-      "source": "idahostatejournal.com",
-      "published": "2026-11-23T22:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Number Of Centimillionaires Working At Anthropic Is Larger Than The Number Living In Los Angeles",
-      "url": "https://kprcradio.iheart.com/content/2026-11-23-number-of-centimillionaires-working-at-anthropic-is-larger-than-the-number-living-in-los-angeles",
-      "source": "kprcradio.iheart.com",
-      "published": "2026-11-23T22:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Mortgage Rates Just a Hair Higher Despite Early Volatility",
-      "url": "https://www.mortgagenewsdaily.com:443/markets/mortgage-rates-11232026",
-      "source": "mortgagenewsdaily.com",
-      "published": "2026-11-23T22:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Jensen Huang Nvidia comeback is a bad sign for the economy .",
-      "url": "https://slate.com/technology/2026/11/jensen-huang-nvidia-return-trump-ai-economy.html",
-      "source": "slate.com",
-      "published": "2026-11-23T22:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "The $80k tax warning for investors leaving their planning too late",
-      "url": "https://www.smartpropertyinvestment.com.au/investor-strategy/28356-the-80k-tax-warning-for-investors-leaving-their-planning-too-late",
-      "source": "smartpropertyinvestment.com.au",
-      "published": "2026-11-23T22:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "PYMNTS | PayPal Sets Virtual Card Rules for Agentic Commerce",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/paypal-sets-virtual-card-rules-for-agentic-commerce",
-      "source": "pymnts.com",
-      "published": "2026-11-23T22:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "NASA Awards Contract for NOAA Near Earth Orbit Network Program",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-contract-for-noaas-near-earth-orbit-network-program",
-      "source": "nasa.gov",
-      "published": "2026-11-23T22:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Jensen Huang was reinstated at Nvidia . What happened to other ousted CEOs ?",
-      "url": "https://www.krtv.com/us-news/jensen-huang-was-reinstated-at-nvidia-what-happened-to-other-ousted-ceos",
-      "source": "krtv.com",
-      "published": "2026-11-23T22:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Jensen Huang was reinstated at Nvidia . What happened to other ousted CEOs ?",
-      "url": "https://www.turnto23.com/us-news/jensen-huang-was-reinstated-at-nvidia-what-happened-to-other-ousted-ceos",
-      "source": "turnto23.com",
-      "published": "2026-11-23T22:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Jensen Huang was reinstated at Nvidia . What happened to other ousted CEOs ?",
-      "url": "https://www.kshb.com/us-news/jensen-huang-was-reinstated-at-nvidia-what-happened-to-other-ousted-ceos",
-      "source": "kshb.com",
-      "published": "2026-11-23T22:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Dow Crash Investment Strategy : On the day the Dow Jones crashed 22 %, this trader bet paid off big ; his fund made 200 % that year . With stocks in a correction , he has a 90 % rule every investor should know",
-      "url": "https://economictimes.indiatimes.com/world/us/on-the-day-the-dow-jones-crashed-22-this-traders-bet-paid-off-big-his-fund-made-200-that-year-with-stocks-in-a-correction-he-has-a-90-rule-every-investor-should-know/articleshow/136101669.cms",
-      "source": "economictimes.indiatimes.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Jensen Huang Shocking Reinstatement Sparks Memes",
-      "url": "https://hiphopwired.com/3069633/jensen-huang-nvidia-reinstated-donald-trump-reaction-memes",
-      "source": "hiphopwired.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Number Of Centimillionaires Working At Anthropic Is Larger Than The Number Living In Los Angeles",
-      "url": "https://big1073.iheart.com/content/2026-11-23-number-of-centimillionaires-working-at-anthropic-is-larger-than-the-number-living-in-los-angeles",
-      "source": "big1073.iheart.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Number Of Centimillionaires Working At Anthropic Is Larger Than The Number Living In Los Angeles",
-      "url": "https://kssn.iheart.com/content/2026-11-23-number-of-centimillionaires-working-at-anthropic-is-larger-than-the-number-living-in-los-angeles",
-      "source": "kssn.iheart.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Trump says he  convinced  Nvidia to reinstate Jensen Huang :  I made the deal",
-      "url": "https://wtov9.com/news/nation-world/trump-says-he-convinced-nvidia-to-reinstate-jensen-huang-i-made-the-deal-chinese-spy-megaspeed-rrt",
-      "source": "wtov9.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Rafael founder Amos Horev dies at 102 | The Jerusalem Post",
-      "url": "http://www.jpost.com/israel-news/article-915869",
-      "source": "jpost.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Number Of Centimillionaires Working At Anthropic Is Larger Than The Number Living In Los Angeles",
-      "url": "https://newsradio1049.iheart.com/content/2026-11-23-number-of-centimillionaires-working-at-anthropic-is-larger-than-the-number-living-in-los-angeles",
-      "source": "newsradio1049.iheart.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Number Of Centimillionaires Working At Anthropic Is Larger Than The Number Living In Los Angeles",
-      "url": "https://beat1053.iheart.com/content/2026-11-23-number-of-centimillionaires-working-at-anthropic-is-larger-than-the-number-living-in-los-angeles",
-      "source": "beat1053.iheart.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Democrats eye stock trading ban in early test of anti - corruption promises",
-      "url": "https://wtov9.com/news/connect-to-congress/democrats-eye-stock-trading-ban-in-early-test-of-anti-corruption-promises",
-      "source": "wtov9.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "These Seniors Will Get Their First Social Security Check With the 2027 COLA in December , But Most Others Will Have to Wait",
-      "url": "https://www.fool.com/retirement/2026/11/23/these-seniors-will-get-their-first-social-security-check-with-the-2027-cola-in-december-but-most-others-will-have-to-wait",
-      "source": "fool.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Are fats created equal ? The evolution of fat science",
-      "url": "https://www.bryantimes.com/news/health/are-fats-created-equal-the-evolution-of-fat-science/article_cee9f7ba-4d8b-5728-bc93-2008cb43a3d9.html",
-      "source": "bryantimes.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "New data : 41 % of businesses need more financing than they can get",
-      "url": "https://www.k991fm.com/news/new-data-41/UZAAVU6LDY5PFPUDITS6VIMEGE",
-      "source": "k991fm.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Number Of Centimillionaires Working At Anthropic Is Larger Than The Number Living In Los Angeles",
-      "url": "https://kxy.iheart.com/content/2026-11-23-number-of-centimillionaires-working-at-anthropic-is-larger-than-the-number-living-in-los-angeles",
-      "source": "kxy.iheart.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Canadian dollar on its longest daily losing streak in more than a decade",
-      "url": "https://www.theglobeandmail.com/investing/article-canadian-dollar-on-its-longest-daily-losing-streak-in-more-than-a",
-      "source": "theglobeandmail.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "The AI bubble hasnt burst , but it has significantly deflated",
-      "url": "https://www.rnz.co.nz/news/world/2757034/the-ai-bubble-hasn-t-burst-but-it-has-significantly-deflated",
-      "source": "rnz.co.nz",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Jensen Huang faces Senate hearing as both parties attack his return",
-      "url": "https://thenextweb.com/news/jensen-huang-senate-hearing-lawmakers-criticise-retur",
-      "source": "thenextweb.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Number Of Centimillionaires Working At Anthropic Is Larger Than The Number Living In Los Angeles",
-      "url": "https://kogo.iheart.com/content/2026-11-23-number-of-centimillionaires-working-at-anthropic-is-larger-than-the-number-living-in-los-angeles",
-      "source": "kogo.iheart.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "CMS proposes $100B cut to Medicare Advantage star ratings pay",
-      "url": "https://www.healthcaredive.com/news/cms-proposes-100b-cut-to-medicare-advantage-star-ratings-pay/875441",
-      "source": "healthcaredive.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Tech Bros Celebrate Jensen Huang Return to Nvidia",
-      "url": "https://gizmodo.com/gpu-jesus-has-risen-and-the-tech-bros-are-rejoicing-2000844001",
-      "source": "gizmodo.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Number Of Centimillionaires Working At Anthropic Is Larger Than The Number Living In Los Angeles",
-      "url": "https://961srs.iheart.com/content/2026-11-23-number-of-centimillionaires-working-at-anthropic-is-larger-than-the-number-living-in-los-angeles",
-      "source": "961srs.iheart.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Warren Buffett announces $5 . 5 billion in donations to family foundations",
-      "url": "https://www.ktiv.com/2026/11/16/warren-buffett-announces-55-billion-donations-family-foundations",
-      "source": "ktiv.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Number Of Centimillionaires Working At Anthropic Is Larger Than The Number Living In Los Angeles",
-      "url": "https://hits961.iheart.com/content/2026-11-23-number-of-centimillionaires-working-at-anthropic-is-larger-than-the-number-living-in-los-angeles",
-      "source": "hits961.iheart.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "What New on Netflix in December 2026",
-      "url": "https://wkdq.com/ixp/442/p/netflix-new-titles-december-2026",
-      "source": "wkdq.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Number Of Centimillionaires Working At Anthropic Is Larger Than The Number Living In Los Angeles",
-      "url": "https://gator1079.iheart.com/content/2026-11-23-number-of-centimillionaires-working-at-anthropic-is-larger-than-the-number-living-in-los-angeles",
-      "source": "gator1079.iheart.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Why TSMC Stock Soared Today | The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/11/23/why-tsmc-stock-soared-today",
-      "source": "fool.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "The Batmobile from  Batman Return hits the auction block",
-      "url": "https://www.koco.com/article/batmobile-hits-auction-block-bruce-wayne-price/74506000",
-      "source": "koco.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Epsilon Announces Third Quarter 2026 Results and Fourth Quarter 2026 Update",
-      "url": "https://www.stratfordbeaconherald.com/press-releases/globe-newswire/epsilon-announces-third-quarter-2026-results-and-fourth-quarter-2026-update",
-      "source": "stratfordbeaconherald.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "US targets Iranian  shadow banking  financial institutes with sanctions",
-      "url": "http://www.jpost.com/middle-east/iran-news/article-915890",
-      "source": "jpost.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Local Bounti Reports Third Quarter 2026 Financial Results and Highlights Pending Acquisition of Revol Green Certified Organic Greenhouse Facilities in Texas and Minnesota",
-      "url": "https://www.prnewswire.com/news-releases/local-bounti-reports-third-quarter-2026-financial-results-and-highlights-pending-acquisition-of-revol-greens-certified-organic-greenhouse-facilities-in-texas-and-minnesota-302948644.html",
-      "source": "prnewswire.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "S & P 500 Closes Up 4 . 8 %, Led by a 6 . 5 % Surge in the Nasdaq",
-      "url": "https://247wallst.com/cards/anyone-who-sat-out-today-missed-the-kind-of-session-that-res-gspc-market-bell-01m853j2rdb4zqsc9g1xm1nzmw",
-      "source": "247wallst.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "TOURISE and Skift Release New Global Report on Building Tourism Next Generation Workforce",
-      "url": "https://www.theobserver.ca/press-releases/business-wire/tourise-and-skift-release-new-global-report-on-building-tourisms-next-generation-workforce",
-      "source": "theobserver.ca",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "TOURISE and Skift Release New Global Report on Building Tourism Next Generation Workforce",
-      "url": "https://www.simcoereformer.ca/press-releases/business-wire/tourise-and-skift-release-new-global-report-on-building-tourisms-next-generation-workforce",
-      "source": "simcoereformer.ca",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Epsilon Announces Third Quarter 2026 Results and Fourth Quarter 2026 Update",
-      "url": "https://www.simcoereformer.ca/press-releases/globe-newswire/epsilon-announces-third-quarter-2026-results-and-fourth-quarter-2026-update",
-      "source": "simcoereformer.ca",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Zoom Beats Q3 2027 Earnings and Launches Its First Dividend",
-      "url": "https://247wallst.com/cards/zoom-q3-2027-earnings-zm-01m853wyangyjny025kf6vr07d",
-      "source": "247wallst.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "CrowdStrike to acquire Zscaler in deal creating a cybersecurity giant",
-      "url": "https://www.reporterherald.com/2026/11/23/crowdstrike-to-acquire-zscaler",
-      "source": "reporterherald.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "The Chiefs have won 3 straight to retake the AFC West , setting up Thanksgiving night in Buffalo",
-      "url": "https://www.ky3.com/2026/11/23/chiefs-have-won-3-straight-retake-afc-west-setting-up-thanksgiving-night-buffalo",
-      "source": "ky3.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Vincent Huang , Chang Lee Win APT Championship High Rollers",
-      "url": "https://www.cardplayer.com/poker-news/1780574-vincent-huang-and-chang-lee-win-big-in-apt-championship-high-rollers",
-      "source": "cardplayer.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Epsilon Announces Third Quarter 2026 Results and Fourth Quarter 2026 Update",
-      "url": "https://www.theobserver.ca/press-releases/globe-newswire/epsilon-announces-third-quarter-2026-results-and-fourth-quarter-2026-update",
-      "source": "theobserver.ca",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "The Stock Market Just Fell 10 % From The Highs . Here Exactly What Im Doing With My Own Money .",
-      "url": "https://www.fool.com/investing/2026/11/23/the-stock-market-just-fell-10-from-the-highs-here-s-exactly-what-i-m-doing-with-my-own-money",
-      "source": "fool.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Treasury drives push for motorists to pay toll fees on key roads",
-      "url": "https://www.standardmedia.co.ke/business/financial-standard/article/2001562881/treasury-drives-push-for-motorists-to-pay-toll-fees-on-key-roads",
-      "source": "standardmedia.co.ke",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Is AMD Stock in Trouble After a Concerning Short - Seller Report ?",
-      "url": "https://www.fool.com/investing/2026/11/23/is-amd-s-stock-in-trouble-after-a-concerning-short-seller-report",
-      "source": "fool.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Ergodyne to Acquire Thersty Hydration Products Ltd ., Expanding Heat Safety Portfolio",
-      "url": "https://www.theobserver.ca/press-releases/globe-newswire/ergodyne-to-acquire-thersty-hydration-products-ltd-expanding-heat-safety-portfolio",
-      "source": "theobserver.ca",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "US stocks soar and recover more than half of last week plunge after Jensen Huang returns to Nvidia",
-      "url": "https://www.wccbcharlotte.com/2026/11/23/us-stocks-soar-and-recover-more-than-half-of-last-weeks-plunge-after-jensen-huang-returns-to-nvidia",
-      "source": "wccbcharlotte.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Disney+ and Hulu merger is nearly complete ahead of December launch",
-      "url": "https://www.whio.com/news/trending/disney-hulu-app-merger-nearly-complete/Z4DQC3S6RVDIBGD6K6IPWAZCP4",
-      "source": "whio.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Ergodyne to Acquire Thersty Hydration Products Ltd ., Expanding Heat Safety Portfolio",
-      "url": "https://www.simcoereformer.ca/press-releases/globe-newswire/ergodyne-to-acquire-thersty-hydration-products-ltd-expanding-heat-safety-portfolio",
-      "source": "simcoereformer.ca",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Jensen Huang was reinstated at Nvidia . What happened to other ousted CEOs ?",
-      "url": "https://www.ksby.com/us-news/jensen-huang-was-reinstated-at-nvidia-what-happened-to-other-ousted-ceos",
-      "source": "ksby.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "CrowdStrike to acquire Zscaler in deal creating a cybersecurity giant",
-      "url": "https://www.timesherald.com/2026/11/23/crowdstrike-to-acquire-zscaler",
-      "source": "timesherald.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Consortium of state attorneys general asks regulators to reject merger",
-      "url": "https://www.trains.com/pro/freight/class-i/consortium-of-state-attorneys-general-asks-regulators-to-reject-merger",
-      "source": "trains.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Becton Dickinson 55 - Year Dividend Streak Leads 4 Healthcare Income Stocks",
-      "url": "https://247wallst.com/investing/2026/11/23/becton-dickinsons-55-year-dividend-streak-leads-4-healthcare-income-stocks",
-      "source": "247wallst.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lonza is betting big on America – Times Herald Online",
-      "url": "https://www.timesheraldonline.com/2026/11/23/lonza-solano-vacaville-pharmaceutical-manufacturing-expansion",
-      "source": "timesheraldonline.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Anthony Marcus Kelly sentenced for making death threats against ICE agents",
-      "url": "https://www.whio.com/news/local/man-who-pleaded-guilty-making-death-threats-against-ice-agents-learns-punishment/B4XK763PKJDXRLKSIU2GPXHO5I",
-      "source": "whio.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Market Factors : Lucrative  fat pitche are here for investors",
-      "url": "https://www.theglobeandmail.com/investing/investment-ideas/article-market-factors-lucrative-fat-pitches-are-here-for-investors",
-      "source": "theglobeandmail.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "In Missouri , this couple will be last in the family to farm the land",
-      "url": "https://www.times-standard.com/2026/11/23/us-family-farming-changes",
-      "source": "times-standard.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "TOURISE and Skift Release New Global Report on Building Tourism Next Generation Workforce",
-      "url": "https://www.stratfordbeaconherald.com/press-releases/business-wire/tourise-and-skift-release-new-global-report-on-building-tourisms-next-generation-workforce",
-      "source": "stratfordbeaconherald.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "NVIDIA Surges 31 % as Jensen Huang Returns as CEO on November 23",
-      "url": "https://247wallst.com/cards/nvidia-closed-31-higher-the-day-jensen-huang-was-reinstated-mnst-session-movers-01m8540k9q184p71qafea9wtw3",
-      "source": "247wallst.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Billionaire Andreas Halvorsen Exited Microsoft and Made TSMC His Top Holding at $1 . 8 Billion",
-      "url": "https://247wallst.com/investing/2026/11/23/billionaire-andreas-halvorsen-exited-microsoft-and-made-tsmc-his-top-holding-at-1-8-billion",
-      "source": "247wallst.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "ZIEGLER CLOSES $41 , 755 , 000 FINANCING FOR FLEET LANDING AT RIVERSIDE",
-      "url": "https://www.prnewswire.com/news-releases/ziegler-closes-41-755-000-financing-for-fleet-landing-at-riverside-302947277.html",
-      "source": "prnewswire.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Gord Johns calls for pause on Parks Canada cuts at Pacific Rim",
-      "url": "https://cheknews.ca/gord-johns-calls-for-pause-on-parks-canada-cuts-at-pacific-rim-1363363",
-      "source": "cheknews.ca",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Argentina signs LoI for up to three Fincantieri FCX20 corvettes",
-      "url": "https://www.naval-technology.com/news/argentina-fincantieri-fcx20-corvettes",
-      "source": "naval-technology.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Progressive Charlestown : How can we help first responders ?",
-      "url": "https://www.progressive-charlestown.com/2026/11/how-can-we-help-first-responders.html",
-      "source": "progressive-charlestown.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Why Texas Pacific Land Stock Was Slumping While the Market Surged Today",
-      "url": "https://www.fool.com/investing/2026/11/23/why-texas-pacific-land-stock-was-slumping-while-the-market-surged-today",
-      "source": "fool.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Ergodyne to Acquire Thersty Hydration Products Ltd ., Expanding Heat Safety Portfolio",
-      "url": "https://www.stratfordbeaconherald.com/press-releases/globe-newswire/ergodyne-to-acquire-thersty-hydration-products-ltd-expanding-heat-safety-portfolio",
-      "source": "stratfordbeaconherald.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Zscaler Stock Surged on CrowdStrike $43 . 9 Billion Buyout . Here How Much Shareholders Will Actually Get",
-      "url": "https://www.fool.com/investing/2026/11/23/zscaler-stock-surged-on-crowdstrike-s-usd43-9-billion-buyout-here-s-how-much-shareholders-will-actually-get",
-      "source": "fool.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "WNC gets $37 . 8 Million boost to support commercial district revitalization",
-      "url": "https://www.wptf.com/2026/11/23/19457",
-      "source": "wptf.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "21 , 500 Rally in Paris as Cost - of - Living Protests Spread Across France – NaturalNews . com",
-      "url": "https://www.naturalnews.com/2026-11-23-21k-rally-paris-cost-of-living-protests-france.html",
-      "source": "naturalnews.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Is the Worst Over for Nvidia Stock ? | The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/11/23/is-the-worst-over-for-nvidia-stock",
-      "source": "fool.com",
-      "published": "2026-11-23T21:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Treasury Finalizes 401 ( k ) Auto - Enrollment Rules for Plan Years After 2027",
-      "url": "http://www.mexicostar.com/news/279449392/treasury-finalizes-401k-auto-enrollment-rules-for-plan-years-after-2027",
-      "source": "mexicostar.com",
-      "published": "2026-11-23T03:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Ruto woos Western Kenya with sugar bonus , teacher jobs and title deeds",
-      "url": "https://www.standardmedia.co.ke/politics/article/2001562774/ruto-woos-western-kenya-with-sugar-bonus-teacher-jobs-and-title-deeds",
-      "source": "standardmedia.co.ke",
-      "published": "2026-11-21T16:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Port Colborne swears in its first woman mayor",
-      "url": "https://www.niagarathisweek.com/news/council/port-colborne-swears-in-first-woman-mayor/article_1de8e47a-1aa5-54be-8a49-c4639c3dd55d.html",
-      "source": "niagarathisweek.com",
-      "published": "2026-11-21T16:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Gold , copper , aluminium dive to at least 7 - month lows",
-      "url": "https://www.thehindu.com/business/gold-copper-aluminium-dive-to-at-least-7-month-lows/article71729065.ece",
-      "source": "thehindu.com",
-      "published": "2026-11-21T16:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Voters oust some sheriffs who signed pacts to help Trump immigration enforcement efforts",
-      "url": "https://newschannel9.com/news/local/voters-oust-some-sheriffs-who-signed-pacts-to-help-trumps-immigration-enforcement-efforts",
-      "source": "newschannel9.com",
-      "published": "2026-11-21T16:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Top Apple - related stories for the week of November 16 - 20",
-      "url": "https://www.mactech.com/2026/11/21/top-apple-related-stories-for-the-week-of-november-16-20",
-      "source": "mactech.com",
-      "published": "2026-11-21T16:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "2028 Democratic primary : Is Raphael Warnock running for president ?",
-      "url": "https://www.vox.com/america-actually/511301/raphael-warnock-2028-presidential-speculation",
-      "source": "vox.com",
-      "published": "2026-11-21T16:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Local News - Southern Maryland Country 102 . 9 WKIK",
-      "url": "https://country1029wkik.com/local-news/c1291e1ba344cc48bbd464377f616aef",
-      "source": "country1029wkik.com",
-      "published": "2026-11-21T16:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "John Thune Blames Influencers for Causing the Collapse of the Save America Act",
-      "url": "https://townhall.com/news/mattvespa/2026/11/21/john-thune-blames-these-people-for-causing-the-collapse-of-the-save-america-act-n2686835",
-      "source": "townhall.com",
-      "published": "2026-11-21T16:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Voters oust some sheriffs who signed pacts to help Trump immigration enforcement efforts",
-      "url": "http://www.bozemandailychronicle.com/wire/politics/voters-oust-some-sheriffs-who-signed-pacts-to-help-trumps-immigration-enforcement-efforts/article_d03c3853-bf02-53de-813d-9349da46ad0b.html",
-      "source": "bozemandailychronicle.com",
-      "published": "2026-11-21T16:30:00+00:00",
-      "category": "Politics"
     }
   ]
 }
