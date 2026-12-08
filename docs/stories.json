@@ -1,9 +1,10 @@
 {
-  "updated": "2026-12-07T08:17+00:00",
+  "updated": "2026-12-08T02:02+00:00",
   "errors": [
     "Markets: HTTPError",
     "Business: HTTPError",
-    "Economy: HTTPError"
+    "Politics: HTTPError",
+    "Economy: URLError"
   ],
   "stories": [
     {
