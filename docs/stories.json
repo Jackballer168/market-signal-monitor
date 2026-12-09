@@ -1,11 +1,361 @@
 {
-  "updated": "2026-12-08T18:31+00:00",
+  "updated": "2026-12-09T11:27+00:00",
   "errors": [
     "Markets: HTTPError",
     "Business: HTTPError",
-    "Politics: HTTPError"
+    "Economy: HTTPError"
   ],
   "stories": [
+    {
+      "title": "Karnataka becomes 1st state to seek legal shield for flag , anthem , cultural symbols",
+      "url": "https://www.moneycontrol.com/news/india/karnataka-becomes-1st-state-to-seek-legal-shield-for-flag-anthem-cultural-symbols-14099569.html",
+      "source": "moneycontrol.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Obuasi SHTS scandal : Sanctions not enough , victim lawyers insist on justice – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/09/obuasi-shts-scandal-sanctions-not-enough-victims-lawyers-insist-on-justice",
+      "source": "ghanamma.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Atiku to Shettima :  Withdraw allegations against me , apologise - Blueprint Newspapers Limited",
+      "url": "https://blueprint.ng/atiku-to-shettima-withdraw-allegations-against-me-apologise",
+      "source": "blueprint.ng",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Neither ICE officer activated body camera in San Antonio shooting",
+      "url": "https://cbs12.com/news/nation-world/neither-ice-officer-activated-body-camera-in-san-antonio-shooting",
+      "source": "cbs12.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "No date set for justice shake - up act introduction",
+      "url": "https://www.iomtoday.co.im/news/no-date-set-for-isle-of-man-justice-shake-up-acts-introduction-978749",
+      "source": "iomtoday.co.im",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "B . C . protesters urge senators to reject Bill C - 39 as national day of action held : My Creston Now",
+      "url": "https://www.mycrestonnow.com/48989/news/indigenous/b-c-protesters-urge-senators-to-reject-bill-c-39-as-national-day-of-action-held",
+      "source": "mycrestonnow.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "US Supreme Court weighs Arizona proof - of - citizenship voter requirements | Courts News",
+      "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements",
+      "source": "aljazeera.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "It the first study to gauge what actually happened with HIV deaths after USAID cuts",
+      "url": "https://www.krvs.org/npr-news/2026-12-08/its-the-first-study-to-gauge-what-actually-happened-with-hiv-deaths-after-usaid-cuts",
+      "source": "krvs.org",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Mozambique Court Denies Scholar Expert Role",
+      "url": "https://www.riotimesonline.com/mozambique-mondlane-trial-court-denies-feijo-expert-role",
+      "source": "riotimesonline.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Bad habit : Liberal culture wars risk voter remorse",
+      "url": "https://www.greatlakesadvocate.com.au/story/9405832/bad-habits-liberal-culture-wars-risk-voter-remorse",
+      "source": "greatlakesadvocate.com.au",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Bad habit : Liberal culture wars risk voter remorse",
+      "url": "https://www.mandurahmail.com.au/story/9405832/bad-habits-liberal-culture-wars-risk-voter-remorse",
+      "source": "mandurahmail.com.au",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Neither ICE officer activated body camera in San Antonio shooting",
+      "url": "https://wtov9.com/news/nation-world/neither-ice-officer-activated-body-camera-in-san-antonio-shooting",
+      "source": "wtov9.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Huge expectation : Indo - Canadians enthusiastic about PM Modi Canada visit",
+      "url": "http://www.iraqsun.com/news/279492290/huge-expectation-indo-canadians-enthusiastic-about-pm-modi-canada-visit",
+      "source": "iraqsun.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Latin American Pulse : Who Pays the Bill ?",
+      "url": "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-9-2026",
+      "source": "riotimesonline.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Bersama flags five problematic sections in UUCA  cosmetic  amendments",
+      "url": "https://www.malaysiakini.com/news/916135-bersama-flags-five-problematic-sections-in-uuca-cosmetic-amendments",
+      "source": "malaysiakini.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "ADB announces macroeconomic forecasts for Azerbaijan",
+      "url": "https://en.apa.az/finance/adb-announces-macroeconomic-forecasts-for-azerbaijan-541040",
+      "source": "en.apa.az",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Easier - read domestic abuse guide launched in Bournemouth",
+      "url": "https://www.bournemouthecho.co.uk/news/26798691.easier-read-domestic-abuse-guide-launched-bournemouth",
+      "source": "bournemouthecho.co.uk",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "2027 polls : INEC press corps charges journalists on accuracy , objectivity",
+      "url": "https://blueprint.ng/2027-polls-inec-press-corps-charges-journalists-on-accuracy-objectivity",
+      "source": "blueprint.ng",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "It the first study to gauge what actually happened with HIV deaths after USAID cuts",
+      "url": "https://www.hppr.org/npr-news/2026-12-08/its-the-first-study-to-gauge-what-actually-happened-with-hiv-deaths-after-usaid-cuts",
+      "source": "hppr.org",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Obuasi SHTS scandal : GES sanctions strengthen victim court case – Legal team – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/09/obuasi-shts-scandal-ges-sanctions-strengthen-victims-court-case-legal-team",
+      "source": "ghanamma.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Iran Gas Crisis : Why Offices Closed to Save Fuel Amid Flu Outbreak",
+      "url": "https://openthemagazine.com/world/iran-shutdown-why-close-offices-when-you-have-the-worlds-second-largest-gas-reserves",
+      "source": "openthemagazine.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "America Voting Against Trump Is Not a Move Left",
+      "url": "https://flaglerlive.com/trump-rejection",
+      "source": "flaglerlive.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Tinubu pledges River Niger dredging , more federal projects for Kogi - Blueprint Newspapers Limited",
+      "url": "https://blueprint.ng/tinubu-pledges-river-niger-dredging-more-federal-projects-for-kogi",
+      "source": "blueprint.ng",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Obuasi SHTS scandal : State must answer for failing to protect schoolgirls – Victim lawyers – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/09/obuasi-shts-scandal-state-must-answer-for-failing-to-protect-schoolgirls-victims-lawyers",
+      "source": "ghanamma.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Microsoft CEO Satya Nadella calls for AI development safeguards modelled on aerospace , nuclear sectors",
+      "url": "http://www.oklahomacitysun.com/news/279492187/microsoft-ceo-satya-nadella-calls-for-ai-development-safeguards-modelled-on-aerospace-nuclear-sectors",
+      "source": "oklahomacitysun.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Brazilian Senators Should Approve the Escaz Agreement",
+      "url": "http://www.haitisun.com/news/279492360/brazilian-senators-should-approve-the-escaz-agreement",
+      "source": "haitisun.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Obuasi SHTS victims to press ahead with legal battle despite sanctions – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/09/obuasi-shts-victims-to-press-ahead-with-legal-battle-despite-sanctions",
+      "source": "ghanamma.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "U . S . Continues to Tighten Financial Noose Around Iran",
+      "url": "https://editorials.voa.gov/a/u-s-continues-to-tighten-financial-noose-around-iran/8232811.html",
+      "source": "editorials.voa.gov",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Ahead of Nigeria vote , Obi pledges to slash deficits and inflation in one - term presidency – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/09/ahead-of-nigeria-vote-obi-pledges-to-slash-deficits-and-inflation-in-one-term-presidency",
+      "source": "ghanamma.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "AI is  slipping beyond our control , top Microsoft executive warns | Technology",
+      "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns",
+      "source": "aljazeera.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates",
+      "url": "https://www.thepeterboroughexaminer.com/business/trump-reportedly-emails-federal-reserve-governors-directly-to-press-for-lower-interest-rates/article_ff3b0166-d96f-5ba1-be84-b633688f18c1.html",
+      "source": "thepeterboroughexaminer.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Put up the middle finger : Ley reflects on politics",
+      "url": "https://www.nynganobserver.com.au/story/9406308/put-up-the-middle-finger-ley-reflects-on-politics",
+      "source": "nynganobserver.com.au",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Heritage  players scandal : Still no arrests as cops continue probe - Saifuddin",
+      "url": "https://www.malaysiakini.com/news/916122-heritage-players-scandal-still-no-arrests-as-cops-continue-probe-saifuddin",
+      "source": "malaysiakini.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "ADB raises India FY26 GDP growth forecast to 7 . 1 %, flags AI slowdown and rising inflation risks",
+      "url": "https://www.moneycontrol.com/news/business/adb-raises-india-s-fy26-gdp-growth-forecast-to-7-1-flags-ai-slowdown-and-rising-inflation-risks-14099547.html",
+      "source": "moneycontrol.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "EU set to unveil  kill switch  in case of trade war with China | Trade War News",
+      "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china",
+      "source": "aljazeera.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "ER Doc Opposes Assault Weapon Bans , but What He Supports Isnt Better",
+      "url": "https://bearingarms.com/tomknighton/2026/12/08/er-doc-opposes-assault-weapon-bans-but-what-he-supports-isnt-better-n1234742",
+      "source": "bearingarms.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Little Falls council advances zoning change for crematorium",
+      "url": "https://www.hometownsource.com/morrison_county_record/little-falls-council-advances-zoning-change-for-crematorium/article_3db503cf-3171-4c47-84f2-3e6a47851c28.html",
+      "source": "hometownsource.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Bring RCI proposal on RMAF assets misuse to cabinet or quit , PKR leader tells Khaled",
+      "url": "https://www.malaysiakini.com/news/916126-bring-rci-proposal-on-rmaf-assets-misuse-to-cabinet-or-quit-pkr-leader-tells-khaled",
+      "source": "malaysiakini.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Pretoria Regulator Eyes WhatsApp and Netflix",
+      "url": "https://www.riotimesonline.com/south-africa-regulator-whatsapp-netflix-inquiry",
+      "source": "riotimesonline.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Michigan senator introduces bill to separate Upper Peninsula from rest of state",
+      "url": "https://www.wnem.com/2026/12/08/michigan-senator-introduces-bill-separate-upper-peninsula-rest-state",
+      "source": "wnem.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Protests hit Canada over bill to speed major projects",
+      "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects",
+      "source": "aljazeera.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Ecuador Inmate Alleges Drug Cash Aided Party",
+      "url": "https://www.riotimesonline.com/ecuador-xavier-jordan-drug-money-claim-correa-party",
+      "source": "riotimesonline.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Brazil Expects to Fend Off New US Tariffs",
+      "url": "https://www.riotimesonline.com/brazil-expects-to-reverse-us-sugar-aircraft-tariffs",
+      "source": "riotimesonline.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Microsoft CEO calls for AI development safeguards modelled on aerospace , nuclear sectors",
+      "url": "https://www.thehindubusinessline.com/info-tech/microsoft-ceo-calls-for-ai-development-safeguards-modelled-on-aerospace-nuclear-sectors/article71794040.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Supreme Court heads toward possibly dismantling another federal voting law",
+      "url": "https://www.hppr.org/npr-news/2026-12-08/supreme-court-heads-toward-possibly-dismantling-another-federal-voting-law",
+      "source": "hppr.org",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Microsoft CEO Satya Nadella calls for AI development safeguards modelled on aerospace , nuclear sectors",
+      "url": "http://www.greekherald.com/news/279492187/microsoft-ceo-satya-nadella-calls-for-ai-development-safeguards-modelled-on-aerospace-nuclear-sectors",
+      "source": "greekherald.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Protests hit Canada over bill to speed major projects - Dominican Republic Post – Caribbean News , Business , Travel & Culture",
+      "url": "https://dominicanrepublicpost.com/protests-hit-canada-over-bill-to-speed-major-projects",
+      "source": "dominicanrepublicpost.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "UK to ban social media for under 16s from May",
+      "url": "https://www.asiaone.com/world/uk-ban-social-media-under-16s-may",
+      "source": "asiaone.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "U . S . House to vote on temporary funding bill to avert government shutdown",
+      "url": "https://cphpost.dk/2026-12-09/global/u-s-house-to-vote-on-temporary-funding-bill-to-avert-government-shutdown",
+      "source": "cphpost.dk",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "AOC Aims for the US Senate ; Odd Job , Goldfinger Henchman , Leaves the White House ; The Spy Who Loved Jensen Huang + AOC Poll The Week in Editorial Cartoons ( Update # 16 )",
+      "url": "https://www.dailykos.com/stories/2026/12/8/800139566/community/aoc-aims-for-the-us-senate-odd-job-goldfingers-henchman-leaves-the-white-house-the-spy-who-loved-jensen-huang-the-week-in-editorial-cartoons",
+      "source": "dailykos.com",
+      "published": "2026-12-09T06:30:00+00:00",
+      "category": "Politics"
+    },
     {
       "title": "TOGO : Salesians improve education for more than 300 students at technical center in Lomé thanks to donor funding from Salesian Missions",
       "url": "https://www.globalsistersreport.org/community/news/togo-salesians-improve-education-more-300-students-technical-center-lom-thanks-donor",
@@ -6655,356 +7005,6 @@
       "source": "stcatharinesstandard.ca",
       "published": "2026-11-24T07:45:00+00:00",
       "category": "Markets"
-    },
-    {
-      "title": "Uday Kotak on Jensen Huang Return as Nvidia CEO and the $1 Trillion Market Rebound",
-      "url": "https://openthemagazine.com/business/when-elephants-dance-uday-kotak-on-jensen-huangs-nvidia-return-and-its-1-trillion-rebound",
-      "source": "openthemagazine.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Tejas Mk - 1A breakthrough after two - year delay , HAL promises IAF 16 - 18 fighters by March 2027 : Report",
-      "url": "https://www.moneycontrol.com/defence/tejas-mk-1a-breakthrough-after-two-year-delay-hal-promises-iaf-16-18-fighters-by-march-2027-report-article-14087796.html",
-      "source": "moneycontrol.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Stock market closed for Guru Nanak Jayanti , know what traders can access on MCX from 5 pm",
-      "url": "https://www.ibtimes.co.in/stock-market-closed-guru-nanak-jayanti-know-what-traders-can-access-mcx-5-pm-908627",
-      "source": "ibtimes.co.in",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "East Liverpool couple pleads not guilty to child endangering , animal neglect",
-      "url": "https://www.salemnews.net/news/local-news/2026/11/east-liverpool-couple-pleads-not-guilty-to-child-endangering-animal-neglect",
-      "source": "salemnews.net",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "US recession fears rise as falling household wealth and market turmoil point to 25 % risk : Report",
-      "url": "http://www.zimbabwestar.com/news/279451643/us-recession-fears-rise-as-falling-household-wealth-and-market-turmoil-point-to-25-risk-report",
-      "source": "zimbabwestar.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Central government pensioners must submit Annual Life Certificate by 30 November : Know six ways to complete process",
-      "url": "https://www.livemint.com/money/personal-finance/central-government-pensioners-must-submit-annual-life-certificate-by-30-november-know-six-ways-to-complete-process-11795488647770.html",
-      "source": "livemint.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Nvidia comeback bet : Why Jensen Huang return calmed markets , for now | Ap - business",
-      "url": "https://www.wfmz.com/business/nvidia-s-comeback-bet-why-jensen-huang-s-return-calmed-markets-for-now/article_f5a98898-aa5c-56e3-8fa0-ce529a5247b8.html",
-      "source": "wfmz.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Apple may be developing its own AI agent that runs your Mac",
-      "url": "http://www.businessghana.com/site/news/technology/360282/Apple-may-be-developing-its-own-AI-agent-that-runs-your-Mac",
-      "source": "businessghana.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Domestic stock markets closed for Guru Nanak Jayanti ; MCX to resume trading in evening session",
-      "url": "http://www.sierraleonetimes.com/news/279451416/domestic-stock-markets-closed-for-guru-nanak-jayanti-mcx-to-resume-trading-in-evening-session",
-      "source": "sierraleonetimes.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Nvidia board reinstates Jensen Huang as CEO just days after rejecting his offer to return",
-      "url": "https://www.eldoradonews.com/news/2026/nov/23/nvidia-board-reinstates-jensen-huang-as-ceo-just",
-      "source": "eldoradonews.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Prediction : 1  Magnificent Seven  Stock That Will Lag the Market in 2027",
-      "url": "https://www.fool.com/investing/2026/11/24/prediction-1-magnificent-seven-stock-that-will-lag-the-market-in-2027?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Not Starlink . Not Starship . This SpaceX Business Could Be Worth $80 Billion on Its Own .",
-      "url": "https://www.fool.com/investing/2026/11/24/not-starlink-not-starship-this-spacex-business-could-be-worth-usd80-billion-on-its-own?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Nvidia comeback bet : Why Jensen Huang return calmed markets , for now",
-      "url": "https://www.niagarafallsreview.ca/business/nvidia-s-comeback-bet-why-jensen-huang-s-return-calmed-markets-for-now/article_d190566b-3b35-5771-88fc-5e80690fd1e7.html",
-      "source": "niagarafallsreview.ca",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "The Planet strikes back",
-      "url": "https://eturbonews.com/planet-strikes-back",
-      "source": "eturbonews.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Gold Rate Today Andhra Pradesh , Telangana 24 Nov 22K , 24K Prices : Tirupati , Hyderabad , Amaravati , Warangal , Rangareddy",
-      "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-andhra-pradesh-telangana-24-nov-22k-24k-prices-tirupati-hyderabad-amaravati-warangal-rangareddy-11795501154862.html",
-      "source": "livemint.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Nvidia Has Incredible News for Artificial Intelligence ( AI ) Investors . Here Is My Top Stock to Buy Before It Is Too Late",
-      "url": "https://www.fool.com/investing/2026/11/24/nvidia-has-incredible-news-for-artificial-intelligence-ai-investors-here-is-my-top-stock-to-buy-before-it-is-too-late?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Trump intervention on behalf of Jensen Huang gives Democrats another 2028 target",
-      "url": "https://www.stcatharinesstandard.ca/business/trump-s-intervention-on-behalf-of-jensen-huang-gives-democrats-another-2028-target/article_dd943c81-9ddd-586e-b4bb-a5b8d7eaa39d.html",
-      "source": "stcatharinesstandard.ca",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Technology promised ease . Now it making many americans uneasy .",
-      "url": "https://www.texarkanagazette.com/news/2026/nov/23/technology-promised-ease-now-its-making-many",
-      "source": "texarkanagazette.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Review will recommend changes to  rehumanise  disability benefit , says minister",
-      "url": "https://www.wiltshiretimes.co.uk/news/national/26755993.review-will-recommend-changes-rehumanise-disability-benefit-says-minister",
-      "source": "wiltshiretimes.co.uk",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Review will recommend changes to  rehumanise  disability benefit , says minister",
-      "url": "https://www.halesowennews.co.uk/news/national/26755993.review-will-recommend-changes-rehumanise-disability-benefit-says-minister",
-      "source": "halesowennews.co.uk",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "£4 . 3m Warwickshire investment fund loan repaid following industrial development sale",
-      "url": "https://www.thebusinessdesk.com/westmidlands/news/2119601-4.3m-warwickshire-investment-fund-loan-repaid-following-industrial-development-sale",
-      "source": "thebusinessdesk.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Indian and Malaysian armies hold joint counter - IED drill during exercise Harimau Shakti 2026",
-      "url": "https://news.webindia123.com/news/Articles/World/20261124/4523794.html",
-      "source": "news.webindia123.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "WA university mergers : Steering committee chair Mark Barnaba speaks for the first time",
-      "url": "https://www.smh.com.au/national/western-australia/wa-uni-mergers-boss-dismisses-conflict-claims-and-job-loss-fears-20261124-p61gul.html",
-      "source": "smh.com.au",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Thailand Next Economic Frontier : How Can the AI Boom Drive Lasting Prosperity ? – Thailand Business News",
-      "url": "https://www.thailand-business-news.com/economics/339773-thailands-next-economic-frontier-how-can-the-ai-boom-drive-lasting-prosperity",
-      "source": "thailand-business-news.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Becker gives $250K to initiative aimed at immigrant and worker - owned businesses",
-      "url": "https://www.almanacnews.com/san-mateo-county/2026/11/23/becker-gives-250k-to-initiative-aimed-at-immigrant-and-worker-owned-businesses",
-      "source": "almanacnews.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Alachua County School Board stadium decision sparks equity , investment priorities debate",
-      "url": "https://www.alligator.org/article/2026/11/school-board-stadium-decision",
-      "source": "alligator.org",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Africa pushes for fairer global tax rules ahead of Nairobi negotiations",
-      "url": "http://www.businessghana.com/site/news/business/360265/Africa-pushes-for-fairer-global-tax-rules-ahead-of-Nairobi-negotiations",
-      "source": "businessghana.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Asian Equities Rally Sharply as Nvidia CEO Return Revives AI Trade – Thailand Business News",
-      "url": "https://www.thailand-business-news.com/finance/341951-asian-equities-rally-sharply-as-nvidia-ceo-return-revives-ai-trade",
-      "source": "thailand-business-news.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Small US trucking firms scramble to survive mounting diesel costs",
-      "url": "http://www.thedailytimes.com/news/small-us-trucking-firms-scramble-to-survive-mounting-diesel-costs/article_1ac49d6e-571a-59fc-a0b7-caa4ef630a84.html",
-      "source": "thedailytimes.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Review will recommend changes to  rehumanise  disability benefit , says minister",
-      "url": "https://www.eveshamjournal.co.uk/news/national/26755993.review-will-recommend-changes-rehumanise-disability-benefit-says-minister",
-      "source": "eveshamjournal.co.uk",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Review will recommend changes to  rehumanise  disability benefit , says minister",
-      "url": "https://www.ilfordrecorder.co.uk/news/national/26755993.review-will-recommend-changes-rehumanise-disability-benefit-says-minister",
-      "source": "ilfordrecorder.co.uk",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Experts warn against protectionism , call for pragmatic China - EU engagement",
-      "url": "http://www.greekherald.com/news/279451434/experts-warn-against-protectionism-call-for-pragmatic-china-eu-engagement",
-      "source": "greekherald.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Indian and Malaysian armies hold joint counter - IED drill during exercise Harimau Shakti 2026",
-      "url": "https://aninews.in/news/world/asia/indian-and-malaysian-armies-hold-joint-counter-ied-drill-during-exercise-harimau-shakti-202620261124115206",
-      "source": "aninews.in",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "SBI says 25 bps rate hike may be enough , cautions RBI amid calls for jumbo 50 bps hike",
-      "url": "http://www.greekherald.com/news/279451486/sbi-says-25-bps-rate-hike-may-be-enough-cautions-rbi-amid-calls-for-jumbo-50-bps-hike",
-      "source": "greekherald.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Democratic Rep . Jimmy Gomez resigns after Ethics panel finds evidence of sexual misconduct",
-      "url": "https://www.texarkanagazette.com/news/2026/nov/23/democratic-rep-jimmy-gomez-resigns-after-ethics",
-      "source": "texarkanagazette.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Review will recommend changes to  rehumanise  disability benefit , says minister",
-      "url": "https://www.oxfordmail.co.uk/news/national/26755993.review-will-recommend-changes-rehumanise-disability-benefit-says-minister",
-      "source": "oxfordmail.co.uk",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Never Again Media Darkness : Time For A New European Charter On The Economic And Professional Rights Of Journalists - Essay",
-      "url": "https://www.eurasiareview.com/24112026-never-again-media-darkness-time-for-a-new-european-charter-on-the-economic-and-professional-rights-of-journalists-essay",
-      "source": "eurasiareview.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "The Seven Unanswered Indictments Of Nigeria Kaduna Mirror",
-      "url": "https://leadership.ng/the-seven-unanswered-indictments-of-nigerias-kaduna-mirror",
-      "source": "leadership.ng",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Global banking sector retains stable outlook for 2027 , but risks to credit quality persist : Moody",
-      "url": "https://aninews.in/news/business/global-banking-sector-retains-stable-outlook-for-2027-but-risks-to-credit-quality-persist-moody8217s20261124114631",
-      "source": "aninews.in",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Opinion : Geopolitics – Escalation Is the Base Case Now",
-      "url": "https://www.kyivpost.com/opinion/90996",
-      "source": "kyivpost.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "What makes a work pension  gold standard ? How much free money is YOUR employer adding to your retirement pot",
-      "url": "https://www.dailymail.com/money/pensions/article-16308489/Work-pension-gold-standard-free-money-employer.html",
-      "source": "dailymail.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Why Japan  Miserable  Salaryman Culture Is a Lie",
-      "url": "https://newsonjapan.com/article/151508.php",
-      "source": "newsonjapan.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "US study abroad ROI under threat ? Microsoft , Adobe PERM suspensions and IBM sponsorship cuts hit Indian STEM graduates ; what students planning a Master degree need to know",
-      "url": "https://timesofindia.indiatimes.com/education/study-abroad/us-study-abroad-roi-under-threat-microsoft-adobe-perm-suspensions-and-ibm-sponsorship-cuts-hit-indian-stem-graduates-what-students-planning-a-masters-degree-need-to-know/articleshow/136120162.cms",
-      "source": "timesofindia.indiatimes.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Gold Rate Today Maharashtra 24 Nov 22K , 24K Prices : Mumbai , Thane , Pune , Nagpur , Nashik , Aurangabad , Kolhapur , Solapur",
-      "url": "https://www.livemint.com/money/gold-rate-today-maharashtra-24-nov-22k-24k-prices-mumbai-thane-pune-nagpur-nashik-aurangabad-kolhapur-solapur-11795500693178.html",
-      "source": "livemint.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Oregon board proposes universal health plan covering all residents",
-      "url": "https://ktvz.com/health/2026/11/23/oregon-board-proposes-universal-health-plan-covering-all-residents",
-      "source": "ktvz.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Review will recommend changes to  rehumanise  disability benefit , says minister",
-      "url": "https://www.ealingtimes.co.uk/news/national/26755993.review-will-recommend-changes-rehumanise-disability-benefit-says-minister",
-      "source": "ealingtimes.co.uk",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Black Friday meets AI : Big changes for America holiday shopping season | News",
-      "url": "http://www.thedailytimes.com/news/black-friday-meets-ai-big-changes-for-america-s-holiday-shopping-season/article_e5ec970f-2422-50ff-84c9-5edec047c6d2.html",
-      "source": "thedailytimes.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Review will recommend changes to  rehumanise  disability benefit , says minister",
-      "url": "https://www.eppingforestguardian.co.uk/news/national/26755993.review-will-recommend-changes-rehumanise-disability-benefit-says-minister",
-      "source": "eppingforestguardian.co.uk",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Labour Leasehold Reform Bill will be a let down for most flat owners says ED MAGNUS - here are five reasons why",
-      "url": "https://www.dailymail.com/money/mortgageshome/article-16306535/Labours-Leasehold-Reform-Bill-let-flat-owners-says-ED-MAGNUS-five-reasons-why.html",
-      "source": "dailymail.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Supreme Court to decide whether federal employees can sue for sex discrimination",
-      "url": "https://www.thecollegefix.com/supreme-court-to-decide-whether-federal-employees-can-sue-for-sex-discrimination",
-      "source": "thecollegefix.com",
-      "published": "2026-11-24T07:45:00+00:00",
-      "category": "Economy"
     }
   ]
 }
