@@ -1,10 +1,361 @@
 {
-  "updated": "2026-12-10T03:05+00:00",
+  "updated": "2026-12-10T22:49+00:00",
   "errors": [
     "Markets: HTTPError",
+    "Business: HTTPError",
     "Politics: HTTPError"
   ],
   "stories": [
+    {
+      "title": "Norway Inflation Eases To 3 . 3 % In November",
+      "url": "https://www.rttnews.com/story.aspx?Id=3722140",
+      "source": "rttnews.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "November Inflation Holds at 3 . 7 % as Cheaper Gas Pulls Prices Down",
+      "url": "https://www.aol.com/articles/november-inflation-holds-3-7-135407000.html",
+      "source": "aol.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "US inflation remains stubbornly high as consumer prices rise",
+      "url": "https://www.aol.com/articles/us-inflation-remains-stubbornly-high-134709000.html",
+      "source": "aol.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Beyond the baton : why Ghana must replace decongestion with inclusive urban economics – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/10/beyond-the-baton-why-ghana-must-replace-decongestion-with-inclusive-urban-economics",
+      "source": "ghanamma.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Daily Gold Trading Report - Thursday , December 10 , 2026",
+      "url": "https://www.investorideas.com/news/2026/mining/12101-daily-gold-trading-report-thursday-december-10-2026.asp",
+      "source": "investorideas.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Two Bermuda banks raise lending rates after Fed hike",
+      "url": "https://www.royalgazette.com/banking/business/article/20261210/two-island-banks-raise-lending-rates-after-fed-hike",
+      "source": "royalgazette.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "She Bought $5 , 000 of EE Savings Bonds in June 2008 and Put Them in a Drawer . On Their 20th Birthday in June 2028 the Treasury Will Double Them to $10 , 000 Overnight . Cashed a Month Early , Theyll Be Worth About a Third Less",
+      "url": "https://www.aol.com/articles/she-bought-5-000-ee-140520000.html",
+      "source": "aol.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Federal government expanding EI benefits for parents choosing adoption or surrogacy – Brandon Sun",
+      "url": "https://www.brandonsun.com/business/2026/12/10/federal-government-expanding-ei-benefits-for-parents-choosing-adoption-or-surrogacy",
+      "source": "brandonsun.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Irish Inflation Eases To 4 . 2 % In November",
+      "url": "https://www.rttnews.com/story.aspx?Id=3722265",
+      "source": "rttnews.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Nifty , Sensex close nearly 1 % down as hawkish US Fed outlook weighs on investor sentiment",
+      "url": "http://www.mainemirror.com/news/279495321/nifty-sensex-close-nearly-1-down-as-hawkish-us-fed-outlook-weighs-on-investor-sentiment",
+      "source": "mainemirror.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "US jobless claims tick up to 193 , 000 but layoffs remain rare",
+      "url": "https://www.bostonherald.com/2026/12/10/unemployment-benefits-dec-10",
+      "source": "bostonherald.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "2027 General Elections : Peter Obi Manifesto Under Scrutiny",
+      "url": "https://blueprint.ng/when-a-presidential-candidate-has-no-manifesto",
+      "source": "blueprint.ng",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "How To Save $10 , 000 a Year by Adopting These Frugal Habits",
+      "url": "https://www.aol.com/articles/become-power-saver-adopting-frugal-153005000.html",
+      "source": "aol.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Links 12 / 10 / 2026 | naked capitalism",
+      "url": "https://www.nakedcapitalism.com/2026/12/links-12-10-2026.html",
+      "source": "nakedcapitalism.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Bronin eyes major tax , healthcare reforms as he prepares to enter Congress",
+      "url": "https://hartfordbusiness.com/article/bronin-eyes-major-tax-healthcare-reforms-as-he-prepares-to-enter-congress",
+      "source": "hartfordbusiness.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Trump open to working with Democrats in the new year to cap credit card interest rates at 10 %",
+      "url": "https://www.fox4news.com/news/trump-open-working-democrats-new-year-cap-credit-card-interest-rates-10",
+      "source": "fox4news.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Nifty , Sensex close nearly 1 % down as hawkish US Fed outlook weighs on investor sentiment",
+      "url": "http://www.arabherald.com/news/279495321/nifty-sensex-close-nearly-1-down-as-hawkish-us-fed-outlook-weighs-on-investor-sentiment",
+      "source": "arabherald.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Transforming Ghana Agriculture : Food production as a panacea for food security in the new economy – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/10/transforming-ghanas-agriculture-food-production-as-a-panacea-for-food-security-in-the-new-economy",
+      "source": "ghanamma.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Can your employer monitor your personal phone ? MDM explained",
+      "url": "https://www.yorkregion.com/news/can-your-employer-monitor-your-personal-phone-mdm-explained/article_188421b8-efa6-5878-89c2-977b388c387c.html",
+      "source": "yorkregion.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Gold Rebound Now Matches 2013 , Almost to the Percent",
+      "url": "https://www.investorideas.com/news/2026/mining/12102-golds-rebound-now-matches-2013s-almost-to-the-percent.asp",
+      "source": "investorideas.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "CHINA - HENAN - SHEQI - ARTIFICIAL FLOWER INDUSTRY ( CN )",
+      "url": "http://www.shanghainews.net/news/279495369/china-henan-sheqi-artificial-flower-industry-cn",
+      "source": "shanghainews.net",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Gold price prediction : Gold price today : Gold rate crashes after US Fed decision , Silver falls too . What to expect for bullion throughout December ?",
+      "url": "https://economictimes.indiatimes.com/world/business/gold-price-today-gold-rate-crashes-after-us-fed-decision-silver-falls-too-what-to-expect-for-bullion-throughout-december/articleshow/136626294.cms",
+      "source": "economictimes.indiatimes.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Gold may remain rangebound in 2027 ; market stress could trigger 20 % rally : WGC",
+      "url": "http://www.mainemirror.com/news/279495299/gold-may-remain-rangebound-in-2027-market-stress-could-trigger-20-rally-wgc",
+      "source": "mainemirror.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Indie Squeeze - Dissent Magazine",
+      "url": "https://dissentmagazine.org/article/indie-music-pitchfork-memoir-review",
+      "source": "dissentmagazine.org",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "California flunks Medicaid , and taxpayers across America pay for it",
+      "url": "https://www.theblaze.com/columns/opinion/california-flunks-medicaid-and-taxpayers-across-america-pay-for-it",
+      "source": "theblaze.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Major central banks keep hiking rates , but next year could see some cuts",
+      "url": "https://www.aol.com/articles/major-central-banks-keep-hiking-135534000.html",
+      "source": "aol.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Putin boasts about Russia position in Ukraine , nuclear arsenal in year - end news conference",
+      "url": "https://radio.wpsu.org/2026-12-10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
+      "source": "radio.wpsu.org",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "NSA warns national service personnel hidding employment status to fraudulently claim stipends – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/10/nsa-warns-national-service-personnel-hidding-employment-status-to-fraudulently-claim-stipends",
+      "source": "ghanamma.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Putin boasts about Russia position in Ukraine , nuclear arsenal in year - end news conference",
+      "url": "https://www.wxxinews.org/npr-news/2026-12-10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
+      "source": "wxxinews.org",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Congress accuses PM Modi , HM Shah of rigging two - thirds majority ; terms Delimitation",
+      "url": "http://www.shanghainews.net/news/279495401/congress-accuses-pm-modi-hm-shah-of-rigging-two-thirds-majority-terms-delimitation-sinister-plot-against-democracy",
+      "source": "shanghainews.net",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Can the Welfare State Survive AI ? - Dissent Magazine",
+      "url": "https://dissentmagazine.org/article/ai-universal-basic-income-welfare-state-expansion",
+      "source": "dissentmagazine.org",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Spanish police arrest 33 people in operation targeting drug trafficker control over stevedoring at several ports",
+      "url": "https://www.surinenglish.com/spain/people-arrested-over-20261210000500-nt.html",
+      "source": "surinenglish.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Inflation stays high at 3 . 7 % in November even as gas prices fall",
+      "url": "https://radio.wpsu.org/2026-12-10/inflation-stays-high-at-3-7-in-november-even-as-gas-prices-fall",
+      "source": "radio.wpsu.org",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Swiss Central Bank Holds Key Rate At Zero",
+      "url": "https://www.rttnews.com/story.aspx?Id=3722161",
+      "source": "rttnews.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "GOP leaders at odds on how to fund government . And , Israel to swear in a new government",
+      "url": "https://www.wxxinews.org/npr-news/2026-12-10/gop-leaders-at-odds-on-how-to-fund-government-and-israel-to-swear-in-a-new-government",
+      "source": "wxxinews.org",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Spain tax burden rises three times faster than OECD average",
+      "url": "https://www.surinenglish.com/spain/oecd-confirms-burden-20261210000500-nt.html",
+      "source": "surinenglish.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Sales of Existing Single - Family Homes & Condos Collapsed , Supply Spikes Phenomenally , Median Price Declines YoY",
+      "url": "https://www.nakedcapitalism.com/2026/12/sales-of-existing-single-family-homes-condos-collapsed-supply-spikes-phenomenally-median-price-declines-yoy.html",
+      "source": "nakedcapitalism.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Qatar 2027 budget projects QR189bn in revenue , QR19 . 7bn deficit – Doha News",
+      "url": "https://dohanews.co/qatars-2027-budget-projects-qr189bn-in-revenue-qr19-7bn-deficit",
+      "source": "dohanews.co",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "CPI inflation report November 2026 :",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "source": "cnbc.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Rajasthan aims to become global investment hub , diaspora urged to contribute to state $4 trillion economy : Piyush Goyal",
+      "url": "http://www.shanghainews.net/news/279495320/rajasthan-aims-to-become-global-investment-hub-diaspora-urged-to-contribute-to-state-4-trillion-economy-piyush-goyal",
+      "source": "shanghainews.net",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Prices Dip In November , Still Higher For Year | Newstalk 1400 , 104 . 5 , and 105 . 9 WJMX",
+      "url": "https://newstalk1400online.iheart.com/content/2026-12-10-prices-dip-in-november-still-higher-for-year",
+      "source": "newstalk1400online.iheart.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Czech Inflation Unrevised At 2 . 4 %",
+      "url": "https://www.rttnews.com/story.aspx?Id=3722176",
+      "source": "rttnews.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Inflation report will land a day after Fed hikes rates",
+      "url": "https://abc7ny.com/story/inflation-report-will-land-day-fed-hikes-rates/20141343",
+      "source": "abc7ny.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Inflation stays high at 3 . 7 % in November even as gas prices fall",
+      "url": "https://www.kenw.org/npr-news/2026-12-10/inflation-stays-high-at-3-7-in-november-even-as-gas-prices-fall",
+      "source": "kenw.org",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Barnard hires former Columbia  activist - scholar  who supports  Palestinian liberation",
+      "url": "https://www.thecollegefix.com/barnard-hires-former-columbia-activist-scholar-who-supports-palestinian-liberation",
+      "source": "thecollegefix.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "GOP leaders at odds on how to fund government . And , Israel to swear in a new government",
+      "url": "https://www.wglt.org/2026-12-10/gop-leaders-at-odds-on-how-to-fund-government-and-israel-to-swear-in-a-new-government",
+      "source": "wglt.org",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Putin boasts about Russia position in Ukraine , nuclear arsenal in year - end news conference",
+      "url": "https://www.northernpublicradio.org/2026-12-10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
+      "source": "northernpublicradio.org",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Denmark Inflation Highest Since August 2023",
+      "url": "https://www.rttnews.com/story.aspx?Id=3722236",
+      "source": "rttnews.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Gold may remain rangebound in 2027 ; market stress could trigger 20 % rally : WGC",
+      "url": "http://www.shanghainews.net/news/279495299/gold-may-remain-rangebound-in-2027-market-stress-could-trigger-20-rally-wgc",
+      "source": "shanghainews.net",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Prices Dip In November , Still Higher For Year",
+      "url": "https://newsradio1290wtks.iheart.com/content/2026-12-10-prices-dip-in-november-still-higher-for-year",
+      "source": "newsradio1290wtks.iheart.com",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "Economy"
+    },
     {
       "title": "Paris Hilton builds $1 billion fortune without Hilton inheritance",
       "url": "https://americanbazaaronline.com/2026/12/09/paris-hilton-billion-dollar-fortune-hotel-business-494241",
@@ -6654,356 +7005,6 @@
       "source": "kcby.com",
       "published": "2026-11-28T19:45:00+00:00",
       "category": "Economy"
-    },
-    {
-      "title": "OpenAI counter - sues Apple , alleging unfair competition and theft of intellectual property",
-      "url": "https://mashable.com/tech/openai-countersues-apple-alleging-unfair-competition-and-theft-of-intellectual",
-      "source": "mashable.com",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "The  lipstick effect  involves spending on little luxuries when times are tough",
-      "url": "https://www.abc.net.au/news/2026-11-29/the-lipstick-effect-involves-little-luxuries-in-tough-times/107436298",
-      "source": "abc.net.au",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Bilawal urges PML - N , PPP to end politics of revenge",
-      "url": "https://www.pakistantoday.com.pk/2026/11/28/bilawal-urges-pml-n-ppp-to-end-politics-of-revenge",
-      "source": "pakistantoday.com.pk",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "As Mike Burgess remade ASIO , insiders saw danger building",
-      "url": "https://www.abc.net.au/news/2026-11-29/asio-burgess-bondi-terror-insiders-tech-counterintelligence/107431296",
-      "source": "abc.net.au",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Smartphone Shipments 2026 : A Record Drop , Then 237M Fewer",
-      "url": "https://memeburn.com/smartphone-shipments-2026-record-drop",
-      "source": "memeburn.com",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Lothal National Maritime Heritage Complex to position Gujarat as global tourism , Investment Hub ahead of Vibrant Gujarat 2027",
-      "url": "http://www.indiagazette.com/news/279471322/lothal-national-maritime-heritage-complex-to-position-gujarat-as-global-tourism-investment-hub-ahead-of-vibrant-gujarat-2027",
-      "source": "indiagazette.com",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Nomura Sees 60 % Chance of 50 - Bps RBI Rate Hike",
-      "url": "https://www.businessworld.in/article/nomura-sees-60-chance-of-50-bps-rbi-rate-hike-635664",
-      "source": "businessworld.in",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "The Gods Do Not Vote , Nigerians Do : Will History Repeat Itself ? Is Tinubu Facing the Same Political Storm That Swept Away Goodluck Jonathan in 2015 ? - By Daniel Nduka Okonkwo",
-      "url": "https://www.opinionnigeria.com/the-gods-do-not-vote-nigerians-do-will-history-repeat-itself-is-tinubu-facing-the-same-political-storm-that-swept-away-goodluck-jonathan-in-2015-by-daniel-nduka-okonkwo",
-      "source": "opinionnigeria.com",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Gujarat Dy CM Harsh Sanghavi visits Diamond factory in Chhotaudepur , interacts with artisans",
-      "url": "https://aninews.in/news/national/general-news/gujarat-dy-cm-harsh-sanghavi-visits-diamond-factory-in-chhotaudepur-interacts-with-artisans20261128224749",
-      "source": "aninews.in",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Inflation report to provide Fed preferred gauge of prices ahead of possible rate hike – KTBB News , Weather , Talk",
-      "url": "https://ktbb.com/post?p=1564998",
-      "source": "ktbb.com",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Why Young People Are Spending More Time Sexting and Less Time Having Actual Sex",
-      "url": "https://www.vice.com/en/article/why-young-people-are-spending-more-time-sexting-and-less-time-having-actual-sex",
-      "source": "vice.com",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Mamdani renews push for NYC delivery bill as Amazon warns of higher costs",
-      "url": "https://midmichigannow.com/news/nation-world/mamdani-renews-push-for-nyc-delivery-bill-as-amazon-warns-of-higher-costs-delivery-protection-act-new-york-city-delivery-workers-licensing-employment-requirements-working-conditions",
-      "source": "midmichigannow.com",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "COP31 : Why did it fail ? It the economy , stupid",
-      "url": "https://www.brisbanetimes.com.au/environment/climate-change/cop31-was-the-last-gasp-of-the-climate-crusades-20261129-p61hoa.html",
-      "source": "brisbanetimes.com.au",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "MEDIA ADVISORY - Secretary of State McLean and Secretary of State Sahota announcing funding to help protect Ontario seniors from elder abuse",
-      "url": "https://www.cantechletter.com/newswires/media-advisory-secretary-of-state-mclean-and-secretary-of-state-sahota-announcing-funding-to-help-protect-ontario-seniors-from-elder-abuse",
-      "source": "cantechletter.com",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "China puts people at heart of modernization drive",
-      "url": "https://www.pakistantoday.com.pk/2026/11/28/china-puts-people-at-heart-of-modernization-drive",
-      "source": "pakistantoday.com.pk",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "The right tyre pressure for 4WDing in your 2026 Toyota LandCruiser , Nissan Patrol and Mitsubishi Pajero",
-      "url": "https://www.carsguide.com.au/car-news/the-right-tyre-pressure-for-4wding-in-your-2026-toyota-landcruiser-nissan-patrol-and",
-      "source": "carsguide.com.au",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Citizen Intervention & BAAJA",
-      "url": "https://www.dailykos.com/stories/2026/11/28/800134919/community/citizen-intervention-baaja",
-      "source": "dailykos.com",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Immense Potential for Tourism Development Along the Coast",
-      "url": "https://www.mangalorean.com/immense-potential-for-tourism-development-along-the-coast",
-      "source": "mangalorean.com",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Can Albanese afford to wait as One Nation and Liberals gain ? | The Northern Daily Leader",
-      "url": "https://www.northerndailyleader.com.au/story/9399832/can-albanese-afford-to-wait-as-one-nation-and-liberals-gain",
-      "source": "northerndailyleader.com.au",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "GDP report to provide revision of 3rd quarter data in latest snapshot of economy – KTBB News , Weather , Talk",
-      "url": "https://ktbb.com/post?p=1564994",
-      "source": "ktbb.com",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Albanian Daily News",
-      "url": "https://albaniandailynews.com/news/foreign-tourist-arrivals-up-3-5-in-jan-oct",
-      "source": "albaniandailynews.com",
-      "published": "2026-11-28T19:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Can Albanese afford to wait as One Nation and Liberals gain ? | Camden Haven Courier",
-      "url": "https://www.camdencourier.com.au/story/9399832/can-albanese-afford-to-wait-as-one-nation-and-liberals-gain",
-      "source": "camdencourier.com.au",
-      "published": "2026-11-28T19:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "MEDIA ADVISORY - Secretary of State McLean and Secretary of State Sahota announcing funding to help protect Ontario seniors from elder abuse",
-      "url": "https://www.standard-freeholder.com/press-releases/pr-newswire/media-advisory-secretary-of-state-mclean-and-secretary-of-state-sahota-announcing-funding-to-help-protect-ontario-seniors-from-elder-abuse",
-      "source": "standard-freeholder.com",
-      "published": "2026-11-28T19:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "3 Practical Steps To Secure the Lowest Mortgage Rate",
-      "url": "https://www.aol.com/articles/3-practical-steps-secure-lowest-180015000.html",
-      "source": "aol.com",
-      "published": "2026-11-28T19:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Horoscope Today : Daily astrological predictions for November 29 , 2026",
-      "url": "https://timesofindia.indiatimes.com/astrology/horoscope/horoscope-today-daily-astrological-predictions-for-november-29-2026/articleshow/136241750.cms",
-      "source": "timesofindia.indiatimes.com",
-      "published": "2026-11-28T19:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "MEDIA ADVISORY - Secretary of State McLean and Secretary of State Sahota announcing funding to help protect Ontario seniors from elder abuse",
-      "url": "https://www.chathamdailynews.ca/press-releases/pr-newswire/media-advisory-secretary-of-state-mclean-and-secretary-of-state-sahota-announcing-funding-to-help-protect-ontario-seniors-from-elder-abuse",
-      "source": "chathamdailynews.ca",
-      "published": "2026-11-28T19:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Christmas Appeal : Bay Financial Mentors manager says food insecurity often masks deeper hardship",
-      "url": "https://www.nzherald.co.nz/bay-of-plenty-times/news/christmas-appeal-bay-financial-mentors-manager-says-food-insecurity-often-masks-deeper-hardship/4Q3HVR4G3ZFRXGOZYP54ABW7HY",
-      "source": "nzherald.co.nz",
-      "published": "2026-11-28T19:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "As Mike Burgess remade ASIO , insiders saw danger building - 29 - Nov - 2026",
-      "url": "https://home.nzcity.co.nz/news/article.aspx?id=458917",
-      "source": "home.nzcity.co.nz",
-      "published": "2026-11-28T19:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Nvidia $950 billion comeback hides a 2028 retirement test",
-      "url": "https://www.aol.com/articles/nvidias-950-billion-comeback-hides-153300000.html",
-      "source": "aol.com",
-      "published": "2026-11-28T19:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "The commercial benefits of employing former Armed Forces personnel",
-      "url": "https://bmmagazine.co.uk/opinion/the-commercial-benefits-of-employing-former-armed-forces-personnel",
-      "source": "bmmagazine.co.uk",
-      "published": "2026-11-28T19:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region",
-      "url": "https://www.winknews.com/news/international/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-ni-o-drenches-the-region/article_212804eb-3e12-54e9-948c-e56b8fbb48cb.html",
-      "source": "winknews.com",
-      "published": "2026-11-28T19:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Mamdani renews push for NYC delivery bill as Amazon warns of higher costs",
-      "url": "https://kval.com/news/nation-world/mamdani-renews-push-for-nyc-delivery-bill-as-amazon-warns-of-higher-costs-delivery-protection-act-new-york-city-delivery-workers-licensing-employment-requirements-working-conditions",
-      "source": "kval.com",
-      "published": "2026-11-28T19:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Gujarat Dy CM Harsh Sanghavi visits Diamond factory in Chhotaudepur , interacts with artisans",
-      "url": "https://news.webindia123.com/news/Articles/India/20261128/4525829.html",
-      "source": "news.webindia123.com",
-      "published": "2026-11-28T19:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Review of amendments to the 2027 draft budget concludes on Monday",
-      "url": "https://albeu.com/english/review-of-amendments-to-the-2027-draft-budget-concludes-on-monday/1119250",
-      "source": "albeu.com",
-      "published": "2026-11-28T19:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Shifting income trends are hastening Social Security trust fund shortfall",
-      "url": "https://www.aol.com/articles/shifting-income-trends-hastening-social-175942000.html",
-      "source": "aol.com",
-      "published": "2026-11-28T19:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Horoscope Today : Daily astrological predictions for November 29 , 2026",
-      "url": "https://timesofindia.indiatimes.com/astrology/horoscope/horoscope-today-daily-astrological-predictions-for-november-29-2026/articleshow/136242038.cms",
-      "source": "timesofindia.indiatimes.com",
-      "published": "2026-11-28T19:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Why Australia should ban NDAs that silence workers : opinion | Manning River Times",
-      "url": "https://www.manningrivertimes.com.au/story/9398666/why-australia-should-ban-ndas-that-silence-workers-opinion",
-      "source": "manningrivertimes.com.au",
-      "published": "2026-11-26T20:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Winners and losers if a blue wave sweeps US Congress",
-      "url": "https://thearabianpost.com/winners-and-losers-if-a-blue-wave-sweeps-us-congress",
-      "source": "thearabianpost.com",
-      "published": "2026-11-26T20:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Thanksgiving and Black Friday : What Open and Closed",
-      "url": "https://www.mysuncoast.com/2026/11/26/whats-closed-thanksgiving-when-stores-reopen-black-friday",
-      "source": "mysuncoast.com",
-      "published": "2026-11-26T20:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "NZD dips in subdued currency markets",
-      "url": "https://www.interest.co.nz/currencies/141245/risk-appetite-improved-european-stocks-rallied-tech-rebound-us-markets-were",
-      "source": "interest.co.nz",
-      "published": "2026-11-26T20:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "European stocks surge , S & P 500 futures finish higher in Thanksgiving trading",
-      "url": "https://investinglive.com/stocks/european-stocks-surge-s-p-500-futures-finish-higher-in-thanksgiving-trading",
-      "source": "investinglive.com",
-      "published": "2026-11-26T20:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Why Australia should ban NDAs that silence workers : opinion | The North West Star",
-      "url": "https://www.northweststar.com.au/story/9398666/why-australia-should-ban-ndas-that-silence-workers-opinion",
-      "source": "northweststar.com.au",
-      "published": "2026-11-26T20:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Friendsgiving : Lele Pon Fun - Filled Party with Nadia Ferreira , Evaluna , Camila Cabello and More Besties",
-      "url": "https://www.hola.com/us/celebrities/20261126937477/friendsgiving-lele-pons-party-with-nadia-ferreira-evaluna-camila-cabello-and-more-besties",
-      "source": "hola.com",
-      "published": "2026-11-26T20:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Digital gold has arrived in the Gulf . It still answers to the gram",
-      "url": "https://thearabianpost.com/digital-gold-has-arrived-in-the-gulf-it-still-answers-to-the-gram",
-      "source": "thearabianpost.com",
-      "published": "2026-11-26T20:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Why Australia should ban NDAs that silence workers : opinion | Crookwell Gazette",
-      "url": "https://www.crookwellgazette.com.au/story/9398666/why-australia-should-ban-ndas-that-silence-workers-opinion",
-      "source": "crookwellgazette.com.au",
-      "published": "2026-11-26T20:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "KXCO Model Books Are Five for Five on FDA Decisions , by Shayne Heffernan",
-      "url": "https://www.livetradingnews.com/kxcos-model-books-are-five-for-five-on-fda-decisions",
-      "source": "livetradingnews.com",
-      "published": "2026-11-26T20:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Alphabet : Youre Getting Anthropic For Free",
-      "url": "https://seekingalpha.com/article/4972287-alphabet-youre-getting-anthropic-for-free",
-      "source": "seekingalpha.com",
-      "published": "2026-11-26T20:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Why Australia should ban NDAs that silence workers : opinion | Wellington Times",
-      "url": "https://www.wellingtontimes.com.au/story/9398666/why-australia-should-ban-ndas-that-silence-workers-opinion",
-      "source": "wellingtontimes.com.au",
-      "published": "2026-11-26T20:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Why Australia should ban NDAs that silence workers : opinion | The Northern Daily Leader",
-      "url": "https://www.northerndailyleader.com.au/story/9398666/why-australia-should-ban-ndas-that-silence-workers-opinion",
-      "source": "northerndailyleader.com.au",
-      "published": "2026-11-26T19:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "America Weapons  Cupboard  Will Soon Be Full , Trump Says",
-      "url": "http://www.zerohedge.com/military/americas-weapons-cupboard-will-soon-be-full-trump-says-buy-beaten-down-missile-stocks",
-      "source": "zerohedge.com",
-      "published": "2026-11-26T19:45:00+00:00",
-      "category": "Markets"
     }
   ]
 }
