@@ -1,11 +1,361 @@
 {
-  "updated": "2026-12-14T14:11+00:00",
+  "updated": "2026-12-15T13:58+00:00",
   "errors": [
     "Markets: HTTPError",
     "Business: HTTPError",
-    "Economy: HTTPError"
+    "Politics: HTTPError"
   ],
   "stories": [
+    {
+      "title": "Pakistan : Hyderabad residents frustrated as gas supply cuts , soaring LPG prices hit households",
+      "url": "http://www.vietnamtribune.com/news/279504920/pakistan-hyderabad-residents-frustrated-as-gas-supply-cuts-soaring-lpg-prices-hit-households",
+      "source": "vietnamtribune.com",
+      "published": "2026-12-15T11:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "No commitment , it an intention : Piyush Goyal says $500 bn US purchase plan is for India own good",
+      "url": "http://www.kenyastar.com/news/279504719/no-commitment-it-an-intention-piyush-goyal-says-500-bn-us-purchase-plan-is-for-india-own-good",
+      "source": "kenyastar.com",
+      "published": "2026-12-15T11:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Midterm wins for Democrats raise prospects of fewer book bans in Texas and other red states",
+      "url": "https://www.dailygazette.com/ade/ap/lifestyles/midterm-wins-for-democrats-raise-prospects-of-fewer-book-bans-in-texas-and-other-red/article_fa3429d6-773d-52ad-8b84-3a834c8c7e34.html",
+      "source": "dailygazette.com",
+      "published": "2026-12-15T11:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Peggie legal team urges RCN to act over board  failure  on single sex policy",
+      "url": "https://www.islingtongazette.co.uk/news/national/26818955.peggies-legal-team-urges-rcn-act-boards-failure-single-sex-policy",
+      "source": "islingtongazette.co.uk",
+      "published": "2026-12-15T11:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Stephen Bayley on the psychology of Grand Theft Auto success",
+      "url": "https://www.carmagazine.co.uk/features/opinion/stephen-bayley/grand-theft-auto-psychology",
+      "source": "carmagazine.co.uk",
+      "published": "2026-12-15T11:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Ghana : Ga Community Bank PLC Crosses Gh¢200 Million in Assets",
+      "url": "https://allafrica.com/stories/202612150351.html",
+      "source": "allafrica.com",
+      "published": "2026-12-15T11:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Inflation in Azerbaijan Nakhchivan exceeds national average at 8 . 8 %",
+      "url": "https://www.trend.az/azerbaijan/4258020.html",
+      "source": "trend.az",
+      "published": "2026-12-15T11:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "PM Modi visit marks  new milestone  in Belgium - India relations , says Brussels",
+      "url": "https://ianslive.in/pm-modis-visit-marks-new-milestone-in-belgium-india-relations-says-brussels--20261215163954",
+      "source": "ianslive.in",
+      "published": "2026-12-15T11:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Statelessness : NHRC warns of generations denied identity , rights",
+      "url": "https://thepoint.gm/africa/gambia/headlines/statelessness-nhrc-warns-of-generations-denied-identity-rights",
+      "source": "thepoint.gm",
+      "published": "2026-12-15T11:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "India - US trade deal could open Rs 39 lakh crore market for MSMEs , Rs 20 lakh crore for farmers : Vaishnaw",
+      "url": "http://www.russiaherald.com/news/279504928/india-us-trade-deal-could-open-rs-39-lakh-crore-market-for-msmes-rs-20-lakh-crore-for-farmers-vaishnaw",
+      "source": "russiaherald.com",
+      "published": "2026-12-15T11:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "A fake job offer led a couple into the world of Southeast Asia scam compounds",
+      "url": "https://www.aspenpublicradio.org/2026-12-15/a-fake-job-offer-led-a-couple-into-the-world-of-southeast-asias-scam-compounds",
+      "source": "aspenpublicradio.org",
+      "published": "2026-12-15T11:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Gold muted as rate hike bets weigh ; US inflation report in focus",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-muted-rate-hike-bets-weigh-us-inflation-report-focus",
+      "source": "businesstimes.com.sg",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
+      "url": "https://bakersfieldnow.com/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
+      "source": "bakersfieldnow.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Silvio Rodríguez Suggests Limited Influence of Fidel Castro on Soviet Model in Cuba",
+      "url": "https://www.cubaheadlines.com/articles/348115",
+      "source": "cubaheadlines.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
+      "url": "https://cbs6albany.com/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
+      "source": "cbs6albany.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Japan to delay replacing Aegis destroyers as budget pressures bite",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/japan-to-delay-replacing-aegis-destroyers-as-budget-pressures-bite",
+      "source": "freemalaysiatoday.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "$300K fine , no ban : how Noumi ex - CEO walked from a $20M reporting failure",
+      "url": "https://www.insurancebusinessmag.com/au/news/legal-insights/300k-fine-no-ban-how-noumis-exceo-walked-from-a-20m-reporting-failure-600996.aspx",
+      "source": "insurancebusinessmag.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Melania Trump , Brigitte Macron and more first ladies at the 2026 G20 Summit in Miami",
+      "url": "https://www.hola.com/us/celebrities/20261214940919/melania-trump-brigitte-macron-first-ladies-g20-summit-miami-photos",
+      "source": "hola.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Ampol sick of waiting for certainty : $3b biofuel refinery paused | Farm Weekly",
+      "url": "https://www.farmweekly.com.au/story/9409340/ampol-sick-of-waiting-for-certainty-3b-biofuel-refinery-paused",
+      "source": "farmweekly.com.au",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "India , US reach substantial conclusion in interim trade pact talks",
+      "url": "https://timesofoman.com/article/180383-india-us-reach-substantial-conclusion-in-interim-trade-pact-talks",
+      "source": "timesofoman.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "India - US trade deal could create 10 lakh jobs , benefit USD 30 billion exports : CTI",
+      "url": "http://www.cambodiantimes.com/news/279504470/india-us-trade-deal-could-create-10-lakh-jobs-benefit-usd-30-billion-exports-cti",
+      "source": "cambodiantimes.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "S & P 500 drops 1 . 2 % after an early gain evaporates",
+      "url": "https://www.ironmountaindailynews.com/news/business/2026/12/sp-500-drops-1-2-after-an-early-gain-evaporates",
+      "source": "ironmountaindailynews.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Firm Names Sir Shina Peters As Ambassador For Indigenous Wellness Products",
+      "url": "https://leadership.ng/firm-names-sir-shina-peters-as-ambassador-for-indigenous-wellness-products",
+      "source": "leadership.ng",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "G20 : Trump offers 2029 endorsement for Modi as U . S . and India sign trade deal",
+      "url": "https://www.oann.com/newsroom/g20-trump-offers-2029-endorsement-for-modi-as-u-s-and-india-sign-trade-deal",
+      "source": "oann.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Fed Musalem Expects Further Rate Hikes Through Spring to Curb Inflation",
+      "url": "https://www.actionforex.com/live-comments/664164-feds-musalem-expects-further-rate-hikes-through-spring-to-curb-inflation",
+      "source": "actionforex.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "UMass study : New York single - payer plan could lower overall health care costs about 11 %",
+      "url": "https://www.wcax.com/2026/12/14/umass-study-new-york-single-payer-plan-could-lower-overall-health-care-costs-about-11",
+      "source": "wcax.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Musbury farm barn wedding venue approved for Kit & Kee",
+      "url": "https://www.midweekherald.co.uk/news/26815090.musbury-farm-barn-wedding-venue-approved-kit-kee",
+      "source": "midweekherald.co.uk",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "National RAMP Conclave showcases state - led innovations in digitalisation , sustainability , entrepreneurship and MSME development",
+      "url": "http://www.cambodiantimes.com/news/279504004/national-ramp-conclave-showcases-state-led-innovations-in-digitalisation-sustainability-entrepreneurship-and-msme-development",
+      "source": "cambodiantimes.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
+      "url": "https://wgxa.tv/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
+      "source": "wgxa.tv",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "India , Hungary discuss expanding bilateral ties , new areas of cooperation at 12th FOC",
+      "url": "http://www.cambodiantimes.com/news/279504115/india-hungary-discuss-expanding-bilateral-ties-new-areas-of-cooperation-at-12th-foc",
+      "source": "cambodiantimes.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Australia Westpac Consumer Sentiment Rebounds 6 . 7 % as Rate Fears Ease but Job Concerns Mount",
+      "url": "https://www.actionforex.com/live-comments/664166-australia-westpac-consumer-sentiment-rebounds-6-7-as-rate-fears-ease-but-job-concerns-mount",
+      "source": "actionforex.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
+      "url": "https://www.klcc.org/npr-politics/2026-12-14/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
+      "source": "klcc.org",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Promises Without Price Tags",
+      "url": "https://leadership.ng/promises-without-price-tags",
+      "source": "leadership.ng",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Las Cruces minimum wage to rise to $13 . 47 an hour in 2027",
+      "url": "https://www.abqjournal.com/news/las-cruces-minimum-wage-to-increase-in-2027/3180854",
+      "source": "abqjournal.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "BBB warns personal loan scams have increased 500 % in 3 years",
+      "url": "https://www.ktvo.com/news/local/bbb-warns-personal-loan-scams-have-increased-500-in-3-years/article_f7e7351b-671d-45a4-890e-808269566998.html",
+      "source": "ktvo.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Bitcoin weakens as macro headwinds compound security concerns",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/bitcoin-weakens-as-macro-headwinds-compound-security-concerns/article71816408.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "India - US trade deal to boost textile exports , improve competitiveness against Vietnam , Bangladesh",
+      "url": "https://www.thehindubusinessline.com/economy/india-us-trade-deal-to-boost-textile-exports-improve-competitiveness-against-vietnam-bangladesh/article71816444.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "We go inside Myer new multimillion - dollar Beauty Hall : Retailer opens new floor after weeks of construction delays - and it features spa - style rooms and Champagne while you shop",
+      "url": "https://www.dailymail.com/lifestyle/article-16369721/Myer-multimillion-dollar-Beauty-Hall.html",
+      "source": "dailymail.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "RBI may hold rates until April 2027 as inflation pressures begin to ease : SBI Research",
+      "url": "https://timesofoman.com/article/180385-rbi-may-hold-rates-until-april-2027-as-inflation-pressures-begin-to-ease-sbi-research",
+      "source": "timesofoman.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "India Inc may see 9 % pay rise in 2027 amid a  reshaping of jobs",
+      "url": "https://economictimes.indiatimes.com/jobs/fresher/india-inc-may-see-9-pay-rise-in-2027-amid-a-reshaping-of-jobs/articleshow/136745524.cms",
+      "source": "economictimes.indiatimes.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Free Virtual Home Buying Workshop : Buy with Confidence",
+      "url": "https://www.arlnow.com/events/free-virtual-home-buying-workshop-buy-with-confidence-100982",
+      "source": "arlnow.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Chairman Corner : The 2027 Columbia County budget",
+      "url": "https://www.dailygazette.com/hv360/hv360/chairmans-corner-the-2027-columbia-county-budget/article_6fdee700-f5a6-4dce-b205-2763adce4fec.html",
+      "source": "dailygazette.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Market may open positive on India - US deal but inflation may temper bulls",
+      "url": "https://www.thehindubusinessline.com/markets/market-may-open-positive-on-india-us-deal-but-inflation-may-temper-bulls/article71816400.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Rabi crop risks cloud inflation outlook , food prices seen elevated until Q1 FY28 : ICICI",
+      "url": "http://www.cambodiantimes.com/news/279504459/rabi-crop-risks-cloud-inflation-outlook-food-prices-seen-elevated-until-q1-fy28-icici",
+      "source": "cambodiantimes.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "PM Modi joins Trump - hosted G20 dinner after landmark India - US trade deal breakthrough",
+      "url": "http://www.indiagazette.com/news/279504194/pm-modi-joins-trump-hosted-g20-dinner-after-landmark-india-us-trade-deal-breakthrough",
+      "source": "indiagazette.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Economists raise Singapore full - year 2026 growth forecast , lower inflation projections after Q3 data",
+      "url": "https://www.businesstimes.com.sg/singapore/economists-raise-singapore-full-year-2026-growth-forecast-lower-inflation-projections-after-q3-data",
+      "source": "businesstimes.com.sg",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Two Northeast Texas Employers Recognized at Annual Texas Workforce Conference",
+      "url": "https://easttexasradio.com/two-northeast-texas-employers-recognized-at-annual-texas-workforce-conference",
+      "source": "easttexasradio.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Study recommends increase in Danville utility rates",
+      "url": "https://www.wdbj7.com/2026/12/15/study-recommends-increase-danville-utility-rates",
+      "source": "wdbj7.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "New Bedford Leaders Slam Choquette CPA Tax Repeal Motion",
+      "url": "https://wbsm.com/pereira-morad-slam-choquette-cpa-repeal",
+      "source": "wbsm.com",
+      "published": "2026-12-15T04:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "PM differing messages on Ukraine and Iran wars at G20",
+      "url": "https://www.juneesoutherncross.com.au/story/9409136/pms-differing-messages-on-ukraine-and-iran-wars-at-g20",
+      "source": "juneesoutherncross.com.au",
+      "published": "2026-12-15T03:30:00+00:00",
+      "category": "Economy"
+    },
     {
       "title": "TCOM INVESTOR ALERT : Trip . com Group Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 29 , 2027 Deadline",
       "url": "https://www.prnewswire.com/news-releases/tcom-investor-alert-tripcom-group-limited-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-january-29-2027-deadline-302964145.html",
@@ -6655,356 +7005,6 @@
       "source": "econotimes.com",
       "published": "2026-11-30T05:45:00+00:00",
       "category": "Markets"
-    },
-    {
-      "title": "Why Blackstone President Jon Gray Sees Compares A . I . Chips to Airplanes",
-      "url": "https://observer.com/2026/11/why-blackstones-president-jon-gray-sees-compares-a-i-chips-to-airplanes",
-      "source": "observer.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Thanksgiving Trading in Solana Tokenized Stocks Totaled About $104 Million",
-      "url": "https://econotimes.com/Thanksgiving-Trading-in-Solana-Tokenized-Stocks-Totaled-About-104-Million-1781607",
-      "source": "econotimes.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Sensex surges over 750 points , Nifty gains 0 . 78 % as global rally lifts sentiment",
-      "url": "http://www.nepalnational.com/news/279474156/sensex-surges-over-750-points-nifty-gains-078-as-global-rally-lifts-sentiment",
-      "source": "nepalnational.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "South Korea KOSPI Tops 5 , 000 During Monday Trading After Friday Gain",
-      "url": "https://econotimes.com/South-Korea-s-KOSPI-Tops-5-000-During-Monday-Trading-After-Friday-Gain-1781615",
-      "source": "econotimes.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Mukul Agrawal portfolio textile stock : Indo Count soars 189 % from March low",
-      "url": "https://www.business-standard.com/markets/news/mukul-agrawal-portfolio-textile-stock-indo-count-soars-189-from-march-low-126113000188_1.html",
-      "source": "business-standard.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Asian markets advance following last week rally on Wall Street",
-      "url": "https://www.2news.com/news/national/asian-markets-advance-following-last-weeks-rally-on-wall-street/article_951b6408-044d-596f-8c76-5c0fdc9d6b19.html",
-      "source": "2news.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Oil heads for first monthly loss in five on Middle East exports",
-      "url": "https://www.asiaone.com:443/money/oil-heads-first-monthly-loss-five-middle-east-exports",
-      "source": "asiaone.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Bigg Boss Telugu 10 : Varshini Eliminated , Check Her Remuneratio",
-      "url": "https://www.sakshipost.com/news/entertainment/bigg-boss-telugu-10-varshini-eliminated-check-her-remuneration-483633",
-      "source": "sakshipost.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Pradeep Dwivedi steps down as Group CEO of Eros Media World",
-      "url": "https://www.adgully.com/post/24448/pradeep-dwivedi-steps-down-as-group-ceo-of-eros-media-world",
-      "source": "adgully.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Explained : Why Tata Steel is rethinking its proposed deal with APL Apollo",
-      "url": "https://www.business-standard.com/companies/news/explained-why-tata-steel-is-rethinking-its-proposed-deal-with-apl-apollo-126113000238_1.html",
-      "source": "business-standard.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Why Tata Son capital reduction proposal may prove costly for Shapoorji Pallonji Group",
-      "url": "https://www.moneycontrol.com/news/business/why-tata-sons-capital-reduction-proposal-may-prove-costly-for-shapoorji-pallonji-group-14091536.html",
-      "source": "moneycontrol.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "New Social Security law changes benefit age terminology",
-      "url": "https://www.mysuncoast.com/2026/11/30/new-law-helps-retirees-decide-when-claim-social-security-heres-what-know",
-      "source": "mysuncoast.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Kenyan civil servants to retain full pension contributions after early exit from public service",
-      "url": "https://kenya-today.com/report-kenyan-civil-servants-to-retain-full-pension-contributions-after-early-exit-from-public-service-35380",
-      "source": "kenya-today.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Nomura bullish on Tata Capital , Piramal Finance , Aadhar Housing as NBFC growth holds up despite rising competition",
-      "url": "https://www.moneycontrol.com/news/business/stocks/nomura-bullish-on-tata-capital-piramal-finance-aadhar-housing-as-nbfc-growth-holds-up-despite-rising-competition-14091510.html",
-      "source": "moneycontrol.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "APL Apollo Tubes shares rise 4 %, Tata Steel gains ahead of December 1 board meetings to review deal",
-      "url": "https://www.moneycontrol.com/news/business/markets/apl-apollo-tubes-shares-rise-4-tata-steel-gains-ahead-of-december-1-board-meetings-to-review-deal-14091515.html",
-      "source": "moneycontrol.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "London black cab fares could rise by 7 % under TfL plans",
-      "url": "https://www.london-now.co.uk/news/26769634.london-black-cab-fares-rise-7-tfl-plans",
-      "source": "london-now.co.uk",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "3 Electric Cars Most Likely To Last 250 , 000 Miles , Per iSeeCars",
-      "url": "https://www.slashgear.com/2326441/electric-cars-most-likely-to-last-250k-miles",
-      "source": "slashgear.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "APL Apollo Board To Review Shareholder Feedback On Tata Steel Deal On Dec 1",
-      "url": "https://www.businessworld.in/article/apl-apollo-board-to-review-shareholder-feedback-on-tata-steel-deal-on-dec-1-635756",
-      "source": "businessworld.in",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Done Running Cattle at 76 , He Leases His $1 . 8 Million Ranch to a Neighbor as Ranchland Values Hit Records . The Cash Rent Could Push Nearly All of It Against Medicaid $2 , 000 Limit",
-      "url": "https://247wallst.com/personal-finance/2026/11/29/done-running-cattle-at-76-he-leases-his-1-8-million-ranch-to-a-neighbor-as-ranchland-values-hit-records-the-cash-rent-could-push-nearly-all-of-it-against-medicaids-2000-limit",
-      "source": "247wallst.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Ottawa  disappointed  after Canada stripped of two World Cup aquatic events over Russia position",
-      "url": "https://www.theglobeandmail.com/canada/article-canada-stripped-of-two-world-cup-aquatic-events-over-russia-position",
-      "source": "theglobeandmail.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Ex - Philippine leader Duterte faces ICC murder trial",
-      "url": "https://www.asiaone.com:443/asia/ex-philippine-leader-duterte-faces-icc-murder-trial",
-      "source": "asiaone.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Odisha Governor calls for preserving state maritime heritage for future generations",
-      "url": "http://www.laosnews.net/news/279473912/odisha-governor-calls-for-preserving-state-maritime-heritage-for-future-generations",
-      "source": "laosnews.net",
-      "published": "2026-11-30T05:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Resouro reports on advancements at Tiros flagship",
-      "url": "https://www.standard-freeholder.com/press-releases/globe-newswire/resouro-reports-on-advancements-at-tiros-flagship",
-      "source": "standard-freeholder.com",
-      "published": "2026-11-30T05:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Bangladesh , Pakistan agree to trade essential goods",
-      "url": "https://asianews.network/bangladesh-pakistan-agree-to-trade-essential-goods",
-      "source": "asianews.network",
-      "published": "2026-11-30T05:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "US dollar surge : Why the  Sell America  trade is fizzling and what it means for global markets including the Aussie dollar",
-      "url": "https://www.afr.com/markets/debt-markets/sell-america-trade-hits-a-wall-sinking-the-aussie-dollar-20261130-p61hvc",
-      "source": "afr.com",
-      "published": "2026-11-30T05:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "HSBC AM launches Australian renewables platform , eyes bolt - on expansion",
-      "url": "https://www.dealstreetasia.com/stories/hsbc-am-launches-australian-renewables-platform-502603",
-      "source": "dealstreetasia.com",
-      "published": "2026-11-30T05:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Australia completes major systems upgrade for E - 7A Wedgetails",
-      "url": "https://www.flightglobal.com/fixed-wing/2026/11/australia-completes-major-systems-upgrade-for-e-7a-wedgetails",
-      "source": "flightglobal.com",
-      "published": "2026-11-30T05:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "FinMin hails freelancer contribution to economy",
-      "url": "https://tribune.com.pk/story/2643052/finmin-hails-freelancers-contribution-to-economy",
-      "source": "tribune.com.pk",
-      "published": "2026-11-30T05:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Not a mini - Tokyo : Osaka bids to become Japan second capital – Asia News Network",
-      "url": "https://asianews.network/not-a-mini-tokyo-osaka-bids-to-become-japans-second-capital",
-      "source": "asianews.network",
-      "published": "2026-11-30T05:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Aurizon open to NSW talks on returning passenger trains to Cessnock | The Maitland Mercury",
-      "url": "https://www.maitlandmercury.com.au/story/9398292/aurizon-open-to-nsw-talks-on-returning-passenger-trains-to-cessnock",
-      "source": "maitlandmercury.com.au",
-      "published": "2026-11-30T05:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Southwest Heritage Bank Announces Acquisition Agreement with Peak Credit Union",
-      "url": "http://www.nashvilleherald.com/news/279468811/southwest-heritage-bank-announces-acquisition-agreement-with-peak-credit-union",
-      "source": "nashvilleherald.com",
-      "published": "2026-11-30T05:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "What driving Sensex , Nifty higher at opening bell ? - The HinduBusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-open-higher-on-global-rebound/article71759683.ece",
-      "source": "thehindubusinessline.com",
-      "published": "2026-11-30T05:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Rupee climbs 19 paise to 92 . 81 against US dollar in early trade",
-      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-climbs-19-paise-to-9281-against-us-dollar-in-early-trade/article71759713.ece",
-      "source": "thehindubusinessline.com",
-      "published": "2026-11-30T05:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Indian stock market today : Nifty outlook , GDP data and RBI policy",
-      "url": "https://www.thehindubusinessline.com/markets/nifty-set-for-positive-start-gdp-data-and-rbi-policy-in-focus/article71759596.ece",
-      "source": "thehindubusinessline.com",
-      "published": "2026-11-30T05:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "US Treasury Secretary Bessent targets Iranian regime over  economic war ; vows to keep cutting Iran financial lifelines",
-      "url": "https://economictimes.indiatimes.com/news/international/world-news/us-treasury-secretary-bessent-targets-iranian-regime-over-economic-war-vows-to-keep-cutting-irans-financial-lifelines/articleshow/136280884.cms",
-      "source": "economictimes.indiatimes.com",
-      "published": "2026-11-30T05:15:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Black Friday finds a post - Diwali rhythm - The HinduBusinessLine",
-      "url": "https://www.thehindubusinessline.com/catalyst/black-friday-finds-a-post-diwali-rhythm/article71758557.ece",
-      "source": "thehindubusinessline.com",
-      "published": "2026-11-30T05:15:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Bessent targets Iranian regime over  economic war ; vows to keep cutting Iran financial lifelines",
-      "url": "https://news.webindia123.com/news/Articles/World/20261130/4526235.html",
-      "source": "news.webindia123.com",
-      "published": "2026-11-30T05:15:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Alexander Skarsgård New Fantasy Cut From 2 , 000+ Theaters After Scoring Rotten Tomatoes Magic",
-      "url": "https://movieweb.com/wicker-box-office-november-2026",
-      "source": "movieweb.com",
-      "published": "2026-11-29T19:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "The Hunger Game dominates Thanksgiving box office while Disney  Hexed  starts slow | National",
-      "url": "http://www.wdtimes.com/news/national/the-hunger-games-dominates-thanksgiving-box-office-while-disneys-hexed-starts-slow/article_87bdeb9f-6509-5b45-9b32-354e5e72f2cb.html",
-      "source": "wdtimes.com",
-      "published": "2026-11-29T19:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Older state pensioners can get 12407 . 72 on top of state pension | Personal Finance | Finance",
-      "url": "https://www.express.co.uk/finance/personalfinance/2270246/older-pensioners-on-top-state-pension",
-      "source": "express.co.uk",
-      "published": "2026-11-29T19:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "The Hunger Game dominates Thanksgiving box office while Disney  Hexed  starts slow",
-      "url": "https://www.click2houston.com/business/2026/11/29/the-hunger-games-dominates-thanksgiving-box-office-while-disneys-hexed-starts-slow",
-      "source": "click2houston.com",
-      "published": "2026-11-29T19:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "165 job seekers rescued from fake employment camps in Lagos",
-      "url": "https://www.vanguardngr.com/2026/11/165-job-seekers-rescued-from-fake-employment-camps-in-lagos",
-      "source": "vanguardngr.com",
-      "published": "2026-11-29T19:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Mayor Bucciferro reflects on time in office , Scotia growth",
-      "url": "https://www.dailygazette.com/news/government/scotia-bucciferro-election-development-sunnyside-bridge/article_e16892d6-8298-434f-ab9b-df41d7a4c3c5.html",
-      "source": "dailygazette.com",
-      "published": "2026-11-29T19:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "ASX200 vs Wall Street : Why the Australian sharemarket is becoming a safe haven against the AI bubble",
-      "url": "https://www.brisbanetimes.com.au/business/banking-and-finance/why-investors-flocked-to-australia-when-wall-street-fell-apart-20261130-p61hp9.html",
-      "source": "brisbanetimes.com.au",
-      "published": "2026-11-29T19:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "AP News Summary at 2 : 03 p . m . EST",
-      "url": "http://www.hngnews.com/nation_world/ap-news-summary-at-2-03-p-m-est/article_69643266-df9e-5130-b7ff-7b66e7fccac0.html",
-      "source": "hngnews.com",
-      "published": "2026-11-29T19:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Joris Ruijs Wins APT Championship Main Event For $1 . 1 Million",
-      "url": "https://www.cardplayer.com/poker-news/1782892-joris-ruijs-wins-apt-championship-main-event-for-1-1-million",
-      "source": "cardplayer.com",
-      "published": "2026-11-29T19:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Never break Monday",
-      "url": "https://itbrief.co.nz/story/never-break-monday",
-      "source": "itbrief.co.nz",
-      "published": "2026-11-29T19:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "The mixed legacy of France 35 - hour working week reform in the age of AI",
-      "url": "https://www.aol.co.uk/articles/mixed-legacy-france-35-hour-185937000.html",
-      "source": "aol.co.uk",
-      "published": "2026-11-29T19:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Matthias Eibinger Wins Eighth Triton Poker Title",
-      "url": "https://www.cardplayer.com/poker-news/1783382-matthias-eibinger-wins-eighth-triton-poker-title",
-      "source": "cardplayer.com",
-      "published": "2026-11-29T19:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Georgiy Klenin Breaks Through For First Triton Victory",
-      "url": "https://www.cardplayer.com/poker-news/1783405-georgiy-klenin-breaks-through-for-first-triton-victory",
-      "source": "cardplayer.com",
-      "published": "2026-11-29T19:30:00+00:00",
-      "category": "Business"
     }
   ]
 }
