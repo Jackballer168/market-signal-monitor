@@ -1,12 +1,256 @@
 {
-  "updated": "2026-12-16T08:36+00:00",
+  "updated": "2026-12-16T21:06+00:00",
   "errors": [
-    "Markets: HTTPError",
     "Business: HTTPError",
     "Politics: HTTPError",
     "Economy: HTTPError"
   ],
   "stories": [
+    {
+      "title": "Congres Surendra Rajput demands terms of India - US trade deal be made public",
+      "url": "http://www.texasguardian.com/news/279506757/congress-surendra-rajput-demands-terms-of-india-us-trade-deal-be-made-public",
+      "source": "texasguardian.com",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "APO Group - Africa Newsroom / Press release | Western Cape working to keep patients on treatment as national medicine shortages continue",
+      "url": "https://www.africa-newsroom.com/press/western-cape-working-to-keep-patients-on-treatment-as-national-medicine-shortages-continue",
+      "source": "africa-newsroom.com",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Edna May plant transitions from commissioning to ramp - up",
+      "url": "https://www.mining-technology.com/news/edna-may-plant-ramp-up",
+      "source": "mining-technology.com",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "InCred Holdings , Veritas Finance make subdued stock market debut",
+      "url": "https://www.thehindubusinessline.com/markets/incred-holdings-veritas-finance-make-subdued-stock-market-debut/article71821002.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Indian indices open lower amid weak global cues , Nifty slips 0 . 42 %, Sensex down 335 points",
+      "url": "http://www.sandiegosun.com/news/279506575/indian-indices-open-lower-amid-weak-global-cues-nifty-slips-042-sensex-down-335-points",
+      "source": "sandiegosun.com",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Turkmen commodity exchange records urea , polypropylene , nitric acid deals",
+      "url": "https://www.trend.az/casia/turkmenistan/4258384.html",
+      "source": "trend.az",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Oman launches development bonds to raise $260mln",
+      "url": "https://www.zawya.com/en/capital-markets/oman-launches-development-bonds-to-raise-260mln-2976690",
+      "source": "zawya.com",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Data Patterns , Paras Defence , Astra Microwave : Defence stocks rally up to 7 %; lead gains",
+      "url": "https://www.businesstoday.in/markets/stocks/story/data-patterns-paras-defence-astra-microwave-defence-stocks-rally-up-to-7-lead-gains-573653-2026-12-16",
+      "source": "businesstoday.in",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Indian indices open lower amid weak global cues , Nifty slips 0 . 42 %, Sensex down 335 points",
+      "url": "http://www.newzealandstar.com/news/279506575/indian-indices-open-lower-amid-weak-global-cues-nifty-slips-042-sensex-down-335-points",
+      "source": "newzealandstar.com",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Why Malawi Police want to purchase belts , uniforms from local suppliers in dollars amid forex crisis ?",
+      "url": "https://www.maravipost.com/why-malawi-police-want-to-purchase-belts-uniforms-from-local-suppliers-in-dollars-amid-forex-crisis",
+      "source": "maravipost.com",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "PM Modi has once again surrendered : Pawan Khera targets Centre over US trade deal",
+      "url": "http://www.indiagazette.com/news/279506580/pm-modi-has-once-again-surrendered-pawan-khera-targets-centre-over-us-trade-deal",
+      "source": "indiagazette.com",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Congres Surendra Rajput demands terms of India - US trade deal be made public",
+      "url": "http://www.sandiegosun.com/news/279506757/congress-surendra-rajput-demands-terms-of-india-us-trade-deal-be-made-public",
+      "source": "sandiegosun.com",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Killeen ISD school board selects election agent , receives presentation on bonds and tax rate elections",
+      "url": "https://kdhnews.com/news/local/killeen-isd-school-board-selects-election-agent-receives-presentation-on-bonds-and-tax-rate-elections/article_68267bbb-5494-438b-840a-c559710d6c36.html",
+      "source": "kdhnews.com",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Rupee falls by 11 paise to 92 . 10 against US dollar in early trade",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821017.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "APO Group - Africa Newsroom / Press release | Kenya : Honouring 62 Years of Naval Excellence , Service and Tradition",
+      "url": "https://www.africa-newsroom.com/press/kenya-honouring-62-years-of-naval-excellence-service-and-tradition",
+      "source": "africa-newsroom.com",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Oil rebounds on US inventory draw , shipping tensions – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/16/oil-rebounds-on-us-inventory-draw-shipping-tensions-4",
+      "source": "ghanamma.com",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Australian uranium stocks are staging a recovery after being caught in the AI trade rout",
+      "url": "https://www.afr.com/markets/commodities/uranium-stocks-surge-after-being-caught-up-in-ai-hallucination-20261216-p61mu2",
+      "source": "afr.com",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Westpac ( WBC ASX ) jolts investors with backflip on bad debt guidance as economy deteriorates",
+      "url": "https://www.afr.com/companies/financial-services/westpac-jolts-investors-with-backflip-on-bad-debt-guidance-20261216-p61mah",
+      "source": "afr.com",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Think you can handle the heat ? Subway UAE is handing out protective goggles for its fiery new Buldak collaboration",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70398415-think-you-can-handle-the-heat-subway-uae-is-handing-out-protective-goggles-for-its-fiery-new-buldak-collaboration-008.htm",
+      "source": "finanznachrichten.de",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Ghana bond market trades GH¢1 . 24bn as DDEP bonds dominate – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/16/ghana-bond-market-trades-gh%C2%A21-24bn-as-ddep-bonds-dominate-16",
+      "source": "ghanamma.com",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Sensex Plunges 689 Points as IT Stocks Drag Market ; Nifty Below 25 , 725",
+      "url": "https://dailypioneer.com/business/it-stocks-drag-sensex-down-689-points-in-early-trade-nifty-falls-below-25750",
+      "source": "dailypioneer.com",
+      "published": "2026-12-16T07:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Tanzania Debt Remains Sustainable , Says Finance Minister",
+      "url": "https://allafrica.com/stories/202612160115.html",
+      "source": "allafrica.com",
+      "published": "2026-12-16T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "ProphetX Referral Code ROTOWIRE : Get $40 Sign Up Bonus from ProphetX",
+      "url": "https://www.rotowire.com/news/prophetx-referral-code-extended-rotowire-gets-40-bonus-today-december-15-151837",
+      "source": "rotowire.com",
+      "published": "2026-12-16T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "President orders Rp 1 . 9t road project for Papua after deadly riots - Economy",
+      "url": "http://www.thejakartapost.com/business/2026/12/16/president-orders-rp-1-9t-road-project-for-papua-after-deadly-riots",
+      "source": "thejakartapost.com",
+      "published": "2026-12-16T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "CoBank expects US economic growth to slow in 2027",
+      "url": "https://www.thepoultrysite.com/news/2026/12/cobank-expects-us-economic-growth-to-slow-in-2027",
+      "source": "thepoultrysite.com",
+      "published": "2026-12-16T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Indian indices open lower amid weak global cues , Nifty slips 0 . 42 %, Sensex down 335 points",
+      "url": "http://www.floridastatesman.com/news/279506575/indian-indices-open-lower-amid-weak-global-cues-nifty-slips-042-sensex-down-335-points",
+      "source": "floridastatesman.com",
+      "published": "2026-12-16T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Block deal effect : Sansera Engineering shares fall over 3 % in early deals",
+      "url": "https://www.businesstoday.in/markets/stocks/story/block-deal-effect-sansera-engineering-shares-fall-over-3-in-early-deals-573604-2026-12-16",
+      "source": "businesstoday.in",
+      "published": "2026-12-16T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "I Still See Problems With the Index Itself , Bank of America Savita Subramanian Just Warned . Here What Wall Street Lowest Target Means for a 66 - Year - Old $900 , 000 Index Fund",
+      "url": "https://247wallst.com/investing/2026/12/15/i-still-see-problems-with-the-index-itself-bank-of-americas-savita-subramanian-just-warned-heres-what-wall-streets-lowest-target-means-for-a-66-year-olds-900000-index-fund",
+      "source": "247wallst.com",
+      "published": "2026-12-16T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St",
+      "url": "https://www.2news.com/news/national/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/article_f9f856ff-5c06-5353-a145-0f9e85cbc802.html",
+      "source": "2news.com",
+      "published": "2026-12-16T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Oceans did not lose in Antalya , as many might think - Academia",
+      "url": "http://www.thejakartapost.com/opinion/2026/12/16/oceans-did-not-lose-in-antalya-as-many-might-think",
+      "source": "thejakartapost.com",
+      "published": "2026-12-16T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "DTU - StockGro partnership to bring stock market education to students from 2027 - 28 : What the MoU covers , certificates , internships and more",
+      "url": "https://www.educationtimes.com/news/dtu-stockgro-partnership-to-bring-stock-market-education-to-students-from-2027-28-what-the-mou-covers-certificates-internships-and-more/articleshow/136775547.cms",
+      "source": "educationtimes.com",
+      "published": "2026-12-16T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Ghana bond market trades GH¢1 . 24bn as DDEP bonds dominate – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/16/ghana-bond-market-trades-gh%C2%A21-24bn-as-ddep-bonds-dominate-11",
+      "source": "ghanamma.com",
+      "published": "2026-12-16T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Gold , silver slide as Fed rate hike bets hit bullion ; 82 % odds of January hike",
+      "url": "https://www.businesstoday.in/markets/stocks/story/gold-silver-slide-as-fed-rate-hike-bets-hit-bullion-82-odds-of-january-hike-573602-2026-12-16",
+      "source": "businesstoday.in",
+      "published": "2026-12-16T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Rupee falls by 11 paise to 92 . 10 against U . S . dollar in early trade",
+      "url": "https://www.thehindu.com/business/markets/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821025.ece",
+      "source": "thehindu.com",
+      "published": "2026-12-16T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Interstellar Ending Explained : What Happens and Why It Matters",
+      "url": "https://coolbuster.net/interstellar-ending-explained",
+      "source": "coolbuster.net",
+      "published": "2026-12-16T05:30:00+00:00",
+      "category": "Markets"
+    },
     {
       "title": "Pakistan : Hyderabad residents frustrated as gas supply cuts , soaring LPG prices hit households",
       "url": "http://www.vietnamtribune.com/news/279504920/pakistan-hyderabad-residents-frustrated-as-gas-supply-cuts-soaring-lpg-prices-hit-households",
@@ -6761,251 +7005,6 @@
       "source": "canadianlawyermag.com",
       "published": "2026-11-30T06:45:00+00:00",
       "category": "Politics"
-    },
-    {
-      "title": "Segments : Future Perfect : Sean Kelly On The Victorian Election Fallout And Labor Disaster Triple R 102 . 7FM , Melbourne Independent Radio",
-      "url": "https://www.rrr.org.au/on-demand/segments/future-perfect-sean-kelly-on-the-victorian-election-fallout-and-labors-disaster",
-      "source": "rrr.org.au",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Spain Election : Right - Wing Alliance Defeats PM Pedro Sánchez",
-      "url": "https://www.asianage.com/world/europe/spain-election-right-wing-alliance-defeats-pm-pedro-snchez-2009256",
-      "source": "asianage.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "BJP leaders urge MPs to support Women Reservation Bill ahead of Parliament debate",
-      "url": "http://www.bignewsnetwork.com/news/279474292/bjp-leaders-urge-mps-to-support-women-reservation-bill-ahead-of-parliament-debate",
-      "source": "bignewsnetwork.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "SA Mashaba calls for vandalism of municipal infrastructure to be treated as treason",
-      "url": "https://www.channelafrica.co.za/channelafrica/news/sas-mashaba-calls-for-vandalism-of-municipal-infrastructure-to-be-treated-as-treason",
-      "source": "channelafrica.co.za",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "United Torah Judaism demands draft exemption without targets or sanctions",
-      "url": "https://www.israelnationalnews.com/news/437428",
-      "source": "israelnationalnews.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "North Korea Kim to Visit China , Signaling Closer Bilateral Relations - Jowhar News Leader",
-      "url": "https://jowhar.com/north-koreas-kim-to-visit-china-signaling-closer-bilateral-relations",
-      "source": "jowhar.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Tamil Nadu : Vijay to roll out CM Elderly Health Insurance scheme on tomorrow",
-      "url": "https://www.moneycontrol.com/news/india/tamil-nadu-vijay-to-roll-out-cm-s-elderly-health-insurance-scheme-on-tomorrow-14091586.html",
-      "source": "moneycontrol.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Manickam Tagore warns delimitation could weaken TN political voice , calls RSS agenda supporters  Ettappan of 21st century",
-      "url": "http://www.tennesseedaily.com/news/279474014/manickam-tagore-warns-delimitation-could-weaken-tn-political-voice-calls-rss-agenda-supporters-ettappans-of-21st-century",
-      "source": "tennesseedaily.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Social Security changes under new law ; Sheriff warns parents about GTA 6 | Nightly Roundup",
-      "url": "https://www.aol.com/articles/social-security-changes-under-law-015126000.html",
-      "source": "aol.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Haim Ramon : Unity is not an option , it all a blame game",
-      "url": "https://www.israelnationalnews.com/news/437431",
-      "source": "israelnationalnews.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Bhupesh Baghel Questions Lok Sabha Delimitation ; Arun Sao Hits Back Over Women Reservation CGKhabar",
-      "url": "https://cgkhabar.com/news/chhattisgarh-bhupesh-baghel-bjp-must-explain-how-increasing-ls-seats-benefits-common-man-20261130",
-      "source": "cgkhabar.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Van Hollen Claims Support In Bid To Replace Schumer",
-      "url": "https://newsradio1049.iheart.com/content/2026-11-30-van-hollen-claims-support-in-bid-to-replace-schumer",
-      "source": "newsradio1049.iheart.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Could Marine Le Pen break the EU ?",
-      "url": "https://www.breakingnews.ie/world/could-marine-le-pen-break-the-eu-1960677.html",
-      "source": "breakingnews.ie",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Van Hollen Claims Support In Bid To Replace Schumer",
-      "url": "https://800wvhu.iheart.com/content/2026-11-30-van-hollen-claims-support-in-bid-to-replace-schumer",
-      "source": "800wvhu.iheart.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Iran Rejects IAEA Inspection Demands , Seeks Condemnation of US - Israeli Strikes",
-      "url": "https://www.asianage.com/west-asia/iran-rejects-iaea-inspection-demands-seeks-condemnation-of-us-israeli-strikes-2009259",
-      "source": "asianage.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Ready to govern : One Nation quest after state heist",
-      "url": "https://www.bendigoadvertiser.com.au/story/9400840/ready-to-govern-one-nations-quest-after-state-heist",
-      "source": "bendigoadvertiser.com.au",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Spain election : Right - wing parties win majority as PM Pedro Sánchez concedes",
-      "url": "https://news.az/news/spain-election-right-wing-parties-win-majority-as-pm-pedro-snchez-concedes",
-      "source": "news.az",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "US Analyst Urges Australia to Have  Honest and Open Debate  About CCP Threat",
-      "url": "https://www.theepochtimes.com/world/us-analyst-urges-australia-to-have-honest-and-open-debate-about-ccp-threat-6130011",
-      "source": "theepochtimes.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Buying scrap iron , old battery buying",
-      "url": "https://www.guardian.co.tt/opinion/buying-scrap-iron-old-battery-buying-6.2.2721149.9c7569390a",
-      "source": "guardian.co.tt",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Ramesh Damani says staying out of Indian markets is biggest risk , sees bull run continuing",
-      "url": "https://www.moneycontrol.com/news/business/markets/ramesh-damani-says-staying-out-of-indian-markets-is-biggest-risk-sees-bull-run-continuing-14091449.html",
-      "source": "moneycontrol.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Crypto $2 trillion question : What comes after the hype ?",
-      "url": "https://www.thenationalnews.com/future/technology/2026/11/30/cryptos-2-trillion-question-what-comes-after-the-hype",
-      "source": "thenationalnews.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Investors Should Expect Reasonable Returns , Not Outsized Gains In 2027 : JioBlackRock CIO",
-      "url": "https://www.businessworld.in/article/investors-should-expect-reasonable-returns-not-outsized-gains-in-2027-jioblackrock-cio-635755",
-      "source": "businessworld.in",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Odisha Governor calls for preserving state maritime heritage for future generations",
-      "url": "http://www.nepalnational.com/news/279473912/odisha-governor-calls-for-preserving-state-maritime-heritage-for-future-generations",
-      "source": "nepalnational.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "The long view wins : KWV claims a massive global brandy producer honours",
-      "url": "https://cbn.co.za/industry-news/breweries-distillers-news/the-long-view-wins-kwv-claims-a-massive-global-brandy-producer-honours",
-      "source": "cbn.co.za",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Tata Investment shares rise 4 % as Bombay HC allows Tata Sons board meeting today",
-      "url": "https://www.moneycontrol.com/news/business/markets/tata-investment-shares-rise-4-as-bombay-hc-allows-tata-sons-board-meeting-today-14091525.html",
-      "source": "moneycontrol.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Rupee climbs 19 paise to 92 . 81 against US dollar during early trade",
-      "url": "https://www.business-standard.com/finance/news/rupee-climbs-19-paise-to-92-81-against-us-dollar-during-early-trade-126113000173_1.html",
-      "source": "business-standard.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "December 2026 monthly tarot horoscope : Your star sign forecast",
-      "url": "https://metro.co.uk/2026/11/30/december-2026-monthly-tarot-horoscope-star-signs-forecast-29822544",
-      "source": "metro.co.uk",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Losing $50 , 000 at 25 was financial  tuition  for this business development director",
-      "url": "https://www.asiaone.com:443/lifestyle/losing-50000-25-was-financial-tuition-business-development-director",
-      "source": "asiaone.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "What next for Sensex after 10 , 000 points rally in Nov ? Analysts expect this",
-      "url": "https://www.business-standard.com/markets/news/what-next-for-sensex-after-10-000-points-rally-in-nov-analysts-expect-this-126113000197_1.html",
-      "source": "business-standard.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Americans Say It Takes $2 . 3 Million To Be Wealthy . Kevin OLeary Magic Number Is Much Higher",
-      "url": "https://247wallst.com/investing/2026/11/29/americans-say-it-takes-2-3-million-to-be-wealthy-kevin-olearys-magic-number-is-much-higher",
-      "source": "247wallst.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Small mutual funds outperform bigger rivals as stock picks drive returns",
-      "url": "https://www.business-standard.com/markets/mutual-fund/small-mutual-funds-outperform-bigger-rivals-as-stock-picks-drive-returns-126113000166_1.html",
-      "source": "business-standard.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "The Custodian Burden At Tata - BW Businessworld",
-      "url": "https://www.businessworld.in/article/the-custodian-s-burden-at-tata-635757",
-      "source": "businessworld.in",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Alibaba Investors Face Jan . 19 Lead - Plaintiff Deadline in Proposed U . S . Suit",
-      "url": "https://econotimes.com/Alibaba-Investors-Face-Jan-19-Lead-Plaintiff-Deadline-in-Proposed-U-S-Suit-1781599",
-      "source": "econotimes.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Hyperliquid Perpetual Volume Falls 16 . 8 % to $65 . 34 Billion During U . S . Holiday - Shortened Week",
-      "url": "https://econotimes.com/Hyperliquid-Perpetual-Volume-Falls-16-8-to-65-34-Billion-During-U-S-Holiday-Shortened-Week-1781613",
-      "source": "econotimes.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Gold Down About 5 . 4 % Month to Date as Dollar Strength Adds Pressure",
-      "url": "https://econotimes.com/Gold-Down-About-5-4-Month-to-Date-as-Dollar-Strength-Adds-Pressure-1781604",
-      "source": "econotimes.com",
-      "published": "2026-11-30T05:45:00+00:00",
-      "category": "Markets"
     }
   ]
 }
