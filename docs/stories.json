@@ -1,11 +1,361 @@
 {
-  "updated": "2026-12-16T21:06+00:00",
+  "updated": "2026-12-17T05:55+00:00",
   "errors": [
+    "Markets: HTTPError",
     "Business: HTTPError",
-    "Politics: HTTPError",
-    "Economy: HTTPError"
+    "Politics: HTTPError"
   ],
   "stories": [
+    {
+      "title": "User account | WONY",
+      "url": "https://wonyfm.com/user/login?destination=comment%2Freply%2F112409",
+      "source": "wonyfm.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "US Congressional Dems Already Disappointing on Multiple Fronts",
+      "url": "https://www.nakedcapitalism.com/2026/12/us-congressional-dems-already-disappointing-on-multiple-fronts-jeffries-schatz-war.html",
+      "source": "nakedcapitalism.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Toronto police Project repo : 6 charged , 1 outstanding",
+      "url": "https://www.cp24.com/local/toronto/2026/12/16/international-students-recruited-as-straw-buyers-as-part-of-72m-vehicle-financing-scam-police",
+      "source": "cp24.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "India - EU FTA to boost technology partnerships , skilled workforce mobility and AI collaboration : Nasscom",
+      "url": "https://news.webindia123.com/news/Articles/Business/20261217/4533819.html",
+      "source": "news.webindia123.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Jukebox Journey",
+      "url": "https://wonyfm.com/node/112407",
+      "source": "wonyfm.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Keith Wilson War : Mayor gave OR business leaders a strikingly hopeful , popular and anti - homeless plan for remaking central Portland",
+      "url": "https://www.streetroots.org/news-stories/2026/12/16/keith-wilsons-war-mayor-gave-or-business-leaders-a-strikingly-hopeful-popular-and-anti-homeless-plan-for-remaking-central-portland",
+      "source": "streetroots.org",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "B . C . RCMP officer sexual misconduct wont result in dismissal",
+      "url": "https://www.cp24.com/news/canada/2026/12/16/bc-rcmp-officer-wont-be-fired-or-forced-to-resign-over-sexual-misconduct-board",
+      "source": "cp24.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "User account | WONY",
+      "url": "https://wonyfm.com/user/login?destination=comment%2Freply%2F112407",
+      "source": "wonyfm.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "My Turn : Consider a  Tower of Flower - Greenfield Recorder",
+      "url": "https://recorder.com/2026/12/16/my-turn-consider-a-tower-of-flowers",
+      "source": "recorder.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Zenith Bank Ghana Partners No Limit Foundation To Provide Financial Literacy To Persons With Disabilities – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/16/zenith-bank-ghana-partners-no-limit-foundation-to-provide-financial-literacy-to-persons-with-disabilities-27",
+      "source": "ghanamma.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Project South : ex - Brink driver pleads guilty to extortion plot",
+      "url": "https://www.cp24.com/local/toronto/2026/12/16/former-brinks-driver-pleads-guilty-to-violent-project-south-extortion-plot",
+      "source": "cp24.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Dr . Ato Forson Announces Plans To Revitalise Castles , Forts And Kakum National Park To Boost Tourism – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/16/dr-ato-forson-announces-plans-to-revitalise-castles-forts-and-kakum-national-park-to-boost-tourism-24",
+      "source": "ghanamma.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Lucasfilm Settles The Acolyte Wrongful Termination Lawsuit",
+      "url": "https://www.thewrap.com/industry-news/public-policy-legal/lucasfilm-the-acolyte-producer-wrongful-termination-lawsuit-settled",
+      "source": "thewrap.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "US industrial production falls 0 . 1 % in November , manufacturing output declines",
+      "url": "http://www.newzealandstar.com/news/279507957/us-industrial-production-falls-01-in-november-manufacturing-output-declines",
+      "source": "newzealandstar.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Trump touts $625B in G20 commitments ; former WH advisor doubts all will materialize",
+      "url": "https://wgme.com/news/nation-world/trump-touts-625b-in-g20-commitments-former-wh-advisor-doubts-all-will-materialize-doral-florida-federal-reserve-white-house-trade-deals-tariffs-americans-european-aisan-countries-economy-interest-rates-tax-relief",
+      "source": "wgme.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Holiday Shopping Starts Slow As Retail Sales Stall In November",
+      "url": "https://talkradio1080.iheart.com/content/2026-12-16-holiday-shopping-starts-slow-as-retail-sales-stall-in-november",
+      "source": "talkradio1080.iheart.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Divided by Party , United in Suffering : Ghana dilemma of blind partisan loyalty – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/16/divided-by-party-united-in-suffering-ghanas-dilemma-of-blind-partisan-loyalty-139",
+      "source": "ghanamma.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Trump touts $625B in G20 commitments ; former WH advisor doubts all will materialize",
+      "url": "https://abc23.com/news/nation-world/trump-touts-625b-in-g20-commitments-former-wh-advisor-doubts-all-will-materialize-doral-florida-federal-reserve-white-house-trade-deals-tariffs-americans-european-aisan-countries-economy-interest-rates-tax-relief",
+      "source": "abc23.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Gold to recover to $4 , 100 in 2027 , silver to outperform and hit $50 – Commerzbank",
+      "url": "http://www.kitco.com/news/article/2026-12-16/gold-recover-4100-2027-silver-outperform-and-hit-50-commerzbank",
+      "source": "kitco.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Lower gasoline prices curb US retail sales in November , but other spending strong",
+      "url": "https://www.oann.com/business/lower-gasoline-prices-curb-us-retail-sales-in-november-but-other-spending-strong",
+      "source": "oann.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Democrats Block House Staff Background Checks In 220 - 202 Vote",
+      "url": "https://www.worthynews.com/119804-democrats-block-house-staff-background-checks",
+      "source": "worthynews.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "2pm | WONY",
+      "url": "https://wonyfm.com/taxonomy/term/199102",
+      "source": "wonyfm.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Why Jetstar domestic airfares are rising faster than Qantas | Illawarra Mercury",
+      "url": "https://www.illawarramercury.com.au/story/9410143/why-jetstars-domestic-airfares-are-rising-faster-than-qantass",
+      "source": "illawarramercury.com.au",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Pakistan economic growth fails to keep pace with population : IMF",
+      "url": "https://pakobserver.net/pakistans-economic-growth-fails-to-keep-pace-with-population-imf",
+      "source": "pakobserver.net",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Holiday Shopping Starts Slow As Retail Sales Stall In November",
+      "url": "https://kfyi.iheart.com/content/2026-12-16-holiday-shopping-starts-slow-as-retail-sales-stall-in-november",
+      "source": "kfyi.iheart.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Porter Airlines Strike Update : No Flight Cancellations Yet Ahead of Thursday Deadline",
+      "url": "https://www.travelmarketreport.com/air/articles/porter-airlines-strike-update-no-flight-cancellations-yet-ahead-of-thursday-deadline",
+      "source": "travelmarketreport.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "1pm | WONY",
+      "url": "https://wonyfm.com/taxonomy/term/199100",
+      "source": "wonyfm.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Steph Soundtracks",
+      "url": "https://wonyfm.com/node/112409",
+      "source": "wonyfm.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "User account | WONY",
+      "url": "https://wonyfm.com/user/login?destination=comment%2Freply%2F112408",
+      "source": "wonyfm.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Former Junction City detective charged following investigation into death of K - 9",
+      "url": "https://www.wibw.com/2026/12/16/former-junction-city-detective-charged-following-investigation-into-death-k-9",
+      "source": "wibw.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Falling gas prices provide a lift to consumers in time for holiday shopping season",
+      "url": "https://abc23.com/news/nation-world/falling-gas-prices-provide-a-lift-to-consumers-in-time-for-holiday-shopping-season-retail-sales-black-friday-cyber-monday-gas-prices-inflation-economy",
+      "source": "abc23.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Trump touts $625B in G20 commitments ; former WH advisor doubts all will materialize",
+      "url": "https://news3lv.com/news/nation-world/trump-touts-625b-in-g20-commitments-former-wh-advisor-doubts-all-will-materialize-doral-florida-federal-reserve-white-house-trade-deals-tariffs-americans-european-aisan-countries-economy-interest-rates-tax-relief",
+      "source": "news3lv.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Politically attractive headline : The reality behind proposed migration cuts",
+      "url": "https://www.sbs.com.au/news/article/politically-attractive-headline-the-reality-behind-proposed-migration-cuts/43i6n2bms",
+      "source": "sbs.com.au",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "The impacts making Aussies rethink cutting migration",
+      "url": "https://www.illawarramercury.com.au/story/9410805/the-impacts-making-aussies-rethink-cutting-migration",
+      "source": "illawarramercury.com.au",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "California Voice : Reviving downtowns requires investing in the people who work there",
+      "url": "https://www.marinij.com/2026/12/16/reviving-californias-downtowns-requires-investing-in-the-people-who-work-there",
+      "source": "marinij.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Never trust the media and  expert when it comes to economic analyses and reports",
+      "url": "https://www.americanthinker.com/blog/2026/12/never-trust-the-media-and-experts-when-it-comes-to-economic-analyses-and-reports",
+      "source": "americanthinker.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "3 | WONY",
+      "url": "https://wonyfm.com/taxonomy/term/199099",
+      "source": "wonyfm.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Top US Senate Republican sees no path for Iran war restrictions in funding talks",
+      "url": "https://wiky.com/2026/12/16/top-us-senate-republican-sees-no-path-for-iran-war-restrictions-in-funding-talks",
+      "source": "wiky.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "$215K Westboro police chief resigns after being found  hammered  in liquor store parking lot",
+      "url": "https://www.lowellsun.com/2026/12/16/westboro-police-chief-resigns-after-being-found-hammered-in-liquor-store-parking-lot",
+      "source": "lowellsun.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Holiday Shopping Starts Slow As Retail Sales Stall In November",
+      "url": "https://patriotla.iheart.com/content/2026-12-16-holiday-shopping-starts-slow-as-retail-sales-stall-in-november",
+      "source": "patriotla.iheart.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Olmsted County Board Adopts 2027 Operating And HRA Budgets",
+      "url": "https://quickcountry.com/ixp/670/p/olmsted-county-budgets-2027",
+      "source": "quickcountry.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Danville utility rate study recommends increases",
+      "url": "https://journalnow.com/news/community/article_886191d9-9286-5710-b79e-86ce792c03b7.html",
+      "source": "journalnow.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "MHS counselors help students find their path | The Highland County Press",
+      "url": "https://highlandcountypress.com/mhs-counselors-help-students-find-their-path",
+      "source": "highlandcountypress.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "3 | WONY",
+      "url": "https://wonyfm.com/taxonomy/term/199097",
+      "source": "wonyfm.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Correspondent and Wholesale Products , AI Control Tool ; Webcasts ; Pulte to Move to UN Ambassador ? MISMO & MCD",
+      "url": "https://www.mortgagenewsdaily.com:443/opinion/pipelinepress-12162026",
+      "source": "mortgagenewsdaily.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Argentina suspends presidential primaries , handing Milei a key win before his reelection bid – Winnipeg Free Press",
+      "url": "https://www.winnipegfreepress.com/world/2026/12/16/argentina-suspends-presidential-primaries-handing-milei-a-key-win-before-his-reelection-bid",
+      "source": "winnipegfreepress.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "PM Modi invites European firms to invest in India , calls for doubling bilateral trade in five years",
+      "url": "http://www.bignewsnetwork.com/news/279508335/pm-modi-invites-european-firms-to-invest-in-india-calls-for-doubling-bilateral-trade-in-five-years",
+      "source": "bignewsnetwork.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Trump touts $625B in G20 commitments ; former WH advisor doubts all will materialize",
+      "url": "https://fox11online.com/news/nation-world/trump-touts-625b-in-g20-commitments-former-wh-advisor-doubts-all-will-materialize-doral-florida-federal-reserve-white-house-trade-deals-tariffs-americans-european-aisan-countries-economy-interest-rates-tax-relief",
+      "source": "fox11online.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Uttar Pradesh is known across the country for its excellent law and order , says Rajnath Singh",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-is-known-across-the-country-for-its-excellent-law-and-order-says-rajnath-singh/article71823339.ece",
+      "source": "thehindu.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Holiday Shopping Starts Slow As Retail Sales Stall In November",
+      "url": "https://newsradio1470.iheart.com/content/2026-12-16-holiday-shopping-starts-slow-as-retail-sales-stall-in-november",
+      "source": "newsradio1470.iheart.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "category": "Economy"
+    },
     {
       "title": "Congres Surendra Rajput demands terms of India - US trade deal be made public",
       "url": "http://www.texasguardian.com/news/279506757/congress-surendra-rajput-demands-terms-of-india-us-trade-deal-be-made-public",
@@ -6655,356 +7005,6 @@
       "source": "investinglive.com",
       "published": "2026-11-30T06:45:00+00:00",
       "category": "Markets"
-    },
-    {
-      "title": "Modi childhood friend wins 19 - year land battle : How a meeting with the PM changed the course of the dispute",
-      "url": "https://www.livemint.com/news/india/modis-childhood-friend-wins-19-year-land-battle-how-a-meeting-with-the-pm-changed-the-course-of-the-dispute-11796013406910.html",
-      "source": "livemint.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "ITC Hotels shares jump 7 % as BAT eyes full exit via ₹2 , 288 - cr block deal ; stock up 28 % in 6 months ; Buy , sell or hold ?",
-      "url": "https://www.livemint.com/market/itc-hotels-shares-jump-7-as-bat-eyes-full-exit-via-rs-2-288-cr-block-deal-stock-up-28-in-6-months-buy-sell-or-hold-11796011495374.html",
-      "source": "livemint.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Instead of trying to predict market - cap shifts , stick to diversified portfolios",
-      "url": "https://www.livemint.com/money/personal-finance/sankaran-naren-rajeev-thakkar-equity-market-outlook-mint-money-festival-2026-11795975837839.html",
-      "source": "livemint.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Best Free Gold IRA Kits Rankings Released 2026 in New Industry Report",
-      "url": "http://www.theusnews.com/news/279474208/best-free-gold-ira-kits-rankings-released-2026-in-new-industry-report",
-      "source": "theusnews.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Markets extend gains as technology firms build on recovery",
-      "url": "https://www.euronews.com/2026/11/30/markets-extend-gains-as-technology-firms-build-on-recovery",
-      "source": "euronews.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Anthropic Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang . Is That Reason Alone to Buy the Stock ?",
-      "url": "https://www.aol.com/articles/anthropic-unique-corporate-governance-structure-052002000.html",
-      "source": "aol.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Follow the Smart Money : This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
-      "url": "https://www.aol.com/articles/smart-money-top-tech-billionaire-055002000.html",
-      "source": "aol.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "For the first time , Tukaram Mundhe suspends an FDA officer for failing to act on Goras Bhandar inspection reports",
-      "url": "https://www.livemint.com/news/india/for-the-first-time-tukaram-mundhe-suspends-an-fda-officer-for-failing-to-act-on-goras-bhandar-inspection-reports-11796017535278.html",
-      "source": "livemint.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Three forces dragging global markets into the red",
-      "url": "https://www.aol.com/articles/three-forces-dragging-global-markets-060000000.html",
-      "source": "aol.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Gaza Grifters™ , Inc . announces new initiative :  Please send more money !",
-      "url": "https://www.israelnationalnews.com/news/437429",
-      "source": "israelnationalnews.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities , Expanded AI Tools , Wider Payment Reach and a Broader Creator Ecosystem",
-      "url": "http://www.hongkongherald.com/news/279474234/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem",
-      "source": "hongkongherald.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Odisha Governor calls for preserving state maritime heritage for future generations",
-      "url": "http://www.southeastasiapost.com/news/279473912/odisha-governor-calls-for-preserving-state-maritime-heritage-for-future-generations",
-      "source": "southeastasiapost.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Tesla Makes an Unsafe Pitch to Senior Drivers Clinging to Car Keys",
-      "url": "https://www.claimsjournal.com/news/national/2026/11/30/341487.htm",
-      "source": "claimsjournal.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Bethesda Says Nobody Forcing Anybody to Build Anything They Dont Want to Amid Focus on Major Franchises Like Fallout",
-      "url": "https://www.ign.com/articles/bethesda-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-amid-focus-on-major-franchises-like-fallout",
-      "source": "ign.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Nvidia stock is dancing around $150 . What should investors make of it ?",
-      "url": "https://investinglive.com/stocks/nvidia-stock-is-dancing-around-150-what-should-investors-make-of-it",
-      "source": "investinglive.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "NiobiumX Prepares To Fly an Airborne Survey at Shipshaw After Closing $3 . 25 Million in Flow - Through Financing , Amid Growing Research Interest in Superconducting Niobium for AI Chips",
-      "url": "http://www.theusnews.com/news/279474138/niobiumx-prepares-to-fly-an-airborne-survey-at-shipshaw-after-closing-325-million-in-flow-through-financing-amid-growing-research-interest-in-superconducting-niobium-for-ai-chips",
-      "source": "theusnews.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Morning Bid : Mr Huang goes to Washington",
-      "url": "https://www.aol.com/articles/morning-bid-mr-huang-goes-053106000.html",
-      "source": "aol.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Kuwait Business : GCC companies net record profits of $78 . 3bn in Q3 : Kamco Invest",
-      "url": "https://www.gdnonline.com:443/Details/1414394/GCC-companies-net-record-profits-of-$783bn-in-Q3-Kamco-Invest",
-      "source": "gdnonline.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Top Lynn News stories over last week include Esquires coffee shop opens in King Lynn , concerns over Walpole Highway school merger and Pilates studio Luco Wellness expands",
-      "url": "https://www.lynnnews.co.uk/news/top-headlines-coffee-shop-opens-in-town-centre-parents-sc-9493256",
-      "source": "lynnnews.co.uk",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "ZentrumHub Acquires Techspian",
-      "url": "https://www.business-standard.com/content/press-releases-ani/zentrumhub-acquires-techspian-126113000314_1.html",
-      "source": "business-standard.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Coal India enters the race for Actis - owned BluPine Energy in $1 . 8 billion deal",
-      "url": "https://www.livemint.com/companies/news/coal-india-blupine-energy-actis-blackstone-renewable-energy-acquisitions-solar-power-battery-energy-storage-11796009928427.html",
-      "source": "livemint.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Day after Kakoli Ghosh issues whip to Abhishek Banerjee , Mahua Moitra questions Om Birla over Lok Sabha proceedings",
-      "url": "https://www.moneycontrol.com/news/india/day-after-kakoli-ghosh-issues-whip-to-abhishek-banerjee-mahua-moitra-questions-om-birla-over-lok-sabha-proceedings-14091600.html",
-      "source": "moneycontrol.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Spain conservative party wins , but will need far - right to govern",
-      "url": "https://www.wyomingpublicmedia.org/2026-11-29/spains-conservative-party-wins-but-will-need-far-right-to-govern",
-      "source": "wyomingpublicmedia.org",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Manickam Tagore warns delimitation could weaken TN political voice , calls RSS agenda supporters  Ettappan of 21st century",
-      "url": "http://www.britainnews.net/news/279474014/manickam-tagore-warns-delimitation-could-weaken-tn-political-voice-calls-rss-agenda-supporters-ettappans-of-21st-century",
-      "source": "britainnews.net",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Trump administration faces lawsuit over changes to George Washington slavery exhibit",
-      "url": "https://www.canadianlawyermag.com/news/international/trump-administration-faces-lawsuit-over-changes-to-george-washington-slavery-exhibit/394982",
-      "source": "canadianlawyermag.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Spain conservative party wins , but will need far - right to govern",
-      "url": "https://www.wbaa.org/npr-news/2026-11-29/spains-conservative-party-wins-but-will-need-far-right-to-govern",
-      "source": "wbaa.org",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Arjun Ram Meghwal tables Delimitation ( Second ) Bill in Lok Sabha , introduces 132nd Constitution Amendment Bill",
-      "url": "http://www.bignewsnetwork.com/news/279474298/arjun-ram-meghwal-tables-delimitation-second-bill-in-lok-sabha-introduces-132nd-constitution-amendment-bill",
-      "source": "bignewsnetwork.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Taiwan Local Elections Reshape Political Landscape Ahead of 2028 : 5 Takeaways",
-      "url": "https://www.theepochtimes.com/china/taiwans-local-elections-reshape-political-landscape-ahead-of-2028-5-takeaways-6130680",
-      "source": "theepochtimes.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Van Hollen Claims Support In Bid To Replace Schumer",
-      "url": "https://klvi.iheart.com/content/2026-11-30-van-hollen-claims-support-in-bid-to-replace-schumer",
-      "source": "klvi.iheart.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Mayor keen to work with new MPs",
-      "url": "https://www.krock.com.au/local-news/mayor-keen-to-work-with-new-mps",
-      "source": "krock.com.au",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Delimitation Bill : 50 % Seat Hike , SC / ST Quotas and the 2011 Census Row",
-      "url": "https://www.asianage.com/nation/current-affairs/delimitation-bill-50-seat-hike-scst-quotas-and-the-2011-census-row-2009281",
-      "source": "asianage.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Spain conservative party wins , but will need far - right to govern",
-      "url": "https://www.kpcw.org/npr-news/2026-11-29/spains-conservative-party-wins-but-will-need-far-right-to-govern",
-      "source": "kpcw.org",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Election rivals hone in on potential One Nation seats",
-      "url": "https://www.muswellbrookchronicle.com.au/story/9400484/election-rivals-hone-in-on-potential-one-nation-seats",
-      "source": "muswellbrookchronicle.com.au",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Constitution 132nd Amendment Bill 2026 GK Quiz : How Well Do You Know Parliament Delimitation Bill & Quota ?",
-      "url": "https://www.jagranjosh.com/general-knowledge/constitution-132nd-amendment-bill-delimitation-womens-quota-gk-quiz-1820014279-1",
-      "source": "jagranjosh.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "NKorea Kim to visit China , amid Trump speculation",
-      "url": "https://www.centralwesterndaily.com.au/story/9400655/nkoreas-kim-to-visit-china-amid-trump-speculation",
-      "source": "centralwesterndaily.com.au",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Bank holidays in December : SBI , HDFC , ICICI branches to be closed on 17 days this month ; Check full RBI calendar here",
-      "url": "https://www.livemint.com/money/bank-holidays-in-december-2026-sbi-hdfc-icici-yes-branch-closed-17-days-month-check-full-rbi-calendar-christmas-namsoong-11796014254112.html",
-      "source": "livemint.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Kim Jong Un to Visit China at Xi Jinping Invitation : State Media",
-      "url": "https://www.theepochtimes.com/china/north-korean-leader-to-visit-china-at-chinese-leader-xis-invitation-state-media-says-6130756",
-      "source": "theepochtimes.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Small businesses in Minnesota look to rally after difficult year",
-      "url": "https://www.kimt.com/news/small-businesses-in-minnesota-look-to-rally-after-difficult-year/article_7105f492-5324-512c-a9a4-7a08487e54fa.html",
-      "source": "kimt.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Congress returns Monday : Shutdown deadline , leadership race and Nvidia hearings",
-      "url": "https://www.fox32chicago.com/news/congress-returns-monday-shutdown-deadline-leadership-race-nvidia-hearings",
-      "source": "fox32chicago.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Spain conservative party wins , but will need far - right to govern",
-      "url": "https://www.wboi.org/npr-news/2026-11-29/spains-conservative-party-wins-but-will-need-far-right-to-govern",
-      "source": "wboi.org",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "KARHI WALKS OUT : Communications Minister Pulls His Staff From Knesset Panel Moving To Scrap Broadcast Reform",
-      "url": "https://www.theyeshivaworld.com/news/israel-news/2629826/karhi-walks-out-communications-minister-pulls-his-staff-from-knesset-panel-moving-to-scrap-broadcast-reform.html",
-      "source": "theyeshivaworld.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Gábor Stier : Azerbaijan  indispensable  as Hungary seeks to end Russian gas imports by 2027 -  INTERVIEW",
-      "url": "https://news.az/news/gbor-stier-azerbaijan-indispensable-as-hungary-seeks-to-end-russian-gas-imports-by-2027-interview",
-      "source": "news.az",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Congress returns from Thanksgiving recess with little time to prevent government shutdown",
-      "url": "https://www.kcra.com/article/congress-thanksgiving-recess-little-time-government-shutdown/74556373",
-      "source": "kcra.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "North Korea leader vows to deepen strategic cooperation with China",
-      "url": "https://news.az/news/north-korea-s-leader-vows-to-deepen-strategic-cooperation-with-china",
-      "source": "news.az",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Tech companies reckon London the perfect testing ground for  driverles cars . Tell that to my mate Pete | Christian Wolmar",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/tech-companies-london-driverless-cars-automated-taxis",
-      "source": "theguardian.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Van Hollen Claims Support In Bid To Replace Schumer | Newstalk 1400 , 104 . 5 , and 105 . 9 WJMX",
-      "url": "https://newstalk1400online.iheart.com/content/2026-11-30-van-hollen-claims-support-in-bid-to-replace-schumer",
-      "source": "newstalk1400online.iheart.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "RJD , JMM reaffirm opposition to Delimitation Bill despite skipping INDIA bloc meeting",
-      "url": "http://www.bignewsnetwork.com/news/279474299/rjd-jmm-reaffirm-opposition-to-delimitation-bill-despite-skipping-india-bloc-meeting",
-      "source": "bignewsnetwork.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "India Economy Is Good ; Im a Big Modi fan : Donald Trump",
-      "url": "https://www.oneindia.com/international/india-s-economy-is-good-im-a-big-modi-fan-donald-trump-8274075.html",
-      "source": "oneindia.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Rep . Chip Roy challenges the GOP to show up and deliver in Congress",
-      "url": "https://attackofthefanboy.com/news/outgoing-texas-rep-chip-roy-blasts-republicans-for-failing-to-show-up-after-midterm-losses-urges-them-to-deliver-on-a-stock-trading-ban",
-      "source": "attackofthefanboy.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Canadian coalition urges Ottawa to defend international justice",
-      "url": "https://www.canadianlawyermag.com/news/general/canadian-coalition-urges-ottawa-to-defend-international-justice/394981",
-      "source": "canadianlawyermag.com",
-      "published": "2026-11-30T06:45:00+00:00",
-      "category": "Politics"
     }
   ]
 }
