@@ -1,7 +1,8 @@
 {
-  "updated": "2026-12-19T17:08+00:00",
+  "updated": "2026-12-19T21:21+00:00",
   "errors": [
-    "Markets: HTTPError",
+    "Business: HTTPError",
+    "Politics: HTTPError",
     "Economy: HTTPError"
   ],
   "stories": [
@@ -186,6 +187,13 @@
       "source": "birminghammail.co.uk",
       "published": "2026-12-19T08:30:00+00:00",
       "category": "Business"
+    },
+    {
+      "title": "Yemen to Provide Free Starlink Internet in Taiz After Iran - backed Houthis Cut Telecommunications",
+      "url": "https://www.arabtimesonline.com/news/yemen-to-provide-free-starlink-internet-in-taiz-after-houthis-cut-telecommunications",
+      "source": "arabtimesonline.com",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Markets"
     },
     {
       "title": "Sen . Gallego Talks Possible 2028 Presidential Run | KOA 850 AM & 94 . 1 FM",
@@ -732,6 +740,153 @@
       "source": "sfist.com",
       "published": "2026-12-19T01:00:00+00:00",
       "category": "Business"
+    },
+    {
+      "title": "Doctor , two others sentenced to share 21 years in jail in hard labour over baby - selling syndicate – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/19/doctor-two-others-sentenced-to-share-21-years-in-jail-in-hard-labour-over-baby-selling-syndicate-25",
+      "source": "ghanamma.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro ouster | 100 . 7 MIX - FM | Today Hit Music",
+      "url": "https://mymixfm.com/2026/12/18/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster",
+      "source": "mymixfm.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Soldier convicted of fraud over bets on Maduro ouster | Honolulu Star - Advertiser",
+      "url": "https://www.staradvertiser.com/2026/12/18/breaking-news/soldier-convicted-of-fraud-over-bets-on-maduros-ouster",
+      "source": "staradvertiser.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "U . S . stocks end week on high , Nasdaq jumps 468 points",
+      "url": "http://www.pakistantelegraph.com/news/279512269/u-s-stocks-end-week-on-high-nasdaq-jumps-468-points",
+      "source": "pakistantelegraph.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro ouster | HOT 96 | The Tri State # 1 Hit Music Station",
+      "url": "https://hot96.com/2026/12/18/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster",
+      "source": "hot96.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "TRAFO Center for Contemporarty Art in Szczecin presents Katarzyna G ? rna : You No Longer Have to Turn Off the Light",
+      "url": "https://artdaily.com/news/204212/TRAFO-Center-for-Contemporarty-Art-in-Szczecin-presents-Katarzyna-G-rna--You-No-Longer-Have-to-Turn-Off-the-Light",
+      "source": "artdaily.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Kmart becomes latest victim of ongoing cyberattacks",
+      "url": "https://www.tenterfieldstar.com.au/story/9412155/kmart-becomes-latest-victim-of-ongoing-cyberattacks",
+      "source": "tenterfieldstar.com.au",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "No holiday cheer as costs bite gadget sellers - Economy",
+      "url": "http://www.thejakartapost.com/business/2026/12/19/no-holiday-cheer-as-costs-bite-gadget-sellers",
+      "source": "thejakartapost.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
+      "url": "https://www.taylorvilledailynews.com/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification",
+      "source": "taylorvilledailynews.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
+      "url": "https://hot96.com/2026/12/18/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification",
+      "source": "hot96.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "How Index Spread Betting Works - Novinite . com - Sofia News Agency",
+      "url": "https://www.novinite.com/view_news.php?id=242142",
+      "source": "novinite.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Goldman banker rakes in Pentagon deals creating trouble for his firm",
+      "url": "https://www.mining.com/web/goldman-banker-rakes-in-pentagon-deals-creating-trouble-for-his-firm",
+      "source": "mining.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Texas farmers and ranchers relieved after Congress passes new farm bill",
+      "url": "https://www.ksat.com/news/texas/2026/12/18/texas-farmers-and-ranchers-relieved-after-congress-passes-new-farm-bill",
+      "source": "ksat.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Soldier who bet on Maduro capture is found guilty of wire fraud – NBC10 Philadelphia",
+      "url": "https://www.nbcphiladelphia.com/news/national-international/soldier-polymarket-maduro-capture-verdict/4514890",
+      "source": "nbcphiladelphia.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
+      "url": "https://wiky.com/2026/12/18/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification",
+      "source": "wiky.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Farm bill passes , providing much - needed help to Texas farmers",
+      "url": "https://www.texastribune.org/2026/12/18/texas-farm-bill-approved-congress",
+      "source": "texastribune.org",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
+      "url": "https://mymixfm.com/2026/12/18/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification",
+      "source": "mymixfm.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro ouster | 104 . 1 WIKY",
+      "url": "https://wiky.com/2026/12/18/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster",
+      "source": "wiky.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Kmart becomes latest victim of ongoing cyberattacks",
+      "url": "https://www.gloucesteradvocate.com.au/story/9412155/kmart-becomes-latest-victim-of-ongoing-cyberattacks",
+      "source": "gloucesteradvocate.com.au",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "What A Cradle Cannot Replace",
+      "url": "https://kashmirreader.com/2026/12/19/what-a-cradle-cannot-replace",
+      "source": "kashmirreader.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Stock picks of the week : 5 stocks with consistent score improvement and upside potential of up to 34 % in 1 year , according to analysts",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/5-stocks-with-consistent-score-improvement-and-upside-potential-of-up-to-34-in-1-year-according-to-analysts/articleshow/136866324.cms",
+      "source": "economictimes.indiatimes.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Markets"
     },
     {
       "title": "Dell Is Down 49 %. Is It a Buy for 2027 ?",
@@ -6850,160 +7005,6 @@
       "source": "winchesterstar.com",
       "published": "2026-12-03T01:30:00+00:00",
       "category": "Markets"
-    },
-    {
-      "title": "Largecaps lead market rally as mid , smallcaps lag behind",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/bluechips-lead-mid-smallcaps-play-second-fiddle/articleshow/136396025.cms",
-      "source": "economictimes.indiatimes.com",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "New stock trading restrictions for Congress show signs of life – NBC10 Philadelphia",
-      "url": "https://www.nbcphiladelphia.com/news/politics/new-stock-trading-restrictions-congress-president/4506514",
-      "source": "nbcphiladelphia.com",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Dean Murray promoted at RiverStone International",
-      "url": "https://www.royalgazette.com/reinsurance/business/article/20261202/dean-murray-promoted-at-riverstone-international",
-      "source": "royalgazette.com",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Platypus and Hype DC owner Accent Group reports $2 . 6m loss for NZ business as takeover fight continues",
-      "url": "https://www.nzherald.co.nz/business/platypus-and-hype-dc-owner-accent-group-reports-26m-loss-for-nz-business-as-takeover-fight-continues/premium/PSC44TSXDZBJXLSVHWYPCVWCEU",
-      "source": "nzherald.co.nz",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Ventas Prices Cdn$400 Million of 4 . 60 % Senior Notes Due 2032",
-      "url": "https://www.northernnews.ca/press-releases/business-wire/ventas-prices-cdn400-million-of-4-60-senior-notes-due-2032",
-      "source": "northernnews.ca",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "AJA Newsbites – December 3 , 2026",
-      "url": "https://theasian.asia/archives/205719",
-      "source": "theasian.asia",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Goldrea Resources Corp .: Goldrea Adds Another Golden Triangle Property",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70290542-goldrea-resources-corp-goldrea-adds-another-golden-triangle-property-296.htm",
-      "source": "finanznachrichten.de",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Budget cuts and closures ? NYC public schools face an uncertain future in Mamdani era as enrollment plunges",
-      "url": "https://www.amny.com/politics/budget-cuts-school-closures-mamdani-nyc",
-      "source": "amny.com",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Flock Safety lays off 28 % of staff",
-      "url": "https://www.channel3000.com/news/flock-safety-lays-off-28-of-staff/article_3dbd5d2a-c5eb-4de1-9e74-8db520fca304.html",
-      "source": "channel3000.com",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Why Warren Buffett largely stayed away from India booming economy",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-legacy-one-visit-the-paytm-loss-and-ajit-jain/articleshow/136395704.cms",
-      "source": "economictimes.indiatimes.com",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "FarMart raises $35 million months after turning Ebitda profitable",
-      "url": "https://www.business-standard.com/companies/start-ups/farmart-raises-35-million-months-after-turning-ebitda-profitable-126120200810_1.html",
-      "source": "business-standard.com",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Asia - Pacific IPOs dont perform well after their debuts , says a study",
-      "url": "https://www.businesstimes.com.sg/companies-markets/asia-pacific-weakest-region-ipos-aftermarket-capital-group",
-      "source": "businesstimes.com.sg",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Mayor Brandon Johnson campaign questions CFL endorsement",
-      "url": "https://www.dailyherald.com/2026/12/02/cfl-endorsement",
-      "source": "dailyherald.com",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Delta Air Lines announces Seattle - Singapore route for Q4 2027 with more premium seats",
-      "url": "https://www.businesstimes.com.sg/singapore/delta-air-lines-unveils-seattle-singapore-route-focus-premium-seats-q4-2027",
-      "source": "businesstimes.com.sg",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Can Encube Ethicals IPO deliver long - term growth for high - risk investors ?",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-encube-ethicals-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136396261.cms",
-      "source": "economictimes.indiatimes.com",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Ventas Prices Cdn$400 Million of 4 . 60 % Senior Notes Due 2032",
-      "url": "https://www.owensoundsuntimes.com/press-releases/business-wire/ventas-prices-cdn400-million-of-4-60-senior-notes-due-2032",
-      "source": "owensoundsuntimes.com",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "The Hindu Morning Digest : December 3 , 2026",
-      "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-3-2026/article71770620.ece",
-      "source": "thehindu.com",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "PharmaCorp Enters Into Definitive Agreement to Acquire a PharmaChoice Canada - Bannered Pharmacy in Western Canada and Provides Acquisition Pipeline Update",
-      "url": "https://www.northernnews.ca/press-releases/globe-newswire/pharmacorp-enters-into-definitive-agreement-to-acquire-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update",
-      "source": "northernnews.ca",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "iSpecimen Launches AI Agent to Identify Disease - Linked Proteins in Its Marketplace",
-      "url": "https://www.northernnews.ca/press-releases/newsfile/ispecimen-launches-ai-agent-to-identify-disease-linked-proteins-in-its-marketplace",
-      "source": "northernnews.ca",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Descartes Announces Fiscal 2027 Third Quarter Financial Results",
-      "url": "https://www.northernnews.ca/press-releases/globe-newswire/descartes-announces-fiscal-2027-third-quarter-financial-results",
-      "source": "northernnews.ca",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Hillel International Sarah Fried tapped to lead RootOne",
-      "url": "https://ejewishphilanthropy.com/hillel-internationals-sarah-fried-tapped-to-lead-rootone",
-      "source": "ejewishphilanthropy.com",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lessons on wealth , work , life from the financial philosophy of Warren Buffett",
-      "url": "https://www.hindustantimes.com/india-news/lessons-on-wealth-work-life-from-the-financial-philosophy-of-warren-buffett-101796259597452.html",
-      "source": "hindustantimes.com",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "Business"
     }
   ]
 }
