@@ -1,12 +1,598 @@
 {
-  "updated": "2026-12-19T05:16+00:00",
+  "updated": "2026-12-19T12:13+00:00",
   "errors": [
     "Markets: HTTPError",
-    "Business: HTTPError",
-    "Politics: HTTPError",
-    "Economy: HTTPError"
+    "Business: HTTPError"
   ],
   "stories": [
+    {
+      "title": "2027 : Why Tinubu shouldnt be moving around to campaign – Yahaya Bello",
+      "url": "https://theeagleonline.com.ng/2027-why-tinubu-shouldnt-be-moving-around-to-campaign-yahaya-bello",
+      "source": "theeagleonline.com.ng",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "India trade diversification strategy protects sensitive sectors in deal with US : Report",
+      "url": "https://www.prokerala.com/news/articles/a1850958.html",
+      "source": "prokerala.com",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Tripura Launches Statewide Voter Verification Drive From December 26 Ahead of 2027 Roll Update",
+      "url": "https://www.sentinelassam.com/north-east-india-news/tripura-news/tripura-launches-statewide-voter-verification-drive-from-december-26-ahead-of-2027-roll-update",
+      "source": "sentinelassam.com",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "New farm bill could have major impact on Montana ranchers , families",
+      "url": "https://www.kxlf.com/news/montana-ranchers-disappointed-by-farm-bill-while-food-assistance-advocates-welcome-snap-relief",
+      "source": "kxlf.com",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "East Liverpool council approves grant application",
+      "url": "https://www.reviewonline.com/news/local-news/2026/12/east-liverpool-council-approves-grant-application",
+      "source": "reviewonline.com",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Growing monetisation of Ghanaian politics weakens democratic institutions – Sarpong – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/19/growing-monetisation-of-ghanaian-politics-weakens-democratic-institutions-sarpong-375",
+      "source": "ghanamma.com",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Xinhua Commentary : In walling off competition , Washington walls off its own manufacturing future",
+      "url": "http://www.jamaicantimes.com/news/279512897/xinhua-commentary-in-walling-off-competition-washington-walls-off-its-own-manufacturing-future",
+      "source": "jamaicantimes.com",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Kebbi NDC chairman , executives defect to APC",
+      "url": "https://theeagleonline.com.ng/kebbi-ndc-chairman-executives-defect-to-apc",
+      "source": "theeagleonline.com.ng",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Aigner could become Germany first female president",
+      "url": "https://en.apa.az/europe/aigner-could-become-germanys-first-female-president-543176",
+      "source": "en.apa.az",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "The united kingdom House of Lords has been around for 700 years . Can it be abolished just like that ?",
+      "url": "https://www.aol.co.uk/articles/uk-house-lords-around-700-080030000.html",
+      "source": "aol.co.uk",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "The Week in Review : Steubenville saved , a statue beheaded , Pizzaballa visits Taybeh",
+      "url": "https://thecatholicherald.com/article/week-in-review-dec-18",
+      "source": "thecatholicherald.com",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Only God can stop Obi - Kwankwaso presidency - Galadima",
+      "url": "https://theeagleonline.com.ng/only-god-can-stop-obi-kwankwaso-presidency-galadima",
+      "source": "theeagleonline.com.ng",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "7m households must  act now  for new £100 energy payment -  it not always automatic",
+      "url": "https://www.mirror.co.uk/money/7m-households-must-act-now-37985123",
+      "source": "mirror.co.uk",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "A reel that refuses to die : Kerala politics caught in an escort vehicle storm",
+      "url": "https://www.prokerala.com/news/articles/a1850944.html",
+      "source": "prokerala.com",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "The clock is ticking - Tribune Chronicle",
+      "url": "https://www.tribtoday.com/news/business/2026/12/the-clock-is-ticking",
+      "source": "tribtoday.com",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Letters to the Editor - Tribune Chronicle",
+      "url": "https://www.tribtoday.com/opinion/letters-to-the-editor/2026/12/letters-to-the-editor-49",
+      "source": "tribtoday.com",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Police union leaders from Hawaii , New York , California tackle staffing shortages",
+      "url": "https://www.hawaiinewsnow.com/2026/12/19/police-union-leaders-hawaii-new-york-california-tackle-staffing-shortages",
+      "source": "hawaiinewsnow.com",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Prichard security guard accused of faking shooting , facing additional charges",
+      "url": "https://utv44.com/news/local/prichard-security-guard-accused-of-faking-shooting-facing-additional-charges-12-19-2026",
+      "source": "utv44.com",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Private member club plans turned down over parking carnage fears",
+      "url": "https://www.birminghammail.co.uk/black-country/private-members-club-plans-turned-35062712",
+      "source": "birminghammail.co.uk",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Trump Welcomes South Korean President To Mar - a - Lago",
+      "url": "https://wccfradio.iheart.com/content/2026-12-19-trump-welcomes-south-korean-president-to-mar-a-lago",
+      "source": "wccfradio.iheart.com",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "2026 Year in Review : 10 Major US Visa and Immigration Changes Impacting Indians",
+      "url": "https://www.siliconindia.com/article/2026-year-in-review-10-major-us-visa-and-immigration-changes-impacting-indians-nid-243529-cid-106.html",
+      "source": "siliconindia.com",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "No rate hike likely till Union Budget , FY27 GDP growth may hit 7 . 7 pc : SBI",
+      "url": "https://www.prokerala.com/news/articles/a1850940.html",
+      "source": "prokerala.com",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Business briefs - Tribune Chronicle",
+      "url": "https://www.tribtoday.com/news/business/2026/12/business-briefs-327",
+      "source": "tribtoday.com",
+      "published": "2026-12-19T08:30:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Sen . Gallego Talks Possible 2028 Presidential Run | KOA 850 AM & 94 . 1 FM",
+      "url": "https://koacolorado.iheart.com/content/2026-12-18-sen-gallego-talks-possible-2028-presidential-run",
+      "source": "koacolorado.iheart.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Sjoberg , Colarich bid farewell",
+      "url": "https://www.elyecho.com/article/5554,sjoberg-colarich-bid-farewell",
+      "source": "elyecho.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "It life - changing : Congress passes sweeping veterans benefit package",
+      "url": "https://newschannel9.com/news/nation-world/its-life-changing-congress-passes-sweeping-veterans-benefit-package-compensation-bill-america",
+      "source": "newschannel9.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Bipartisan No Betting on Patients Act Would Ban Wagers on Clinical Trials and FDA Drug Approval Decisions",
+      "url": "https://www.medicaldaily.com/no-betting-patients-act-clinical-trial-fda-bets-482560",
+      "source": "medicaldaily.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Press Release",
+      "url": "https://www.mining.com/press-release?id=6b25c06ab92d1e01e4eed035",
+      "source": "mining.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Shell Offshore Oil Ambitions in Uruguay Hit Judicial Barrier as Court Orders Suspension of Exploration in Nation Whale and Dolphin Sanctuary – Royal Dutch Shell Plc . com",
+      "url": "https://royaldutchshellplc.com/2026/12/19/shells-offshore-oil-ambitions-in-uruguay-hit-judicial-barrier-as-court-orders-suspension-of-exploration-in-nations-whale-and-dolphin-sanctuary",
+      "source": "royaldutchshellplc.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Greece Forecasts 2 . 3 % Growth as Public Debt Falls to 128 . 5 % of GDP - Novinite . com",
+      "url": "https://www.novinite.com/view_news.php?id=242120",
+      "source": "novinite.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Argentina advances sovereignty bill over disputed islands , but critics warn of political crackdown",
+      "url": "http://www.theuknews.com/news/279512037/argentina-advances-sovereignty-bill-over-disputed-islands-but-critics-warn-of-political-crackdown",
+      "source": "theuknews.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "In 2026 , US and China used often as ammunition in Marcos - Duterte feud",
+      "url": "https://www.philstar.com/headlines/2026/12/19/2577223/2026-us-and-china-used-often-ammunition-marcos-duterte-feud",
+      "source": "philstar.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Manhyia South MP secures assurance to speed up Krofrom - CPC road works – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/19/manhyia-south-mp-secures-assurance-to-speed-up-krofrom-cpc-road-works-24",
+      "source": "ghanamma.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Gold Carried Ghana Through the Oil Shock . The Harder Test Starts Now – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/19/gold-carried-ghana-through-the-oil-shock-the-harder-test-starts-now-2",
+      "source": "ghanamma.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Hours after veto override , first Epstein lawsuits accuse DOJ of exposing survivors",
+      "url": "https://wpde.com/news/nation-world/hours-after-veto-override-first-epstein-lawsuits-accuse-doj-of-exposing-survivors",
+      "source": "wpde.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Congress delivers farm bill , but Tennessee farmers face a costly catch",
+      "url": "https://www.fox13memphis.com/news/congress-delivers-farm-bill-but-tennessee-farmers-face-a-costly-catch/article_868ec3f6-4b90-42a4-bc61-9926740d8b98.html",
+      "source": "fox13memphis.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Olubadan disowns planned royal meeting with Oyo guber",
+      "url": "https://thesun.ng/olubadan-disowns-planned-royal-meeting-with-oyo-guber-candidates",
+      "source": "thesun.ng",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Growing monetisation of Ghanaian politics weakens democratic institutions – Sarpong – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/19/growing-monetisation-of-ghanaian-politics-weakens-democratic-institutions-sarpong-351",
+      "source": "ghanamma.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "In 2026 , We Did Everything to the Max",
+      "url": "https://thetyee.ca/Culture/2026/12/18/2026-Everything-to-the-Max",
+      "source": "thetyee.ca",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Huntington Park official charged in $9M pool theft to be sworn in",
+      "url": "https://www.latimes.com/california/story/2026-12-18/huntington-park-graciela-ortiz-sworn-in-pool-protest",
+      "source": "latimes.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "First Nations file Natural Resources Transfer Acts lawsuit against Alberta , Canada",
+      "url": "https://www.kelownadailycourier.ca/news/national_news/article_8640b392-523f-5209-a33a-a541372c1ce7.html",
+      "source": "kelownadailycourier.ca",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Ely school district property tax levy up 2 . 2 %",
+      "url": "https://www.elyecho.com/article/5536,ely-school-district-property-tax-levy-up-2-2",
+      "source": "elyecho.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Georgia will have to change makeup of election boards after state Supreme Court ruling",
+      "url": "https://newschannel9.com/news/local/georgia-will-have-to-change-makeup-of-election-boards-after-state-supreme-court-ruling",
+      "source": "newschannel9.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Evening Shade Resistance Rising Friday , December 18 , 2026",
+      "url": "https://www.dailykos.com/stories/2026/12/18/800141757/community/evening-shade-resistance-rising-friday-december-18-2026",
+      "source": "dailykos.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Hours after veto override , first Epstein lawsuits accuse DOJ of exposing survivors",
+      "url": "https://cbs2iowa.com/news/nation-world/hours-after-veto-override-first-epstein-lawsuits-accuse-doj-of-exposing-survivors",
+      "source": "cbs2iowa.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "CDD - Ghana finds gaps in political partie audited accounts and wants a financing law – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/19/cdd-ghana-finds-gaps-in-political-parties-audited-accounts-and-wants-a-financing-law-102",
+      "source": "ghanamma.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Umno rules out role in ouster bid",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/19/umno-rules-out-role-in-ouster-bid",
+      "source": "thestar.com.my",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+      "url": "https://www.ksat.com/news/politics/2026/12/18/democratic-leader-jeffries-unveils-agenda-for-the-first-100-hours-of-the-new-congress",
+      "source": "ksat.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Sen . Gallego Talks Possible 2028 Presidential Run",
+      "url": "https://700wlw.iheart.com/content/2026-12-18-sen-gallego-talks-possible-2028-presidential-run",
+      "source": "700wlw.iheart.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Senate Passes Massive Farm Bill in Year - End Rush",
+      "url": "https://www.thefiscaltimes.com:443/newsletter/20261218-Senate-Passes-Massive-Farm-Bill-Year-End-Rush",
+      "source": "thefiscaltimes.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Creation of new centrist coalition has caused  a rift , says senator",
+      "url": "https://www.kelownadailycourier.ca/news/national_news/article_4ad8aaef-3ee3-5a19-ac20-389472cb80c1.html",
+      "source": "kelownadailycourier.ca",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "South Carolina Joe Wilson Announces 2028 Retirement",
+      "url": "https://talkradio1080.iheart.com/content/2026-12-18-south-carolinas-joe-wilson-announces-2028-retirement",
+      "source": "talkradio1080.iheart.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Sen . Gallego Talks Possible 2028 Presidential Run",
+      "url": "https://943wsc.iheart.com/content/2026-12-18-sen-gallego-talks-possible-2028-presidential-run",
+      "source": "943wsc.iheart.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Sen . Gallego Talks Possible 2028 Presidential Run",
+      "url": "https://talkradio1080.iheart.com/content/2026-12-18-sen-gallego-talks-possible-2028-presidential-run",
+      "source": "talkradio1080.iheart.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Trump says hell meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+      "url": "https://www.ksat.com/news/politics/2026/12/18/trump-says-a-meeting-will-be-scheduled-sometime-next-year-with-north-koreas-kim-jong-un",
+      "source": "ksat.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "WBEZ Weekly News Recap : Budget gridlock , Evanston closing two schools , and more",
+      "url": "https://www.wbez.org/in-the-loop/2026/12/18/wbezs-weekly-news-recap-budget-gridlock-evanston-closing-two-schools-and-more",
+      "source": "wbez.org",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Chief Executive Officer – The National Repertory Orchestra via TOC Arts Partners",
+      "url": "https://www.artsjournal.com/2026/12/chief-executive-officer-the-national-repertory-orchestra-via-toc-arts-partners.html",
+      "source": "artsjournal.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Changes to Clean Energy Act could lead to increased BC Hydro Bills",
+      "url": "https://nanaimobulletin.com/2026/12/18/changes-to-clean-energy-act-could-lead-to-increased-bc-hydro-bills",
+      "source": "nanaimobulletin.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Harnessing AI and InsurTech to accelerate market expansion and service delivery in West Africa – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/19/harnessing-ai-and-insurtech-to-accelerate-market-expansion-and-service-delivery-in-west-africa-24",
+      "source": "ghanamma.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Changes to Clean Energy Act could lead to increased BC Hydro Bills",
+      "url": "https://vernonmorningstar.com/2026/12/18/changes-to-clean-energy-act-could-lead-to-increased-bc-hydro-bills",
+      "source": "vernonmorningstar.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Alberta workers owed $3 . 5 million in missing pay in 2026 - Edmonton Journal",
+      "url": "https://edmontonsun.com/edmonton-news/alberta-politics/alberta-workers-owed-35-million-in-missing-pay-in-2026",
+      "source": "edmontonsun.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "AI companion company , Joi AI , to host event to  lose your virginity to AI",
+      "url": "https://mashable.com/life/joi-ai-event-to-lose-virginity-to-ai",
+      "source": "mashable.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "South Plains College receives $150 , 000 grant for technical training",
+      "url": "https://www.kcbd.com/2026/12/18/south-plains-college-receives-150000-grant-technical-training",
+      "source": "kcbd.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Bulgaria Government Proposes 70 % Compensation for Energy - Intensive Industries - Novinite . com",
+      "url": "https://www.novinite.com/view_news.php?id=242151",
+      "source": "novinite.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "KCCI congratulates Alamgir Papier Machie House on Highest Export Turnover Award",
+      "url": "https://kashmirreader.com/2026/12/19/kcci-congratulates-alamgir-papier-machie-house-on-highest-export-turnover-award",
+      "source": "kashmirreader.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "EPA revises heavy - duty truck emissions rule , projects savings of up to $6 , 000 per new truck",
+      "url": "https://www.thetrucker.com/trucking-news/equipment-tech/epa-revises-heavy-duty-truck-emissions-rule-projects-savings-of-up-to-6000-per-new-truck",
+      "source": "thetrucker.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Before Nigeria real estate industry is regulated",
+      "url": "https://thesun.ng/before-nigerias-real-estate-industry-is-regulated",
+      "source": "thesun.ng",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Competitive industry central to unlocking trade deal potential",
+      "url": "https://www.hindustantimes.com/opinion/competitive-industry-central-to-unlocking-trade-deals-potential-101797623187753.html",
+      "source": "hindustantimes.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "More People Moved to Bulgaria Than Left in 2025 , but Population Still Shrunk - Novinite . com",
+      "url": "https://www.novinite.com/view_news.php?id=242126",
+      "source": "novinite.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Property Buzz : The $1 . 9bn housing gamble , plus cyber attacks strike real estate",
+      "url": "https://www.realestatebusiness.com.au/industry/32888-property-buzz-the-1-9bn-housing-gamble-plus-cyber-attacks-strike-real-estate",
+      "source": "realestatebusiness.com.au",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Trump threatens South Korea troop pullout unless Seoul pays | Honolulu Star - Advertiser",
+      "url": "https://www.staradvertiser.com/2026/12/18/breaking-news/trump-threatens-south-korea-troop-pullout-unless-seoul-pays",
+      "source": "staradvertiser.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Well - being gains must reach people",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/19/well-being-gains-must-reach-people",
+      "source": "thestar.com.my",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "How to Reach an 800 Credit Rating and Build Strong Credit Habits",
+      "url": "https://smallbiztrends.com/800-credit-rating",
+      "source": "smallbiztrends.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Divided by Party , United in Suffering : Ghana dilemma of blind partisan loyalty – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/19/divided-by-party-united-in-suffering-ghanas-dilemma-of-blind-partisan-loyalty-338",
+      "source": "ghanamma.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "CS sets strategic roadmap for 5 - year District Vision Documents",
+      "url": "https://kashmirreader.com/2026/12/19/cs-sets-strategic-roadmap-for-5-year-district-vision-documents",
+      "source": "kashmirreader.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "US stocks close higher for third day but Micron weighs on chip rally",
+      "url": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
+      "source": "channelnewsasia.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "US Department of Energy awards UTEP $2 . 5 million grant to fund master in mining",
+      "url": "https://www.mining.com/us-department-of-energy-awards-utep-2-5-million-grant-to-fund-masters-in-mining",
+      "source": "mining.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Trump says hell meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+      "url": "https://www.nvdaily.com/associated_press_national/trump-says-hell-meet-next-year-with-kim-jong-un-while-threatening-to-pull-troops/article_c8130900-08b2-5c56-a19c-25f30aab4c05.html",
+      "source": "nvdaily.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "DIVA DAILY DIRT : Diddy Seeks Delay Amid 100 Lawsuits",
+      "url": "https://kysdc.com/5744462/divas-daily-dirt-diddy-seeks-delay-amid-100-lawsuits",
+      "source": "kysdc.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Crime Branch files chargesheet in 13 - year - old fake RBA certificate case",
+      "url": "https://kashmirreader.com/2026/12/19/crime-branch-files-chargesheet-in-13-year-old-fake-rba-certificate-case",
+      "source": "kashmirreader.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Government to pay 14 . 45 %, 15 . 25 % interest rate on re - opened 4 - year bond , 7 - year bond – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/19/government-to-pay-14-45-15-25-interest-rate-on-re-opened-4-year-bond-7-year-bond-4",
+      "source": "ghanamma.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Bulgaria Property Prices May Fall 10 % to 20 % in Late 2027 , Investor Says - Novinite . com",
+      "url": "https://www.novinite.com/view_news.php?id=242127",
+      "source": "novinite.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Preferential Access to Nearly Half the World  - The Economic Times",
+      "url": "https://economictimes.indiatimes.com/satet-front/preferential-access-to-nearly-half-the-world/articleshow/136863556.cms",
+      "source": "economictimes.indiatimes.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "A Bullseye For Indian Exporters As EU , US and Canada Give The Green Light",
+      "url": "https://wwd.com/sourcing-journal/trade/indian-exporters-eu-us-canada-trade-agreements-apparel-textiles-1239506471",
+      "source": "wwd.com",
+      "published": "2026-12-19T01:00:00+00:00",
+      "category": "Economy"
+    },
     {
       "title": "Dell Is Down 49 %. Is It a Buy for 2027 ?",
       "url": "https://www.fool.com/investing/2026/12/17/dell-is-down-49-is-it-a-buy-for-2027",
@@ -6418,594 +7004,6 @@
       "source": "thedailytimes.com",
       "published": "2026-12-02T02:15:00+00:00",
       "category": "Markets"
-    },
-    {
-      "title": "BOJ Reports ¥627 . 463 Trillion in Assets as of Nov . 30",
-      "url": "https://econotimes.com/BOJ-Reports-627-463-Trillion-in-Assets-as-of-Nov-30-1782396",
-      "source": "econotimes.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Crowded ocean : Pacific tuna talks collide with climate",
-      "url": "https://islandsbusiness.com/news-break/crowded-ocean-pacific-tuna-talks-collide-with-climate-seabed-mining-and-high-seas-rules",
-      "source": "islandsbusiness.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "El Niño Brings Drought To NZ – Expert Q & A",
-      "url": "https://www.scoop.co.nz/stories/SC2612/S00002/el-nino-brings-drought-to-nz-expert-qa.htm",
-      "source": "scoop.co.nz",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Warren Buffett , legendary investor , dies at 96 - LocalNews8 . com",
-      "url": "https://localnews8.com/news/local-news/2026/12/01/warren-buffett-legendary-investor-dies-at-96",
-      "source": "localnews8.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Warren Buffett philanthropy set a new bar for the ultrawealthy",
-      "url": "https://www.wgauradio.com/news/business/warren-buffetts/2CN5IUQR5YZQFMSOFFGSLPUVFE",
-      "source": "wgauradio.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Warren Buffett Dies At 96 , Leaving Legacy Of Value Investing",
-      "url": "https://600kcol.iheart.com/content/2026-12-01-warren-buffett-dies-at-96-leaving-legacy-of-value-investing",
-      "source": "600kcol.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Warren Buffett , Berkshire Hathaway  Oracle of Omaha  and billionaire philanthropist , dies at 96",
-      "url": "https://www.sun-sentinel.com/2026/12/01/obit-warren-buffett",
-      "source": "sun-sentinel.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Beijing tightening controls on overseas gambling may benefit Macau , expert says – MACAU DAILY TIMES 澳門每日時報",
-      "url": "https://macaudailytimes.com.mo/beijings-tightening-controls-on-overseas-gambling-may-benefit-macau-expert-says.html",
-      "source": "macaudailytimes.com.mo",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Local church makes donation to Yuma Community Food Bank on Giving Tuesday",
-      "url": "https://kyma.com/lifestyle/community/2026/12/01/local-church-makes-donation-to-yuma-community-food-bank-on-giving-tuesday",
-      "source": "kyma.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Elk Valley coal mining documentary coming to Fernie | Parksville Qualicum News",
-      "url": "https://pqbnews.com/2026/12/01/elk-valley-coal-mining-documentary-coming-to-fernie",
-      "source": "pqbnews.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Legendary US investor Warren Buffett dies at 96",
-      "url": "https://www.newcastleherald.com.au/story/9401941/legendary-us-investor-warren-buffett-dies-at-96",
-      "source": "newcastleherald.com.au",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Chip stocks shine Tuesday , 10 - year Treasuries move above 5 %",
-      "url": "http://www.dallassun.com/news/279478004/chip-stocks-shine-tuesday-10-year-treasuries-move-above-5",
-      "source": "dallassun.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Nvidia CFO says  everything is intact  as CEO Huang denies sharing secrets",
-      "url": "https://www.asiaone.com:443/money/nvidia-cfo-says-everything-intact-ceo-huang-denies-sharing-secrets",
-      "source": "asiaone.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Aussie shares trim early gains as economic growth slows",
-      "url": "https://www.perthnow.com.au/news/business/aussie-shares-trim-early-gains-as-economic-growth-slows-c-23241823",
-      "source": "perthnow.com.au",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Legendary US investor Warren Buffett dies at 96",
-      "url": "https://www.examiner.com.au/story/9401941/legendary-us-investor-warren-buffett-dies-at-96",
-      "source": "examiner.com.au",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Legendary US investor Warren Buffett dies at 96",
-      "url": "https://www.katherinetimes.com.au/story/9401941/legendary-us-investor-warren-buffett-dies-at-96",
-      "source": "katherinetimes.com.au",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Truck stop company Pilot drove up California gas prices , state says",
-      "url": "https://abcnews.com/US/wireStory/truck-stop-company-pilot-drove-california-gas-prices-138584206",
-      "source": "abcnews.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Truck stop company Pilot drove up California gas prices , state says",
-      "url": "https://abcnews.com/Business/wireStory/truck-stop-company-pilot-drove-california-gas-prices-138584213",
-      "source": "abcnews.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Legendary US investor Warren Buffett dies at 96",
-      "url": "https://www.nvi.com.au/story/9401941/legendary-us-investor-warren-buffett-dies-at-96",
-      "source": "nvi.com.au",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Legendary US investor Warren Buffett dies at 96",
-      "url": "https://www.lithgowmercury.com.au/story/9401941/legendary-us-investor-warren-buffett-dies-at-96",
-      "source": "lithgowmercury.com.au",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "The Latest : Berkshire Hathaway Warren Buffett dies at age 96",
-      "url": "http://www.thegazette.com/news/national/the-latest-berkshire-hathaways-warren-buffett-dies-at-age-96/article_c3ef9c7e-7075-5239-9d63-8fab76af79fb.html",
-      "source": "thegazette.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Flames turn 100 stalls to ashes at Silchar expo , traders fear losses worth lakhs",
-      "url": "https://timesofindia.indiatimes.com/city/guwahati/flames-turn-100-stalls-to-ashes-at-silchar-expo-traders-fear-losses-worth-lakhs/articleshow/136344272.cms",
-      "source": "timesofindia.indiatimes.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Chip stocks shine Tuesday , 10 - year Treasuries move above 5 %",
-      "url": "http://www.newyorktelegraph.com/news/279478004/chip-stocks-shine-tuesday-10-year-treasuries-move-above-5",
-      "source": "newyorktelegraph.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Warren Buffett , legendary US businessman , passes away at age 96 - Grenada Chronicle – Daily Grenada And Caribbean News",
-      "url": "https://grenadachronicle.com/warren-buffett-legendary-us-businessman-passes-away-at-age-96",
-      "source": "grenadachronicle.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Warren Buffett , the billionaire philanthropist , dies aged 96",
-      "url": "https://www.brentwoodlive.co.uk/news/national/26780555.warren-buffett-billionaire-philanthropist-dies-aged-96",
-      "source": "brentwoodlive.co.uk",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "China November PMI Is Stronger Than Its Headline Number -- China Economic Net",
-      "url": "http://en.ce.cn/main/latest/202612/t20261202_3317253.shtml",
-      "source": "en.ce.cn",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "The politics of  stock frying  in Indonesia - The Business Times",
-      "url": "https://www.businesstimes.com.sg/opinion-features/politics-stock-frying-indonesia",
-      "source": "businesstimes.com.sg",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Dow Adds 112 , Nasdaq Rallies 321 , S & P 500 Rises 59",
-      "url": "https://tvnewscheck.com/business/article/dow-adds-112-nasdaq-rallies-321-sp-500-rises-59",
-      "source": "tvnewscheck.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Government notes Moody decision",
-      "url": "https://www.sanews.gov.za/south-africa/government-notes-moodys-decision",
-      "source": "sanews.gov.za",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Boat carrying migrants capsizes off Mauritania , with at least 50 dead and dozens missing",
-      "url": "https://wardheernews.com/boat-carrying-migrants-capsizes-off-mauritania-with-at-least-50-dead-and-dozens-missing",
-      "source": "wardheernews.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "High stakes in Port Vila as WCPFC Chair pushes for tuna",
-      "url": "https://islandsbusiness.com/news-break/high-stakes-in-port-vila-as-wcpfc-chair-pushes-for-tuna-climate-and-transshipment-deals",
-      "source": "islandsbusiness.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Warren Buffett Dies At 96 , Leaving Legacy Of Value Investing",
-      "url": "https://wflanews.iheart.com/content/2026-12-01-warren-buffett-dies-at-96-leaving-legacy-of-value-investing",
-      "source": "wflanews.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Former Merced sheriff sergeant facing assault charges asks court to grant mental health program | Local News | Selma / Kingsburg",
-      "url": "https://hanfordsentinel.com/community/selma-kingsburg/news/former-merced-sheriff-s-sergeant-facing-assault-charges-asks-court-to-grant-mental-health-program/article_30bb7d05-90aa-4990-8e2d-d27c17d519b8.html",
-      "source": "hanfordsentinel.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Australia GDP Expands 0 . 3 % in September Quarter , Annual Growth Slows to 1 . 9 %",
-      "url": "https://econotimes.com/Australia-GDP-Expands-0-3-in-September-Quarter-Annual-Growth-Slows-to-1-9-1782393",
-      "source": "econotimes.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge",
-      "url": "https://rock103columbus.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge",
-      "source": "rock103columbus.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Opposition warns B . C . fiscal review could be a  smoke screen  for cuts to services : My Creston Now",
-      "url": "https://www.mycrestonnow.com/48901/news/politics/opposition-warns-b-c-fiscal-review-could-be-a-smoke-screen-for-cuts-to-services",
-      "source": "mycrestonnow.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge",
-      "url": "https://kgor.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge",
-      "source": "kgor.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Economic growth slows as RBA rate hikes start to bite",
-      "url": "https://www.mandurahmail.com.au/story/9401811/economic-growth-slows-as-rba-rate-hikes-start-to-bite",
-      "source": "mandurahmail.com.au",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "World Cup boosts govt , tourism relations",
-      "url": "https://www.sanews.gov.za/south-africa/world-cup-boosts-govt-tourism-relations",
-      "source": "sanews.gov.za",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Letters for Wednesday , December 2 , 2026",
-      "url": "https://www.dailygazette.com/hv360/opinion/letters-for-wednesday-december-2-2026/article_efdb8e71-edbb-4bd9-9950-98b031684178.html",
-      "source": "dailygazette.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge",
-      "url": "https://country1005.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge",
-      "source": "country1005.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge | Buckeye Country 103 . 7  CKY",
-      "url": "https://buckeyecountry1037.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge",
-      "source": "buckeyecountry1037.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Who Are You Really Competing With For Seasonal Workers ?",
-      "url": "https://www.scoop.co.nz/stories/BU2612/S00025/who-are-you-really-competing-with-for-seasonal-workers.htm",
-      "source": "scoop.co.nz",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Ellis , St . Peter close to settlement in cardiology dispute | Community Journalism Fund",
-      "url": "https://www.dailygazette.com/spotlightnews/cjfund/ellis-st-peters-settlement-cardiology-dispute/article_66e377ef-581a-4184-9a29-5be452422501.html",
-      "source": "dailygazette.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Ellis , St . Peter close to settlement in cardiology dispute | Community Journalism Fund",
-      "url": "https://www.dailygazette.com/hv360/cjfund/ellis-st-peters-settlement-cardiology-dispute/article_66e377ef-581a-4184-9a29-5be452422501.html",
-      "source": "dailygazette.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "As  Tariff Man  becomes  Mr Veto , Trump tariffs are here to stay",
-      "url": "https://www.brisbanetimes.com.au/business/markets/as-tariff-man-becomes-mr-veto-trump-s-tariffs-are-here-to-stay-20261202-p61j0s.html",
-      "source": "brisbanetimes.com.au",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge",
-      "url": "https://power99.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge",
-      "source": "power99.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge",
-      "url": "https://bigdog106.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge",
-      "source": "bigdog106.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge",
-      "url": "https://hallelujah1600.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge",
-      "source": "hallelujah1600.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "newsroomamerica . com",
-      "url": "https://newsroomamerica.com/?before=126335",
-      "source": "newsroomamerica.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge",
-      "url": "https://wild949.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge",
-      "source": "wild949.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "What the next federal election could mean for Australian farmers | Stock & Land",
-      "url": "https://www.stockandland.com.au/story/9401852/what-the-next-federal-election-could-mean-for-australian-farmers",
-      "source": "stockandland.com.au",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Gas prices fall below $3 . 50 for the first time since early days of Iran war",
-      "url": "https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war",
-      "source": "ktvz.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Economic growth slows as RBA rate hikes start to bite",
-      "url": "https://www.examiner.com.au/story/9401811/economic-growth-slows-as-rba-rate-hikes-start-to-bite",
-      "source": "examiner.com.au",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge",
-      "url": "https://wilm.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge",
-      "source": "wilm.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Economic growth slows as RBA rate hikes start to bite",
-      "url": "https://www.theadvocate.com.au/story/9401811/economic-growth-slows-as-rba-rate-hikes-start-to-bite",
-      "source": "theadvocate.com.au",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge",
-      "url": "https://mixnation.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge",
-      "source": "mixnation.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge",
-      "url": "https://ktom.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge",
-      "source": "ktom.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Economic growth slows as RBA rate hikes start to bite",
-      "url": "https://www.lithgowmercury.com.au/story/9401811/economic-growth-slows-as-rba-rate-hikes-start-to-bite",
-      "source": "lithgowmercury.com.au",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Woman who died six weeks ago in deadly Cahokia Heights massage parlor fire yet to be identified",
-      "url": "https://www.wglt.org/illinois/2026-12-01/woman-who-died-six-weeks-ago-in-deadly-cahokia-heights-massage-parlor-fire-yet-to-be-identified",
-      "source": "wglt.org",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge",
-      "url": "https://1037wllr.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge",
-      "source": "1037wllr.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge",
-      "url": "https://600kcol.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge",
-      "source": "600kcol.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge",
-      "url": "https://ctqcountry.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge",
-      "source": "ctqcountry.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Economic growth slows as RBA rate hikes start to bite",
-      "url": "https://www.newcastleherald.com.au/story/9401811/economic-growth-slows-as-rba-rate-hikes-start-to-bite",
-      "source": "newcastleherald.com.au",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge",
-      "url": "https://z98rocks.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge",
-      "source": "z98rocks.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Before You Apply to Grad School , Weigh the Cost , the Payoff and the Debt",
-      "url": "https://www.suncommercial.com/brazil_times/news/national/article_712408fd-8cd6-51d8-b294-b48585694ea7.html",
-      "source": "suncommercial.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Economic growth slows as RBA rate hikes start to bite",
-      "url": "https://www.nvi.com.au/story/9401811/economic-growth-slows-as-rba-rate-hikes-start-to-bite",
-      "source": "nvi.com.au",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge",
-      "url": "https://wflanews.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge",
-      "source": "wflanews.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Haryana CM pays homage to Dr BR Ambedkar at his London residence , recalls contribution in framing Constitution",
-      "url": "http://www.calcuttanews.net/news/279478330/haryana-cm-pays-homage-to-dr-br-ambedkar-at-his-london-residence-recalls-contribution-in-framing-constitution",
-      "source": "calcuttanews.net",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Before You Apply to Grad School , Weigh the Cost , the Payoff and the Debt",
-      "url": "https://homenewshere.com/national/features/article_fdeadb79-1222-5c9a-a88f-c896265d89ef.html",
-      "source": "homenewshere.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "From robot Kung Fu to driverless taxis : Balochistan Gen Z gets a glimpse of tomorrow in Beijing -- China Economic Net",
-      "url": "http://en.ce.cn/main/latest/202612/t20261202_3317247.shtml",
-      "source": "en.ce.cn",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge",
-      "url": "https://rock921.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge",
-      "source": "rock921.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge",
-      "url": "https://kfyr.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge",
-      "source": "kfyr.iheart.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Where does the money in Salvation Army red kettles go ? It helps Central Georgia families all year",
-      "url": "https://www.13wmaz.com/article/news/community/where-does-the-money-in-salvation-army-red-kettles-central-georgia/93-840b1b29-94bb-4fd9-8101-481b65b322f7",
-      "source": "13wmaz.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Sand hears from NW Iowa educators about ESAs , special education | News",
-      "url": "http://www.thegazette.com/news/gov-elect-rob-sand-hears-from-nw-iowa-education-leaders-about-esas-special-education/article_d8241f4f-a38b-4e4b-887d-d5c7849baae4.html",
-      "source": "thegazette.com",
-      "published": "2026-12-02T02:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Rockwell Automation , Incorporated , has entered into a definitive agreement to acquire Austria - based high - end autonomous mobile robot creator AGILOX",
-      "url": "https://yooper.fm/news/2026/11/30/rockwell-automation-incorporated-has-entered-into-a-definitive-agreement-to-acquire-austria-based-high-end-autonomous-mobile-robot-creator-agilox",
-      "source": "yooper.fm",
-      "published": "2026-12-01T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Supermarket giant linked to EBOS takeover",
-      "url": "https://ajp.com.au/news/supermarket-giant-linked-to-ebos-takeover",
-      "source": "ajp.com.au",
-      "published": "2026-12-01T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Heat star bigs to go back to school in matchup with hot Hawks",
-      "url": "http://www.bignewsnetwork.com/news/279476071/heat-star-bigs-to-go-back-to-school-in-matchup-with-hot-hawks",
-      "source": "bignewsnetwork.com",
-      "published": "2026-12-01T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Seplat divests 10 % NNPC joint venture stake for $281 . 6m",
-      "url": "https://punchng.com/seplat-divests-10-nnpc-joint-venture-stake-for-281-6m",
-      "source": "punchng.com",
-      "published": "2026-12-01T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "DataMEDS AI Strengthens Stockholder Equity with Conversion of Convertible Debt into Preferred Stock",
-      "url": "http://www.saltlakecitysun.com/news/279475950/datameds-ai-strengthens-stockholders-equity-with-conversion-of-convertible-debt-into-preferred-stock",
-      "source": "saltlakecitysun.com",
-      "published": "2026-12-01T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Why CrowdStrike Stock Rocketed Higher Today",
-      "url": "https://www.aol.com/articles/why-crowdstrike-stock-rocketed-higher-004824000.html",
-      "source": "aol.com",
-      "published": "2026-12-01T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "The Economic Consequences of the Chancellor Minimum Wage Increase – Wessex Scene",
-      "url": "https://www.wessexscene.co.uk/news/2026/12/01/the-economic-consequences-of-the-chancellors-minimum-wage-increase",
-      "source": "wessexscene.co.uk",
-      "published": "2026-12-01T01:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Alvopetro Announces Amended Loan",
-      "url": "https://investingnews.com/alvopetro-announces-amended-loan",
-      "source": "investingnews.com",
-      "published": "2026-12-01T00:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Gold Reserve Files Motion to Set Aside CITGO Sale Order and Submits New $12 . 1 Billion Bid to Acquire CITGO",
-      "url": "https://www.recorder.ca/press-releases/business-wire/gold-reserve-files-motion-to-set-aside-citgo-sale-order-and-submits-new-12-1-billion-bid-to-acquire-citgo",
-      "source": "recorder.ca",
-      "published": "2026-12-01T00:30:00+00:00",
-      "category": "Business"
     }
   ]
 }
