@@ -1,12 +1,361 @@
 {
-  "updated": "2026-12-24T13:56+00:00",
+  "updated": "2026-12-24T22:57+00:00",
   "errors": [
     "Markets: HTTPError",
     "Business: HTTPError",
-    "Politics: HTTPError",
-    "Economy: HTTPError"
+    "Politics: HTTPError"
   ],
   "stories": [
+    {
+      "title": "Investments worth Rs 10 lakh crore realised in MP : CM Yadav",
+      "url": "https://www.prokerala.com/news/articles/a1853252.html",
+      "source": "prokerala.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Uttarakhand CM Dhami inaugurates , lays foundation stones for 17 projects worth Rs 984 . 16 crore in Paui Garhwal",
+      "url": "http://www.indiagazette.com/news/279523077/uttarakhand-cm-dhami-inaugurates-lays-foundation-stones-for-17-projects-worth-rs-98416-crore-in-paui-garhwal",
+      "source": "indiagazette.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Letter : Corps is following sound science on Mississippi River dredging",
+      "url": "https://cdispatch.com/opinions/letter-corps-is-following-sound-science-on-mississippi-river-dredging",
+      "source": "cdispatch.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "New £210 charge for thousands of drivers in cars registered after 2017",
+      "url": "https://www.birminghammail.co.uk/motoring/motoring-news/new-210-charge-thousands-drivers-35083021",
+      "source": "birminghammail.co.uk",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Bilawal backs devolution by consensus , links new provinces",
+      "url": "https://www.pakistantoday.com.pk/2026/12/24/bilawal-backs-devolution-by-consensus-links-new-provinces-to-provincial-resolutions",
+      "source": "pakistantoday.com.pk",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "The income needed to buy a home in 2027 – and how every state stacks up",
+      "url": "https://www.ktvu.com/news/realtor-com-income-needed-buy-home-2027",
+      "source": "ktvu.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Food price spikes to stoke inflation",
+      "url": "https://www.philstar.com/business/2026/12/25/2578977/food-price-spikes-stoke-inflation",
+      "source": "philstar.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
+      "url": "http://www.parisguardian.com/news/279522504/us-fed-likely-to-raise-interest-rates-twice-in-early-2027-tighter-policy-could-weigh-on-emerging-markets-ey-parthenon-chief-economist",
+      "source": "parisguardian.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "How BAD Is Adam Schiff at Math ? Blaming Trump for  Home Alone 2  Ice Cream Sundae BAD ( and LOL )",
+      "url": "https://twitchy.com/samj/2026/12/24/schiff-ice-cream-home-alone-2-n2435706",
+      "source": "twitchy.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "ICE Conducts STEM OPT Employer Inspections , Warns Of Visa Revocations And Penalties",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/ice-conducts-stem-opt-employer-inspections-warns-of-visa-revocations-and-penalties-2017153",
+      "source": "deccanchronicle.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Trump signs bill that protects farmers and delays food aid cuts",
+      "url": "https://www.columbian.com/news/2026/dec/24/trump-signs-bill-that-protects-farmers-and-delays-food-aid-cuts",
+      "source": "columbian.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Divided by Party , United in Suffering : Ghana dilemma of blind partisan loyalty – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/24/divided-by-party-united-in-suffering-ghanas-dilemma-of-blind-partisan-loyalty-655",
+      "source": "ghanamma.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
+      "url": "http://www.milwaukeesun.com/news/279522504/us-fed-likely-to-raise-interest-rates-twice-in-early-2027-tighter-policy-could-weigh-on-emerging-markets-ey-parthenon-chief-economist",
+      "source": "milwaukeesun.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Three brothers laughed after breaking a man leg in brutal attack outside his home",
+      "url": "https://www.walesonline.co.uk/news/wales-news/three-brothers-laughed-after-breaking-35097511",
+      "source": "walesonline.co.uk",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Will Stocks Start 2027 Strong ? Here What 25 Years of S & P 500 History Suggests",
+      "url": "https://www.aol.com/articles/stocks-start-2027-strong-heres-160902000.html",
+      "source": "aol.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
+      "url": "http://www.irishsun.com/news/279522504/us-fed-likely-to-raise-interest-rates-twice-in-early-2027-tighter-policy-could-weigh-on-emerging-markets-ey-parthenon-chief-economist",
+      "source": "irishsun.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Christmas spending to rise by 3 . 7 % in Ireland",
+      "url": "http://www.irishsun.com/news/279521155/christmas-spending-to-rise-by-3-7-in-ireland",
+      "source": "irishsun.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Home shoppers have options with sharply higher mortgage rates",
+      "url": "https://www.canoncitydailyrecord.com/2026/12/24/navigating-higher-mortgage-rates",
+      "source": "canoncitydailyrecord.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Fed favored inflation measure shows prices climbed 3 . 8 % last month , above central bank target",
+      "url": "https://www.phillytrib.com/news/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-central-banks-target/article_a1a45880-7b44-4489-9c2e-b75e30adb5f1.html",
+      "source": "phillytrib.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Scan here for prices : Holiday catalogs keep shoppers guessing about costs",
+      "url": "https://www.columbian.com/news/2026/dec/24/scan-here-for-prices-holiday-catalogs-keep-shoppers-guessing-about-costs",
+      "source": "columbian.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Housing market under pressure from Bank of Canada rate hikes in 2027",
+      "url": "https://toronto.citynews.ca/2026/12/24/housing-market-under-pressure-from-bank-of-canada-rate-hikes-in-2027",
+      "source": "toronto.citynews.ca",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Tajikistan economy grows 8 . 5 pct in 2026",
+      "url": "http://www.centralasiatimes.com/news/279522650/tajikistan-economy-grows-85-pct-in-2026",
+      "source": "centralasiatimes.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "RBI consolidates 10 digital payment circulars into single regulatory framework , covers FASTag , UPI and QR codes",
+      "url": "http://www.irishsun.com/news/279523067/rbi-consolidates-10-digital-payment-circulars-into-single-regulatory-framework-covers-fastag-upi-and-qr-codes",
+      "source": "irishsun.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "MDR on UPI Payments Deferred",
+      "url": "https://www.deccanchronicle.com/business/mdr-on-upi-payments-deferred-2017104",
+      "source": "deccanchronicle.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Mutharika to speak to Malawians at  appropriate time",
+      "url": "https://www.malawivoice.com/2026/12/24/mutharika-to-speak-to-malawians-at-appropriate-time",
+      "source": "malawivoice.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "California Prediction Markets : Best Promos and Apps in California",
+      "url": "https://www.rotowire.com/news/california-prediction-markets-best-promos-and-apps-in-california-153306",
+      "source": "rotowire.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "More Money in Economy May Not Push Up Inflation , Finds RBI Study",
+      "url": "https://www.deccanchronicle.com/business/economics/more-money-in-economy-may-not-push-up-inflation-finds-rbi-study-2017157",
+      "source": "deccanchronicle.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Christmas outfits lose appeal as Kumasi tailors turn to sewing school uniforms",
+      "url": "https://www.myjoyonline.com/christmas-outfits-lose-appeal-as-kumasi-tailors-turn-to-sewing-school-uniforms",
+      "source": "myjoyonline.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Pulse List : 6 major political controversies that dominated Ghana in 2026 – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/24/pulse-list-6-major-political-controversies-that-dominated-ghana-in-2026-214",
+      "source": "ghanamma.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "U . S . Companies Quietly Revisit DEI as Political Pressure Eases",
+      "url": "https://www.cpapracticeadvisor.com/2026/12/24/u-s-companies-quietly-revisit-dei-as-political-pressure-eases/196721",
+      "source": "cpapracticeadvisor.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Markets slide nearly 1 % as IT , FMCG stocks lead sell - off ; Sensex falls 780 points",
+      "url": "http://www.milwaukeesun.com/news/279522505/markets-slide-nearly-1-as-it-fmcg-stocks-lead-sell-off-sensex-falls-780-points",
+      "source": "milwaukeesun.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Dow jumps 400 points , Wall Street on track for winning week as investors bet on Santa rally",
+      "url": "https://www.aol.com/articles/dow-jumps-400-points-wall-160424000.html",
+      "source": "aol.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Why should ordinary people suffer due to AL men vandalism ?",
+      "url": "https://www.thedailystar.net/opinion/editorial/news/why-should-ordinary-people-suffer-due-al-mens-vandalism-4368766",
+      "source": "thedailystar.net",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Column : A $25 Federal Minimum Wage Would Do More Harm Than Good",
+      "url": "https://www.cpapracticeadvisor.com/2026/12/24/column-a-25-federal-minimum-wage-would-do-more-harm-than-good/196718",
+      "source": "cpapracticeadvisor.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "US manufacturing rebounds as industry optimism hits a four - year high",
+      "url": "https://www.ktvh.com/us-news/us-manufacturing-rebounds-to-pre-pandemic-employment-levels-as-industry-optimism-hits-a-four-year-high",
+      "source": "ktvh.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "OTECH LAUNCHES NEW DATA CENTER AS OMANTEL GROUP ACCELERATES DIGITAL INFRASTRUCTURE INVESTMENTS",
+      "url": "https://edmontonsun.com/press-releases/globe-newswire/otech-launches-new-data-center-as-omantel-group-accelerates-digital-infrastructure-investments",
+      "source": "edmontonsun.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Inflation drop to 5 % is average , not across - the - board price cuts – NDC Communicator – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/24/inflation-drop-to-5-is-average-not-across-the-board-price-cuts-ndc-communicator-4",
+      "source": "ghanamma.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Florida Prediction Markets : Best Promos and Apps in Florida",
+      "url": "https://www.rotowire.com/news/florida-prediction-markets-best-promos-and-apps-in-florida-153307",
+      "source": "rotowire.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "RBI consolidates 10 digital payment circulars into single regulatory framework , covers FASTag , UPI and QR codes",
+      "url": "http://www.indiagazette.com/news/279523067/rbi-consolidates-10-digital-payment-circulars-into-single-regulatory-framework-covers-fastag-upi-and-qr-codes",
+      "source": "indiagazette.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Restaurant 2026 review of the year",
+      "url": "https://www.restaurantonline.co.uk/Article/2026/12/22/restaurants-2026-review-of-the-year",
+      "source": "restaurantonline.co.uk",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "RBI consolidates 10 digital payment circulars into single regulatory framework , covers FASTag , UPI and QR codes",
+      "url": "http://www.calcuttanews.net/news/279523067/rbi-consolidates-10-digital-payment-circulars-into-single-regulatory-framework-covers-fastag-upi-and-qr-codes",
+      "source": "calcuttanews.net",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Will Canada foreign - buyer ban exemption boost new homes ?",
+      "url": "https://www.wellandtribune.ca/thestar/business/can-a-foreign-buyer-ban-that-exempts-new-homes-boost-supply-here-s-what-aussie-real-estate-insiders-say/article_73aa4ad3-fe35-57eb-9bfa-5dd6b5f4e078.html",
+      "source": "wellandtribune.ca",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "India net FDI rises to $9 . 6 billion in April - October ; FPI inflows gather pace",
+      "url": "https://www.thehindu.com/business/Economy/indias-net-fdi-rises-to-96-billion-in-april-october-fpi-inflows-gather-pace/article71853904.ece",
+      "source": "thehindu.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Can economic growth bounce back in 2027 ?",
+      "url": "https://www.philstar.com/business/2026/12/25/2578975/can-economic-growth-bounce-back-2027",
+      "source": "philstar.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Home shoppers have options with sharply higher mortgage rates",
+      "url": "https://www.coloradohometownweekly.com/2026/12/24/navigating-higher-mortgage-rates",
+      "source": "coloradohometownweekly.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "The income needed to buy a home in 2027 – and how every state stacks up",
+      "url": "https://www.fox9.com/news/realtor-com-income-needed-buy-home-2027",
+      "source": "fox9.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "North Wales shoppers cross border for cheaper alcohol | Denbighshire Free Press",
+      "url": "https://www.denbighshirefreepress.co.uk/news/26846584.north-wales-shoppers-cross-border-cheaper-alcohol",
+      "source": "denbighshirefreepress.co.uk",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Ghana political economy at the midpoint : Macroeconomic healing meets the street - level test – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/24/ghanas-political-economy-at-the-midpoint-macroeconomic-healing-meets-the-street-level-test-474",
+      "source": "ghanamma.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "BJP Never Faced Allegations of Scams , Says Shah in a Dig at Congress Over 2G Scam",
+      "url": "https://www.deccanchronicle.com/nation/politics/bjp-never-faced-allegations-of-scams-says-shah-in-a-dig-at-congress-over-2g-scam-2017143",
+      "source": "deccanchronicle.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "India economy still resilient , external sector gaining strength : RBI bulletin",
+      "url": "https://www.prokerala.com/news/articles/a1853253.html",
+      "source": "prokerala.com",
+      "published": "2026-12-24T16:45:00+00:00",
+      "category": "Economy"
+    },
     {
       "title": "Trump says U . S . & China extend trade truce for 6 months",
       "url": "https://wpde.com/news/nation-world/trump-says-us-china-extend-trade-truce-for-6-months-busan-agreement-chinese-leader-xi-jinping-tariffs-exports-politics-president-donald-trump",
@@ -6656,356 +7005,6 @@
       "source": "newstalk1230.iheart.com",
       "published": "2026-12-09T23:45:00+00:00",
       "category": "Economy"
-    },
-    {
-      "title": "US Federal Reserve raises benchmark rate to 4 %– 4 . 25 % as inflation stays high",
-      "url": "https://www.pakistantimes.com/us-federal-reserve-raises-benchmark-rate-to-4-4-25-as-inflation-stays-high-18255",
-      "source": "pakistantimes.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "CA Companies Must Report AI - Driven Layoffs",
-      "url": "https://kprcradio.iheart.com/content/2026-12-09-ca-companies-must-report-ai-driven-layoffs",
-      "source": "kprcradio.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "NAB says it wasnt a hack ... So what happened ?",
-      "url": "https://www.5rm.com.au/trending/stories/nab-says-it-wasnt-a-hack-so-what-happened",
-      "source": "5rm.com.au",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Federal Reserve issues FOMC statement",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "source": "Federal Reserve: monetary policy",
-      "published": "2026-12-09T19:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "source": "Federal Reserve: monetary policy",
-      "published": "2026-12-09T19:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Karnataka becomes 1st state to seek legal shield for flag , anthem , cultural symbols",
-      "url": "https://www.moneycontrol.com/news/india/karnataka-becomes-1st-state-to-seek-legal-shield-for-flag-anthem-cultural-symbols-14099569.html",
-      "source": "moneycontrol.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Obuasi SHTS scandal : Sanctions not enough , victim lawyers insist on justice – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/09/obuasi-shts-scandal-sanctions-not-enough-victims-lawyers-insist-on-justice",
-      "source": "ghanamma.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Atiku to Shettima :  Withdraw allegations against me , apologise - Blueprint Newspapers Limited",
-      "url": "https://blueprint.ng/atiku-to-shettima-withdraw-allegations-against-me-apologise",
-      "source": "blueprint.ng",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Neither ICE officer activated body camera in San Antonio shooting",
-      "url": "https://cbs12.com/news/nation-world/neither-ice-officer-activated-body-camera-in-san-antonio-shooting",
-      "source": "cbs12.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "No date set for justice shake - up act introduction",
-      "url": "https://www.iomtoday.co.im/news/no-date-set-for-isle-of-man-justice-shake-up-acts-introduction-978749",
-      "source": "iomtoday.co.im",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "B . C . protesters urge senators to reject Bill C - 39 as national day of action held : My Creston Now",
-      "url": "https://www.mycrestonnow.com/48989/news/indigenous/b-c-protesters-urge-senators-to-reject-bill-c-39-as-national-day-of-action-held",
-      "source": "mycrestonnow.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "US Supreme Court weighs Arizona proof - of - citizenship voter requirements | Courts News",
-      "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements",
-      "source": "aljazeera.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "It the first study to gauge what actually happened with HIV deaths after USAID cuts",
-      "url": "https://www.krvs.org/npr-news/2026-12-08/its-the-first-study-to-gauge-what-actually-happened-with-hiv-deaths-after-usaid-cuts",
-      "source": "krvs.org",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Mozambique Court Denies Scholar Expert Role",
-      "url": "https://www.riotimesonline.com/mozambique-mondlane-trial-court-denies-feijo-expert-role",
-      "source": "riotimesonline.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Bad habit : Liberal culture wars risk voter remorse",
-      "url": "https://www.greatlakesadvocate.com.au/story/9405832/bad-habits-liberal-culture-wars-risk-voter-remorse",
-      "source": "greatlakesadvocate.com.au",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Bad habit : Liberal culture wars risk voter remorse",
-      "url": "https://www.mandurahmail.com.au/story/9405832/bad-habits-liberal-culture-wars-risk-voter-remorse",
-      "source": "mandurahmail.com.au",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Neither ICE officer activated body camera in San Antonio shooting",
-      "url": "https://wtov9.com/news/nation-world/neither-ice-officer-activated-body-camera-in-san-antonio-shooting",
-      "source": "wtov9.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Huge expectation : Indo - Canadians enthusiastic about PM Modi Canada visit",
-      "url": "http://www.iraqsun.com/news/279492290/huge-expectation-indo-canadians-enthusiastic-about-pm-modi-canada-visit",
-      "source": "iraqsun.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Latin American Pulse : Who Pays the Bill ?",
-      "url": "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-9-2026",
-      "source": "riotimesonline.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Bersama flags five problematic sections in UUCA  cosmetic  amendments",
-      "url": "https://www.malaysiakini.com/news/916135-bersama-flags-five-problematic-sections-in-uuca-cosmetic-amendments",
-      "source": "malaysiakini.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "ADB announces macroeconomic forecasts for Azerbaijan",
-      "url": "https://en.apa.az/finance/adb-announces-macroeconomic-forecasts-for-azerbaijan-541040",
-      "source": "en.apa.az",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Easier - read domestic abuse guide launched in Bournemouth",
-      "url": "https://www.bournemouthecho.co.uk/news/26798691.easier-read-domestic-abuse-guide-launched-bournemouth",
-      "source": "bournemouthecho.co.uk",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "2027 polls : INEC press corps charges journalists on accuracy , objectivity",
-      "url": "https://blueprint.ng/2027-polls-inec-press-corps-charges-journalists-on-accuracy-objectivity",
-      "source": "blueprint.ng",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "It the first study to gauge what actually happened with HIV deaths after USAID cuts",
-      "url": "https://www.hppr.org/npr-news/2026-12-08/its-the-first-study-to-gauge-what-actually-happened-with-hiv-deaths-after-usaid-cuts",
-      "source": "hppr.org",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Obuasi SHTS scandal : GES sanctions strengthen victim court case – Legal team – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/09/obuasi-shts-scandal-ges-sanctions-strengthen-victims-court-case-legal-team",
-      "source": "ghanamma.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Iran Gas Crisis : Why Offices Closed to Save Fuel Amid Flu Outbreak",
-      "url": "https://openthemagazine.com/world/iran-shutdown-why-close-offices-when-you-have-the-worlds-second-largest-gas-reserves",
-      "source": "openthemagazine.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "America Voting Against Trump Is Not a Move Left",
-      "url": "https://flaglerlive.com/trump-rejection",
-      "source": "flaglerlive.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Tinubu pledges River Niger dredging , more federal projects for Kogi - Blueprint Newspapers Limited",
-      "url": "https://blueprint.ng/tinubu-pledges-river-niger-dredging-more-federal-projects-for-kogi",
-      "source": "blueprint.ng",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Obuasi SHTS scandal : State must answer for failing to protect schoolgirls – Victim lawyers – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/09/obuasi-shts-scandal-state-must-answer-for-failing-to-protect-schoolgirls-victims-lawyers",
-      "source": "ghanamma.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Microsoft CEO Satya Nadella calls for AI development safeguards modelled on aerospace , nuclear sectors",
-      "url": "http://www.oklahomacitysun.com/news/279492187/microsoft-ceo-satya-nadella-calls-for-ai-development-safeguards-modelled-on-aerospace-nuclear-sectors",
-      "source": "oklahomacitysun.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Brazilian Senators Should Approve the Escaz Agreement",
-      "url": "http://www.haitisun.com/news/279492360/brazilian-senators-should-approve-the-escaz-agreement",
-      "source": "haitisun.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Obuasi SHTS victims to press ahead with legal battle despite sanctions – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/09/obuasi-shts-victims-to-press-ahead-with-legal-battle-despite-sanctions",
-      "source": "ghanamma.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "U . S . Continues to Tighten Financial Noose Around Iran",
-      "url": "https://editorials.voa.gov/a/u-s-continues-to-tighten-financial-noose-around-iran/8232811.html",
-      "source": "editorials.voa.gov",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Ahead of Nigeria vote , Obi pledges to slash deficits and inflation in one - term presidency – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/09/ahead-of-nigeria-vote-obi-pledges-to-slash-deficits-and-inflation-in-one-term-presidency",
-      "source": "ghanamma.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "AI is  slipping beyond our control , top Microsoft executive warns | Technology",
-      "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns",
-      "source": "aljazeera.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates",
-      "url": "https://www.thepeterboroughexaminer.com/business/trump-reportedly-emails-federal-reserve-governors-directly-to-press-for-lower-interest-rates/article_ff3b0166-d96f-5ba1-be84-b633688f18c1.html",
-      "source": "thepeterboroughexaminer.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Put up the middle finger : Ley reflects on politics",
-      "url": "https://www.nynganobserver.com.au/story/9406308/put-up-the-middle-finger-ley-reflects-on-politics",
-      "source": "nynganobserver.com.au",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Heritage  players scandal : Still no arrests as cops continue probe - Saifuddin",
-      "url": "https://www.malaysiakini.com/news/916122-heritage-players-scandal-still-no-arrests-as-cops-continue-probe-saifuddin",
-      "source": "malaysiakini.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "ADB raises India FY26 GDP growth forecast to 7 . 1 %, flags AI slowdown and rising inflation risks",
-      "url": "https://www.moneycontrol.com/news/business/adb-raises-india-s-fy26-gdp-growth-forecast-to-7-1-flags-ai-slowdown-and-rising-inflation-risks-14099547.html",
-      "source": "moneycontrol.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "EU set to unveil  kill switch  in case of trade war with China | Trade War News",
-      "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china",
-      "source": "aljazeera.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "ER Doc Opposes Assault Weapon Bans , but What He Supports Isnt Better",
-      "url": "https://bearingarms.com/tomknighton/2026/12/08/er-doc-opposes-assault-weapon-bans-but-what-he-supports-isnt-better-n1234742",
-      "source": "bearingarms.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Little Falls council advances zoning change for crematorium",
-      "url": "https://www.hometownsource.com/morrison_county_record/little-falls-council-advances-zoning-change-for-crematorium/article_3db503cf-3171-4c47-84f2-3e6a47851c28.html",
-      "source": "hometownsource.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Bring RCI proposal on RMAF assets misuse to cabinet or quit , PKR leader tells Khaled",
-      "url": "https://www.malaysiakini.com/news/916126-bring-rci-proposal-on-rmaf-assets-misuse-to-cabinet-or-quit-pkr-leader-tells-khaled",
-      "source": "malaysiakini.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Pretoria Regulator Eyes WhatsApp and Netflix",
-      "url": "https://www.riotimesonline.com/south-africa-regulator-whatsapp-netflix-inquiry",
-      "source": "riotimesonline.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Michigan senator introduces bill to separate Upper Peninsula from rest of state",
-      "url": "https://www.wnem.com/2026/12/08/michigan-senator-introduces-bill-separate-upper-peninsula-rest-state",
-      "source": "wnem.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Protests hit Canada over bill to speed major projects",
-      "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects",
-      "source": "aljazeera.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Ecuador Inmate Alleges Drug Cash Aided Party",
-      "url": "https://www.riotimesonline.com/ecuador-xavier-jordan-drug-money-claim-correa-party",
-      "source": "riotimesonline.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Brazil Expects to Fend Off New US Tariffs",
-      "url": "https://www.riotimesonline.com/brazil-expects-to-reverse-us-sugar-aircraft-tariffs",
-      "source": "riotimesonline.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Microsoft CEO calls for AI development safeguards modelled on aerospace , nuclear sectors",
-      "url": "https://www.thehindubusinessline.com/info-tech/microsoft-ceo-calls-for-ai-development-safeguards-modelled-on-aerospace-nuclear-sectors/article71794040.ece",
-      "source": "thehindubusinessline.com",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Supreme Court heads toward possibly dismantling another federal voting law",
-      "url": "https://www.hppr.org/npr-news/2026-12-08/supreme-court-heads-toward-possibly-dismantling-another-federal-voting-law",
-      "source": "hppr.org",
-      "published": "2026-12-09T06:30:00+00:00",
-      "category": "Politics"
     }
   ]
 }
