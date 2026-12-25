@@ -1,12 +1,458 @@
 {
-  "updated": "2026-12-25T13:51+00:00",
+  "updated": "2026-12-25T22:58+00:00",
   "errors": [
     "Markets: HTTPError",
-    "Business: HTTPError",
-    "Politics: HTTPError",
-    "Economy: HTTPError"
+    "Politics: HTTPError"
   ],
   "stories": [
+    {
+      "title": "Increased Tax Benefit : IRS Raises 2027 Deduction but $200 , 000 Earners Could Still Be Worse Off",
+      "url": "https://www.ibtimes.co.uk/increased-tax-benefits-irs-raises-2027-deduction-200000-earners-could-still-worse-off-1840840",
+      "source": "ibtimes.co.uk",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Christmas : Matawalle donates N10m , 10 cows to Zamfara Christians – Daily Trust",
+      "url": "https://dailytrust.com/christmas-matawalle-donates-n10m-10-cows-to-zamfara-christians",
+      "source": "dailytrust.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "From  doom loop  to  boom loop . How Mayor Lurie led San Francisco comeback",
+      "url": "https://hanfordsentinel.com/news/national/from-doom-loop-to-boom-loop-how-mayor-lurie-led-san-franciscos-comeback/article_19a49e18-b1a0-5a64-b3d6-8d98387387b3.html",
+      "source": "hanfordsentinel.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Sudarshan Colorants Completes CHF 3 . 5 Million Acquisition of Swiss Subsidiary",
+      "url": "https://www.equitybulls.com/news/381238/sudarshan-colorants-completes-chf-3-5-million-acquisition",
+      "source": "equitybulls.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Trump Orders White - Collar Offshoring Probe as Kroger Plans 3 , 000 Corporate Job Cuts",
+      "url": "https://www.ibtimes.co.uk/trump-review-white-collar-offshoring-kroger-job-cuts-1840857",
+      "source": "ibtimes.co.uk",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Good governance key to translating policies into tangible outcomes : DoPT Secretary Rachna Shah",
+      "url": "http://www.calcuttanews.net/news/279524546/good-governance-key-to-translating-policies-into-tangible-outcomes-dopt-secretary-rachna-shah",
+      "source": "calcuttanews.net",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Good governance key to translating policies into tangible outcomes : DoPT Secretary Rachna Shah",
+      "url": "http://www.irishsun.com/news/279524546/good-governance-key-to-translating-policies-into-tangible-outcomes-dopt-secretary-rachna-shah",
+      "source": "irishsun.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Yogi Adityanath targets Samajwadi Party over mafia rule , law and order in Uttar Pradesh before 2017",
+      "url": "https://www.moneycontrol.com/news/india/yogi-adityanath-targets-samajwadi-party-over-mafia-rule-law-and-order-in-uttar-pradesh-before-2017-14111405.html",
+      "source": "moneycontrol.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "U . P . polls : Fadnavis accuses Rahul , Akhilesh of practising  election - time hinduism",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-polls-fadnavis-accuses-rahul-akhilesh-of-practising-election-time-hinduism/article71856249.ece",
+      "source": "thehindu.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Italy and UN partner on experimental vocational training programme for refugees",
+      "url": "https://www.euronews.com/2026/12/25/italy-partners-with-un-to-bring-refugees-to-europe-through-vocational-training",
+      "source": "euronews.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "US and Israel shift to covert tactics against Iran as Senate summons Hegseth",
+      "url": "https://www.bankingnews.gr/diethni/articles/919183/us-and-israel-shift-to-covert-tactics-against-iran-as-senate-summons-hegseth%20title=",
+      "source": "bankingnews.gr",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Beyond the Headlines : Unpacking Ghana $16 Billion Debt Debate and the Exchange Rate Reality – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/25/beyond-the-headlines-unpacking-ghanas-16-billion-debt-debate-and-the-exchange-rate-reality-2",
+      "source": "ghanamma.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "How Donald Trump Shaped Mark Carney Popularity in 2026",
+      "url": "https://www.newsweek.com/donald-trump-shaped-mark-carneys-popularity-2026-12860915",
+      "source": "newsweek.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Higher borrowing costs , rising prices to make housing demand more selective in 2027",
+      "url": "http://www.calcuttanews.net/news/279524500/higher-borrowing-costs-rising-prices-to-make-housing-demand-more-selective-in-2027",
+      "source": "calcuttanews.net",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Calling allies",
+      "url": "http://www.calcuttanews.net/news/279524474/calling-allies-traitors-reflects-rahul-gandhi-i-dont-care-family-policy-says-bjp-pradeep-bhandari",
+      "source": "calcuttanews.net",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Ghana political economy at the midpoint : Macroeconomic healing meets the street - level test – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/25/ghanas-political-economy-at-the-midpoint-macroeconomic-healing-meets-the-street-level-test-536",
+      "source": "ghanamma.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Japanese work culture meets Gujarati values as Gujarat Mandal emerges as  Mini Japan",
+      "url": "http://www.japanherald.com/news/279524426/japanese-work-culture-meets-gujarati-values-as-gujarat-mandal-emerges-as-mini-japan",
+      "source": "japanherald.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "California encourages Colorado River states to follow its lead – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/25/california-encourages-colorado-river-states-to-follow-its-lead-13",
+      "source": "ghanamma.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Guest column : Let celebrate the miracles we see every day | Guest Columns",
+      "url": "https://www.nola.com/opinions/guest_columns/guest-column-christmas-miracles-torin-sanders/article_910b1fd0-47e7-40c7-aaba-81b8b72473cd.html",
+      "source": "nola.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Rising living costs weigh on holiday celebrations across Europe",
+      "url": "http://www.japanherald.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+      "source": "japanherald.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Pulse List : 6 major political controversies that dominated Ghana in 2026 – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/25/pulse-list-6-major-political-controversies-that-dominated-ghana-in-2026-291",
+      "source": "ghanamma.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "$10 , 000 In A Savings Account Earned Just $37 In 2026 . It Still Beat Bitcoin , Gold And Several Big Tech Stocks .",
+      "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
+      "source": "ibtimes.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Christmas : NSCIA Urges Nigerians To Promote Peace , Unity Ahead Of 2027",
+      "url": "https://leadership.ng/christmas-nscia-urges-nigerians-to-promote-peace-unity-ahead-of-2027",
+      "source": "leadership.ng",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "From Oscar buzz to orchestra strikes : Dayton biggest arts and entertainment stories of 2026 | Entertainment News",
+      "url": "https://www.daytondailynews.com/entertainment/from-oscar-buzz-to-orchestra-strikes-dayton-s-biggest-arts-and-entertainment-stories-of-2026/article_fcc7c5f9-2c63-5878-be36-6be83c4b5a72.html",
+      "source": "daytondailynews.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "US and Israel shift to covert tactics against Iran as Senate summons Hegseth",
+      "url": "https://www.bankingnews.gr/diethni/articles/919183/us-and-israel-shift-to-covert-tactics-against-iran-as-senate-summons-hegseth",
+      "source": "bankingnews.gr",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Rising living costs weigh on holiday celebrations across Europe",
+      "url": "http://www.irishsun.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+      "source": "irishsun.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies",
+      "url": "http://www.irishsun.com/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
+      "source": "irishsun.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "BJP Sudhanshu Trivedi slams Rahul Gandhi over",
+      "url": "http://www.calcuttanews.net/news/279524494/bjp-sudhanshu-trivedi-slams-rahul-gandhi-over-i-dont-care-stance-calls-him-tainted-chapter-in-history-of-india-political-opposition",
+      "source": "calcuttanews.net",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "LSDM asks Siljanovska - Davkova to return employment status conversion law to parliament",
+      "url": "https://albeu.com/english/lsdm-asks-siljanovska-davkova-to-return-employment-status-conversion-law-to-parliament/1154227",
+      "source": "albeu.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Christmas message : Catholic bishops caution against price inflation , expired goods and fake news – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/25/christmas-message-catholic-bishops-caution-against-price-inflation-expired-goods-and-fake-news-16",
+      "source": "ghanamma.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Bawumia competence will get him elected , not because he Muslim – Musah Superior writes – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/25/bawumias-competence-will-get-him-elected-not-because-hes-muslim-musah-superior-writes",
+      "source": "ghanamma.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Divided by Party , United in Suffering : Ghana dilemma of blind partisan loyalty – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/25/divided-by-party-united-in-suffering-ghanas-dilemma-of-blind-partisan-loyalty-711",
+      "source": "ghanamma.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Sugar market forecasts price hikes , leaving candy customers with a bitter taste",
+      "url": "https://www.wvxu.org/2026-12-25/sugar-market-forecasts-price-hikes-leaving-candy-customers-with-a-bitter-taste",
+      "source": "wvxu.org",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Delhi , Mumbai among world top five cities for prime housing price growth in Q3 2026 : Knight Frank",
+      "url": "http://www.japanherald.com/news/279524429/delhi-mumbai-among-world-top-five-cities-for-prime-housing-price-growth-in-q3-2026-knight-frank",
+      "source": "japanherald.com",
+      "published": "2026-12-25T12:00:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "What Is a Good P / E Ratio ? How to Tell if a Stock Is Overvalued in 2027 .",
+      "url": "https://www.fool.com/investing/2026/12/25/what-is-a-good-p-e-ratio-how-to-tell-if-a-stock-is-overvalued-in-2027",
+      "source": "fool.com",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "1  Magnificent Seven  Stock to Buy Ahead of 2027 , and 1 to Sell",
+      "url": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell",
+      "source": "fool.com",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "1 Analyst Says Cybersecurity Is an  AI Winner in Nearly Every Scenario . Here Are 2 Top Picks for 2027 .",
+      "url": "https://www.fool.com/investing/2026/12/25/1-analyst-says-cybersecurity-is-an-ai-winner-in-nearly-every-scenario-here-are-2-top-picks-for-2027",
+      "source": "fool.com",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Morganton Plant To Close , Eliminating More Than 80 Jobs",
+      "url": "https://whky.com/morganton-plant-to-close-eliminating-more-than-80-jobs",
+      "source": "whky.com",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Safran Signs $570 Million Aquisition For Engine - Parts Maker",
+      "url": "https://www.fool.com/investing/2026/12/25/safran-signs-570-million-aquisition-for-engine-parts-maker",
+      "source": "fool.com",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Democratic Socialists Are Profiting From the Misery the Left Created",
+      "url": "https://townhall.com/columnists/josephchalfant/2026/12/25/democratic-socialists-are-profiting-from-the-misery-the-left-created-n2688561",
+      "source": "townhall.com",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Why Micro Center asked Nvidia Vice President Sunny Madra to sign no - export pledge while buying graphic card",
+      "url": "https://www.livemint.com/companies/news/why-micro-center-asked-nvidia-vice-president-sunny-madra-to-sign-no-export-pledge-11798189904877.html",
+      "source": "livemint.com",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Dong Hoi Airport eyes five million passengers by 2050",
+      "url": "https://vir.com.vn/dong-hoi-airport-eyes-five-million-passengers-by-2050-167893.html",
+      "source": "vir.com.vn",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Meet the Artificial Intelligence ( AI ) Stock That Could Double in 2027 , According to Wall Street",
+      "url": "https://www.fool.com/investing/2026/12/25/meet-the-artificial-intelligence-ai-stock-that-could-double-in-2027-according-to-wall-street",
+      "source": "fool.com",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Revanth Reddy urges Centre to fast - track high - speed rail corridors",
+      "url": "https://www.thehindu.com/news/national/telangana/revanth-reddy-urges-centre-to-fast-track-high-speed-rail-corridors/article71855995.ece",
+      "source": "thehindu.com",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Tyson Fury immediate ban from boxing , £34m loss and retirement disagreement",
+      "url": "https://www.aol.co.uk/articles/tyson-furys-immediate-ban-boxing-093701000.html",
+      "source": "aol.co.uk",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Japan  s JFE Steel sells entire Formosa Ha Tinh holding",
+      "url": "https://vir.com.vn/japans-jfe-steel-sells-entire-formosa-ha-tinh-holding-167807.html",
+      "source": "vir.com.vn",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "My Top Dividend Stocks to Buy for 2027 | The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/23/my-top-dividend-stocks-to-buy-for-2027",
+      "source": "fool.com",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "IANS Year Ender : India Ayush sector strengthens global leadership in traditional medicine",
+      "url": "https://www.prokerala.com/news/articles/a1853439.html",
+      "source": "prokerala.com",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "St Ives agency wins four Top 20 places in national awards",
+      "url": "https://www.huntspost.co.uk/news/26841230.st-ives-agency-wins-four-top-20-places-national-awards",
+      "source": "huntspost.co.uk",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Toyota , Meiji signal fresh investment plans for Ghana – Ablakwa – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/25/toyota-meiji-signal-fresh-investment-plans-for-ghana-ablakwa-3",
+      "source": "ghanamma.com",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Yearender : A year of energy pressure : Asia - Pacific turns to renewables , EVs for resilience",
+      "url": "http://www.beijingbulletin.com/news/279523847/yearender-a-year-of-energy-pressure-asia-pacific-turns-to-renewables-evs-for-resilience",
+      "source": "beijingbulletin.com",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "PM Modi To Focus On Focus On FTAs , State Finances At Conference Of Chief Secretaries On Dec 26 - 27",
+      "url": "https://www.freepressjournal.in/business/pm-modi-to-focus-on-focus-on-ftas-state-finances-at-conference-of-chief-secretaries-on-dec-26-27",
+      "source": "freepressjournal.in",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Wiltshire green bin charges could rise by almost double",
+      "url": "https://www.swindonadvertiser.co.uk/news/26843008.wiltshire-green-bin-charges-rise-almost-double",
+      "source": "swindonadvertiser.co.uk",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Inside New York unemployment mess",
+      "url": "https://www.fingerlakes1.com/2026/12/25/new-york-unemployment-upgrade-payment-delays-new-york-focus",
+      "source": "fingerlakes1.com",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Older , mostly white and losing faith : Who Canada is now",
+      "url": "https://nationalpost.com/longreads/canadas-demographics-problem-immigration",
+      "source": "nationalpost.com",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "DOLE reminds employers of Christmas Day pay rules",
+      "url": "https://www.manilatimes.net/2026/12/25/news/dole-reminds-employers-of-christmas-day-pay-rules/2497487",
+      "source": "manilatimes.net",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Swindon council urges residents to volunteer in New Year",
+      "url": "https://www.swindonadvertiser.co.uk/news/26846063.swindon-council-urges-residents-volunteer-new-year",
+      "source": "swindonadvertiser.co.uk",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Christmas message : Catholic bishops caution against price inflation , expired goods and fake news – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/25/christmas-message-catholic-bishops-caution-against-price-inflation-expired-goods-and-fake-news-9",
+      "source": "ghanamma.com",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Rising living costs weigh on holiday celebrations across Europe",
+      "url": "http://www.afghanistannews.net/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+      "source": "afghanistannews.net",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies",
+      "url": "http://www.zimbabwestar.com/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
+      "source": "zimbabwestar.com",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "PM Viksit Bharat Rojgar Yojana Disburses ₹5 , 171 Crore To Nearly 20 Lakh First - Time Employees And 1 . 10 Lakh Establishments",
+      "url": "https://www.freepressjournal.in/india/pm-viksit-bharat-rojgar-yojana-disburses-5171-crore-to-nearly-20-lakh-first-time-employees-and-110-lakh-establishments",
+      "source": "freepressjournal.in",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "Strong dollar , year - end demand may keep rupee under pressure at 92 - 94 per USD : UBI",
+      "url": "http://www.afghanistannews.net/news/279524237/strong-dollar-year-end-demand-may-keep-rupee-under-pressure-at-92-94-per-usd-ubi",
+      "source": "afghanistannews.net",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "California encourages Colorado River states to follow its lead",
+      "url": "https://radio.wpsu.org/2026-12-25/california-encourages-colorado-river-states-to-follow-its-lead",
+      "source": "radio.wpsu.org",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Economy"
+    },
+    {
+      "title": "HSBC forecasts 9 . 4 per cent growth for Vietnam",
+      "url": "https://vir.com.vn/hsbc-forecasts-94-per-cent-growth-for-vietnam-167812.html",
+      "source": "vir.com.vn",
+      "published": "2026-12-25T10:15:00+00:00",
+      "category": "Economy"
+    },
     {
       "title": "Investments worth Rs 10 lakh crore realised in MP : CM Yadav",
       "url": "https://www.prokerala.com/news/articles/a1853252.html",
@@ -6558,454 +7004,6 @@
       "source": "rttnews.com",
       "published": "2026-12-10T15:00:00+00:00",
       "category": "Economy"
-    },
-    {
-      "title": "GOP leaders at odds on how to fund government . And , Israel to swear in a new government",
-      "url": "https://www.wxxinews.org/npr-news/2026-12-10/gop-leaders-at-odds-on-how-to-fund-government-and-israel-to-swear-in-a-new-government",
-      "source": "wxxinews.org",
-      "published": "2026-12-10T15:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Spain tax burden rises three times faster than OECD average",
-      "url": "https://www.surinenglish.com/spain/oecd-confirms-burden-20261210000500-nt.html",
-      "source": "surinenglish.com",
-      "published": "2026-12-10T15:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Sales of Existing Single - Family Homes & Condos Collapsed , Supply Spikes Phenomenally , Median Price Declines YoY",
-      "url": "https://www.nakedcapitalism.com/2026/12/sales-of-existing-single-family-homes-condos-collapsed-supply-spikes-phenomenally-median-price-declines-yoy.html",
-      "source": "nakedcapitalism.com",
-      "published": "2026-12-10T15:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Qatar 2027 budget projects QR189bn in revenue , QR19 . 7bn deficit – Doha News",
-      "url": "https://dohanews.co/qatars-2027-budget-projects-qr189bn-in-revenue-qr19-7bn-deficit",
-      "source": "dohanews.co",
-      "published": "2026-12-10T15:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "CPI inflation report November 2026 :",
-      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-      "source": "cnbc.com",
-      "published": "2026-12-10T15:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Rajasthan aims to become global investment hub , diaspora urged to contribute to state $4 trillion economy : Piyush Goyal",
-      "url": "http://www.shanghainews.net/news/279495320/rajasthan-aims-to-become-global-investment-hub-diaspora-urged-to-contribute-to-state-4-trillion-economy-piyush-goyal",
-      "source": "shanghainews.net",
-      "published": "2026-12-10T15:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Prices Dip In November , Still Higher For Year | Newstalk 1400 , 104 . 5 , and 105 . 9 WJMX",
-      "url": "https://newstalk1400online.iheart.com/content/2026-12-10-prices-dip-in-november-still-higher-for-year",
-      "source": "newstalk1400online.iheart.com",
-      "published": "2026-12-10T15:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Czech Inflation Unrevised At 2 . 4 %",
-      "url": "https://www.rttnews.com/story.aspx?Id=3722176",
-      "source": "rttnews.com",
-      "published": "2026-12-10T15:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Inflation report will land a day after Fed hikes rates",
-      "url": "https://abc7ny.com/story/inflation-report-will-land-day-fed-hikes-rates/20141343",
-      "source": "abc7ny.com",
-      "published": "2026-12-10T15:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Inflation stays high at 3 . 7 % in November even as gas prices fall",
-      "url": "https://www.kenw.org/npr-news/2026-12-10/inflation-stays-high-at-3-7-in-november-even-as-gas-prices-fall",
-      "source": "kenw.org",
-      "published": "2026-12-10T15:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Barnard hires former Columbia  activist - scholar  who supports  Palestinian liberation",
-      "url": "https://www.thecollegefix.com/barnard-hires-former-columbia-activist-scholar-who-supports-palestinian-liberation",
-      "source": "thecollegefix.com",
-      "published": "2026-12-10T15:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "GOP leaders at odds on how to fund government . And , Israel to swear in a new government",
-      "url": "https://www.wglt.org/2026-12-10/gop-leaders-at-odds-on-how-to-fund-government-and-israel-to-swear-in-a-new-government",
-      "source": "wglt.org",
-      "published": "2026-12-10T15:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Putin boasts about Russia position in Ukraine , nuclear arsenal in year - end news conference",
-      "url": "https://www.northernpublicradio.org/2026-12-10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
-      "source": "northernpublicradio.org",
-      "published": "2026-12-10T15:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Denmark Inflation Highest Since August 2023",
-      "url": "https://www.rttnews.com/story.aspx?Id=3722236",
-      "source": "rttnews.com",
-      "published": "2026-12-10T15:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Gold may remain rangebound in 2027 ; market stress could trigger 20 % rally : WGC",
-      "url": "http://www.shanghainews.net/news/279495299/gold-may-remain-rangebound-in-2027-market-stress-could-trigger-20-rally-wgc",
-      "source": "shanghainews.net",
-      "published": "2026-12-10T15:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Prices Dip In November , Still Higher For Year",
-      "url": "https://newsradio1290wtks.iheart.com/content/2026-12-10-prices-dip-in-november-still-higher-for-year",
-      "source": "newsradio1290wtks.iheart.com",
-      "published": "2026-12-10T15:00:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Paris Hilton builds $1 billion fortune without Hilton inheritance",
-      "url": "https://americanbazaaronline.com/2026/12/09/paris-hilton-billion-dollar-fortune-hotel-business-494241",
-      "source": "americanbazaaronline.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Nvidia says it may owe large fines related to Taiwan deliveries",
-      "url": "https://www.clactonandfrintongazette.co.uk/news/national/26804834.nvidia-says-may-owe-large-fines-related-taiwan-deliveries",
-      "source": "clactonandfrintongazette.co.uk",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "MLB Owners , Players To Meet In New York Thursday",
-      "url": "https://kprcradio.iheart.com/content/2026-12-09-mlb-owners-players-to-meet-in-new-york-thursday",
-      "source": "kprcradio.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Nvidia says it may owe large fines related to Taiwan deliveries",
-      "url": "https://www.eastlothiancourier.com/news/national/26804834.nvidia-says-may-owe-large-fines-related-taiwan-deliveries",
-      "source": "eastlothiancourier.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lululemon To Exit Footwear , Citing Sales Drop And Restructuring",
-      "url": "https://powertalk967.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring",
-      "source": "powertalk967.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Romania : AJ Brand Seeks To Buy 50 % In I . A . O Business Solution , Developer (…)",
-      "url": "https://www.romaniapress.com/news=198679",
-      "source": "romaniapress.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Knight Electric Renews 9K - SF Lease at 599 11th Avenue",
-      "url": "https://commercialobserver.com/2026/12/knight-electric-renews-lease-599-11th-avenue",
-      "source": "commercialobserver.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Nvidia says it may owe large fines related to Taiwan deliveries",
-      "url": "https://www.thewestmorlandgazette.co.uk/news/national/26804834.nvidia-says-may-owe-large-fines-related-taiwan-deliveries",
-      "source": "thewestmorlandgazette.co.uk",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lululemon To Exit Footwear , Citing Sales Drop And Restructuring",
-      "url": "https://wrak.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring",
-      "source": "wrak.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lululemon To Exit Footwear , Citing Sales Drop And Restructuring",
-      "url": "https://radio945fm.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring",
-      "source": "radio945fm.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lululemon To Exit Footwear , Citing Sales Drop And Restructuring",
-      "url": "https://icons910.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring",
-      "source": "icons910.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "CA Companies Must Report AI - Driven Layoffs",
-      "url": "https://590kqnt.iheart.com/content/2026-12-09-ca-companies-must-report-ai-driven-layoffs",
-      "source": "590kqnt.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-      "url": "https://www.kasu.org/business-economy/2026-12-09/the-federal-reserve-raises-key-interest-rate-despite-pressure-from-trump-to-cut",
-      "source": "kasu.org",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "EU Merger Rules Shift Power Toward Big Buyers",
-      "url": "https://gfmag.com/capital-raising-corporate-finance/eu-merger-rules-shift-power-toward-big-buyers",
-      "source": "gfmag.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "CA Companies Must Report AI - Driven Layoffs | Sports Radio 800 KXIC",
-      "url": "https://kxic.iheart.com/content/2026-12-09-ca-companies-must-report-ai-driven-layoffs",
-      "source": "kxic.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Live updates : Federal Reserve lifts key interest rate , signals more hikes despite Trump pressure | National & World",
-      "url": "http://www.dailyadvance.com/news/national/live-updates-federal-reserve-lifts-key-interest-rate-signals-more-hikes-despite-trump-s-pressure/article_577e31ff-9202-5028-92a1-554ea4efe118.html",
-      "source": "dailyadvance.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Mag Mile Capital Reports Third Quarter 2026 Revenue Growth of 221 % and Return to Profitability ; Announces Investment in Next - Generation AI Platform , OrigynAI",
-      "url": "https://www.nugget.ca/press-releases/newsfile/mag-mile-capital-reports-third-quarter-2026-revenue-growth-of-221-and-return-to-profitability-announces-investment-in-next-generation-ai-platform-origynai",
-      "source": "nugget.ca",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lululemon To Exit Footwear , Citing Sales Drop And Restructuring",
-      "url": "https://alt1045philly.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring",
-      "source": "alt1045philly.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lululemon To Exit Footwear , Citing Sales Drop And Restructuring",
-      "url": "https://995theriver.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring",
-      "source": "995theriver.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Dynacor Adopts Shareholder Rights Plan to Protect Against  Creeping  Bids and Unequal Treatment of Shareholders",
-      "url": "https://www.chathamdailynews.ca/press-releases/globe-newswire/dynacor-adopts-shareholder-rights-plan-to-protect-against-creeping-bids-and-unequal-treatment-of-shareholders",
-      "source": "chathamdailynews.ca",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Nvidia says it may owe large fines related to Taiwan deliveries",
-      "url": "https://www.eadt.co.uk/news/national/26804834.nvidia-says-may-owe-large-fines-related-taiwan-deliveries",
-      "source": "eadt.co.uk",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lululemon To Exit Footwear , Citing Sales Drop And Restructuring",
-      "url": "https://star1029.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring",
-      "source": "star1029.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Nvidia says it may owe large fines related to Taiwan deliveries",
-      "url": "https://www.gazetteseries.co.uk/news/national/26804834.nvidia-says-may-owe-large-fines-related-taiwan-deliveries",
-      "source": "gazetteseries.co.uk",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Nvidia says it may owe large fines related to Taiwan deliveries",
-      "url": "https://www.gazette-news.co.uk/news/national/26804834.nvidia-says-may-owe-large-fines-related-taiwan-deliveries",
-      "source": "gazette-news.co.uk",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lululemon To Exit Footwear , Citing Sales Drop And Restructuring",
-      "url": "https://kfab.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring",
-      "source": "kfab.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lululemon To Exit Footwear , Citing Sales Drop And Restructuring",
-      "url": "https://1015.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring",
-      "source": "1015.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lululemon To Exit Footwear , Citing Sales Drop And Restructuring",
-      "url": "https://sunny985.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring",
-      "source": "sunny985.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Dynacor Adopts Shareholder Rights Plan to Protect Against  Creeping  Bids and Unequal Treatment of Shareholders",
-      "url": "https://www.simcoereformer.ca/press-releases/globe-newswire/dynacor-adopts-shareholder-rights-plan-to-protect-against-creeping-bids-and-unequal-treatment-of-shareholders",
-      "source": "simcoereformer.ca",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-      "url": "https://www.wfdd.org/national/2026-12-09/the-federal-reserve-raises-key-interest-rate-despite-pressure-from-trump-to-cut",
-      "source": "wfdd.org",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lululemon To Exit Footwear , Citing Sales Drop And Restructuring",
-      "url": "https://1047kissfm.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring",
-      "source": "1047kissfm.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Romania : Samsung Launches Contactless Payment Service Samsung Pay In Romania",
-      "url": "https://www.romaniapress.com/news=198678",
-      "source": "romaniapress.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Doordash Inc . ( DASH ) - Insider Monkey",
-      "url": "https://www.insidermonkey.com/insider-trading/company/doordash+inc/1792789",
-      "source": "insidermonkey.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Christian Bale R - Rated Sci - Fi Box Office Bomb Addressed By Director 9 Months Later",
-      "url": "https://screenrant.com/the-bride-box-office-bomb-maggie-gyllenhaal-response",
-      "source": "screenrant.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lululemon To Exit Footwear , Citing Sales Drop And Restructuring",
-      "url": "https://1360kktx.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring",
-      "source": "1360kktx.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "PepsiCo shakes up U . S . leadership amid turnaround",
-      "url": "https://news.az/news/pepsico-shakes-up-us-leadership-amid-turnaround",
-      "source": "news.az",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lululemon To Exit Footwear , Citing Sales Drop And Restructuring",
-      "url": "https://mix969.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring",
-      "source": "mix969.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "MLB Owners , Players To Meet In New York Thursday",
-      "url": "https://1360kktx.iheart.com/content/2026-12-09-mlb-owners-players-to-meet-in-new-york-thursday",
-      "source": "1360kktx.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lululemon To Exit Footwear , Citing Sales Drop And Restructuring",
-      "url": "https://kfyr.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring",
-      "source": "kfyr.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "BAAJA Could Reshape Energy and Mining Innovation",
-      "url": "https://natlawreview.com/article/beyond-permitting-reform-how-baaja-could-reshape-energy-and-mining-innovation",
-      "source": "natlawreview.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lululemon To Exit Footwear , Citing Sales Drop And Restructuring",
-      "url": "https://aggie96.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring",
-      "source": "aggie96.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lululemon To Exit Footwear , Citing Sales Drop And Restructuring",
-      "url": "https://mix1033fm.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring",
-      "source": "mix1033fm.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Dow Jones Futures : Nvidia Files 10 - Q , Broadcom Earnings Strong After Stocks Erase Fed Losses",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes",
-      "source": "investors.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Dodgers Rule 5 Draft : Max Alba added , McDaniel , Newell , 3 others lost",
-      "url": "https://www.truebluela.com/los-angeles-dodgers-prospects/128574/dodgers-rule-5-draft-max-alba-garrett-mcdaniels",
-      "source": "truebluela.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lululemon To Exit Footwear , Citing Sales Drop And Restructuring",
-      "url": "https://bigdog106.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring",
-      "source": "bigdog106.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "CA Companies Must Report AI - Driven Layoffs | News Radio 1400 WRAK",
-      "url": "https://wrak.iheart.com/content/2026-12-09-ca-companies-must-report-ai-driven-layoffs",
-      "source": "wrak.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Nvidia files delayed quarter report as scrutiny mounts",
-      "url": "https://www.canberratimes.com.au/story/9406417/nvidia-files-delayed-quarter-report-as-scrutiny-mounts",
-      "source": "canberratimes.com.au",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lululemon To Exit Footwear , Citing Sales Drop And Restructuring",
-      "url": "https://967kissfm.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring",
-      "source": "967kissfm.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "CA Companies Must Report AI - Driven Layoffs",
-      "url": "https://newstalk1230.iheart.com/content/2026-12-09-ca-companies-must-report-ai-driven-layoffs",
-      "source": "newstalk1230.iheart.com",
-      "published": "2026-12-09T23:45:00+00:00",
-      "category": "Business"
     }
   ]
 }
