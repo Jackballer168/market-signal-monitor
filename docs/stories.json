@@ -1,11 +1,361 @@
 {
-  "updated": "2026-12-27T22:18+00:00",
+  "updated": "2026-12-28T06:40+00:00",
   "errors": [
-    "Markets: HTTPError",
+    "Business: HTTPError",
     "Politics: HTTPError",
     "Economy: HTTPError"
   ],
   "stories": [
+    {
+      "title": "Dangote Refinery , Others Push New Listings on NGX to N84tn – THISDAYLIVE",
+      "url": "https://www.thisdaylive.com/2026/12/28/dangote-refinery-others-push-new-listings-on-ngx-to-n84tn",
+      "source": "thisdaylive.com",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Gold drops over 1 % as Fed rate - hike bets , firm dollar weigh – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/28/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh-4",
+      "source": "ghanamma.com",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Nigeria : Dangote Refinery , Others Push New Listings On Ngx to N84tn",
+      "url": "https://allafrica.com/stories/202612280027.html",
+      "source": "allafrica.com",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Friction Isnt the Enemy of Perpetual Futures",
+      "url": "https://www.tradersmagazine.com/departments/digital-assets/friction-isnt-the-enemy-of-perpetual-futures",
+      "source": "tradersmagazine.com",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Wonderful  £21 Boots buy  lifts coffee and wine stains from older teeth",
+      "url": "https://www.aol.co.uk/articles/wonderful-21-boots-buy-lifts-053300000.html",
+      "source": "aol.co.uk",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Gold drops as investors track impact of rising West Asia tensions",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-drops-as-investors-track-impact-of-rising-west-asia-tensions/article71863884.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Patient care : Still miles to go - The HinduBusinessLine",
+      "url": "https://www.thehindubusinessline.com/specials/pulse/patient-care-still-miles-to-go/article71862476.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia AI bubble",
+      "url": "https://www.stcatharinesstandard.ca/business/investors-brace-for-a-wild-2027-as-us-curbs-and-tumbling-stocks-deflate-asia-s-ai-bubble/article_474cab79-4afb-5105-b939-0133aaa0f595.html",
+      "source": "stcatharinesstandard.ca",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "The elections and political battles that could shake markets in 2027",
+      "url": "https://www.aol.co.uk/articles/elections-political-battles-could-shake-051512000.html",
+      "source": "aol.co.uk",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Nifty Prediction Today – December 28 , 2026 : Nifty futures : Rebound offers hope for bulls",
+      "url": "https://www.thehindubusinessline.com/portfolio/technical-analysis/nifty-prediction-today-december-28-2026-nifty-futures-rebound-offers-hope-for-bulls/article71864066.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Year - end lull , oil risks curb India bond moves - The HinduBusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/year-end-lull-oil-risks-curb-india-bond-moves/article71864040.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Protests In Lakshadweep For Existence",
+      "url": "https://www.thecitizen.in/in-depth/protests-in-lakshadweep-for-existence-1413296",
+      "source": "thecitizen.in",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Global shipping banks on resilience - The HinduBusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/global-shipping-banks-on-resilience/article71862333.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Asian shares and US futures slip , while oil prices rise as a tumultuous year winds down",
+      "url": "https://santamariatimes.com/ap/business/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds/article_93d70b45-e9b9-5d4a-b3e0-8e8f126f3cf4.html",
+      "source": "santamariatimes.com",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "13 businesses in Hertfordshire that opened in 2026",
+      "url": "https://www.hertsad.co.uk/news/26846195.13-businesses-hertfordshire-opened-2026",
+      "source": "hertsad.co.uk",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Cant hide from One Nation : unions brace for impact",
+      "url": "https://www.portstephensexaminer.com.au/story/9414586/cant-hide-from-one-nation-unions-brace-for-impact",
+      "source": "portstephensexaminer.com.au",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Cant hide from One Nation : unions brace for impact",
+      "url": "https://www.areanews.com.au/story/9414586/cant-hide-from-one-nation-unions-brace-for-impact",
+      "source": "areanews.com.au",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Cant hide from One Nation : unions brace for impact",
+      "url": "https://www.ulladullatimes.com.au/story/9414586/cant-hide-from-one-nation-unions-brace-for-impact",
+      "source": "ulladullatimes.com.au",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "The Stock Market Could Start 2027 With Something It Hasnt Faced in 25 Years . History Says How Stocks Tend to Do .",
+      "url": "https://www.fool.com/investing/2026/12/28/the-stock-market-could-start-2027-with-something-it-hasn-t-faced-in-25-years-history-says-how-stocks-tend-to-do",
+      "source": "fool.com",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Nigeria : Presidency Faults Obi Leadership Failure Claims , Cites Economic Gains",
+      "url": "https://allafrica.com/stories/202612280113.html",
+      "source": "allafrica.com",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Cant hide from One Nation : unions brace for impact",
+      "url": "https://www.juneesoutherncross.com.au/story/9414586/cant-hide-from-one-nation-unions-brace-for-impact",
+      "source": "juneesoutherncross.com.au",
+      "published": "2026-12-28T06:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Citing pressure of  damaging ties with China , Trump refuses to sign AI Chip export control bill , allows it to take effect",
+      "url": "http://www.milwaukeesun.com/news/279528613/citing-pressure-of-damaging-ties-with-china-trump-refuses-to-sign-ai-chip-export-control-bill-allows-it-to-take-effect",
+      "source": "milwaukeesun.com",
+      "published": "2026-12-28T06:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Asian shares and US futures slip , while oil prices rise as a tumultuous year winds down",
+      "url": "https://www.clickondetroit.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down",
+      "source": "clickondetroit.com",
+      "published": "2026-12-28T06:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Japan SMFG confirms plans under consideration to raise stake in Yes Bank",
+      "url": "https://www.business-standard.com/companies/news/japan-smfg-confirms-plans-under-consideration-to-raise-stake-in-yes-bank-126122800238_1.html",
+      "source": "business-standard.com",
+      "published": "2026-12-28T06:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Gold drops over 1 % as Fed rate - hike bets , firm dollar weigh – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/28/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh-3",
+      "source": "ghanamma.com",
+      "published": "2026-12-28T06:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Australian shares to extend Santa rally on ASX as US - China truce rollover lifts Wall Street",
+      "url": "https://www.afr.com/markets/equity-markets/asx-to-extend-santa-rally-as-us-china-truce-rollover-lifts-wall-street-20261228-p61oz0",
+      "source": "afr.com",
+      "published": "2026-12-28T06:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia AI bubble",
+      "url": "http://www.hngnews.com/nation_world/investors-brace-for-a-wild-2027-as-us-curbs-and-tumbling-stocks-deflate-asias-ai/article_40c1946e-2f77-5355-9a7b-5cfc55316854.html",
+      "source": "hngnews.com",
+      "published": "2026-12-28T06:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Asian shares and US futures slip , while oil prices rise as a tumultuous year winds down",
+      "url": "http://www.reflector.com/news/national/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds/article_1594a83b-490d-569f-bea5-c46c570f5f5f.html",
+      "source": "reflector.com",
+      "published": "2026-12-28T06:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Serbia student movement says its candidate Radomir Saicic won the presidential election",
+      "url": "http://www.reflector.com/news/national/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election/article_427473c7-7a10-5b3b-9ef1-f9473e5324aa.html",
+      "source": "reflector.com",
+      "published": "2026-12-28T06:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Serbia student movement says its candidate Radomir Saicic won the presidential election",
+      "url": "https://www.mankatofreepress.com/news/state_national_news/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election/article_cf02e24f-4141-550f-b6b4-cf3f39aaf9e4.html",
+      "source": "mankatofreepress.com",
+      "published": "2026-12-28T06:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Asian shares and US futures slip , while oil prices rise as a tumultuous year winds down – Winnipeg Free Press",
+      "url": "https://www.winnipegfreepress.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down",
+      "source": "winnipegfreepress.com",
+      "published": "2026-12-28T06:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Rupee falls 9 paise to 93 . 10 against U . S . dollar in early trade",
+      "url": "https://www.thehindu.com/business/Industry/rupee-falls-9-paise-to-9310-against-us-dollar-in-early-trade/article71864022.ece",
+      "source": "thehindu.com",
+      "published": "2026-12-28T06:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "From Kospi 10 , 000 dreams to 5 , 000 reality : Why brokerages still see room for a rally",
+      "url": "https://www.koreaherald.com/article/10981725",
+      "source": "koreaherald.com",
+      "published": "2026-12-28T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Asian shares and US futures slip , while oil prices rise as a tumultuous year winds down",
+      "url": "https://www.wral.com/news/ap/a810c-asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down",
+      "source": "wral.com",
+      "published": "2026-12-28T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Tight supply , surge in events augur well for hospitality sector",
+      "url": "https://www.livemint.com/market/mark-to-market/hotel-stocks-outlook-2027-demand-revival-new-room-supply-hospitality-sector-11798428211036.html",
+      "source": "livemint.com",
+      "published": "2026-12-28T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Santa sleigh has passed by . Bulls now tread on thin ice .",
+      "url": "https://www.livemint.com/newsletters/ticker/santas-sleigh-has-passed-by-bulls-now-tread-on-thin-ice-11798363679238.html",
+      "source": "livemint.com",
+      "published": "2026-12-28T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Sun , sand and snapper : Bay of Plenty fishing offences peak during summer",
+      "url": "https://www.newstalkzb.co.nz/news/national/summer-surge-bay-of-plenty-fishing-offences-at-highest-level-in-december-and-january",
+      "source": "newstalkzb.co.nz",
+      "published": "2026-12-28T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "If a Stock Market Crash Hits in 2027 , These Healthcare Stocks Have History on Their Side",
+      "url": "https://www.fool.com/investing/2026/12/27/if-a-stock-market-crash-hits-in-2027-these-healthcare-stocks-have-history-on-their-side?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2026-12-28T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Stock Market Today Live : Sensex down 180 pts , Nifty trades at 25 , 220 . 70 as markets remain cautious amid FII outflows",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-28-december-2026/article71861759.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-28T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Cyberattacks impact on bank shares : Axis vs Bank of India vs Maharashtra vs SBI Best stock to buy amid incidents",
+      "url": "https://www.livemint.com/market/stock-market-news/cyberattacks-impact-on-bank-shares-axis-vs-bank-of-india-vs-maharashtra-vs-sbi-best-stock-to-buy-amid-incidents-11798431046745.html",
+      "source": "livemint.com",
+      "published": "2026-12-28T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Hexaware new CEO Vivek Jetley to get $2 . 4 million in first - year cash pay",
+      "url": "https://www.livemint.com/companies/news/hexaware-new-ceo-vivek-jetley-salary-compensation-package-11798381477464.html",
+      "source": "livemint.com",
+      "published": "2026-12-28T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "EuroDry Q3 : Net Revenue Up 34 . 9 % | The Motley Fool",
+      "url": "https://www.fool.com/earnings/takeaways/2026/12/27/eurodry-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2026-12-28T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Rupee falls 9 paise to 93 . 10 against US dollar in early trade",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-9-paise-to-9310-against-us-dollar-in-early-trade/article71863945.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-28T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "FedEx Stock Has Gained About Twice as Much as UPS Stock in 2026 . Here the One I Think Looks Better for 2027 .",
+      "url": "https://www.fool.com/investing/2026/12/27/fedex-stock-has-gained-about-twice-as-much-as-ups-stock-in-2026-here-s-the-one-i-think-looks-better-for-2027?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2026-12-28T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Orlando Magic defense gave the Bucks no room to breathe in runaway win",
+      "url": "https://orlandomagicdaily.com/orlando-magics-defense-gave-bucks-no-room-breathe-runaway-win-12272026",
+      "source": "orlandomagicdaily.com",
+      "published": "2026-12-28T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Yes Bank rises as Japan SMFG aims to increase stake - The HinduBusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/yes-bank-rises-as-japans-smfg-aims-to-increase-stake/article71864027.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-28T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "India decade - long stock winning run at risk as AI hedge fades",
+      "url": "https://www.thehindubusinessline.com/markets/indias-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades/article71863850.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2026-12-28T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "OYO share price jumps 11 % to a fresh high , gains 47 % from IPO price | Can the rally continue ? What investors should know",
+      "url": "https://www.livemint.com/market/stock-market-news/oyo-share-price-jumps-11-to-a-fresh-high-gains-47-from-ipo-price-can-the-rally-continue-what-investors-should-know-11798430973087.html",
+      "source": "livemint.com",
+      "published": "2026-12-28T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "The Stock Market Could Start 2027 With Something It Hasnt Faced in 25 Years . History Says How Stocks Tend to Do .",
+      "url": "https://www.fool.com/investing/2026/12/28/the-stock-market-could-start-2027-with-something-it-hasn-t-faced-in-25-years-history-says-how-stocks-tend-to-do?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2026-12-28T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Rupee set to weather global turbulence in 2027",
+      "url": "https://nagalandpost.com/rupee-set-to-weather-global-turbulence-in-2027",
+      "source": "nagalandpost.com",
+      "published": "2026-12-28T05:45:00+00:00",
+      "category": "Markets"
+    },
     {
       "title": "Naomi Alabi becomes new manager of Ghanaian boxer Jonathan  Worldwide  Tetteh – Ghanamma . com",
       "url": "https://www.ghanamma.com/2026/12/27/naomi-alabi-becomes-new-manager-of-ghanaian-boxer-jonathan-worldwide-tetteh-32",
@@ -6655,356 +7005,6 @@
       "source": "cambodiantimes.com",
       "published": "2026-12-15T04:30:00+00:00",
       "category": "Economy"
-    },
-    {
-      "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
-      "url": "https://wgxa.tv/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
-      "source": "wgxa.tv",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "India , Hungary discuss expanding bilateral ties , new areas of cooperation at 12th FOC",
-      "url": "http://www.cambodiantimes.com/news/279504115/india-hungary-discuss-expanding-bilateral-ties-new-areas-of-cooperation-at-12th-foc",
-      "source": "cambodiantimes.com",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Australia Westpac Consumer Sentiment Rebounds 6 . 7 % as Rate Fears Ease but Job Concerns Mount",
-      "url": "https://www.actionforex.com/live-comments/664166-australia-westpac-consumer-sentiment-rebounds-6-7-as-rate-fears-ease-but-job-concerns-mount",
-      "source": "actionforex.com",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
-      "url": "https://www.klcc.org/npr-politics/2026-12-14/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
-      "source": "klcc.org",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Promises Without Price Tags",
-      "url": "https://leadership.ng/promises-without-price-tags",
-      "source": "leadership.ng",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Las Cruces minimum wage to rise to $13 . 47 an hour in 2027",
-      "url": "https://www.abqjournal.com/news/las-cruces-minimum-wage-to-increase-in-2027/3180854",
-      "source": "abqjournal.com",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "BBB warns personal loan scams have increased 500 % in 3 years",
-      "url": "https://www.ktvo.com/news/local/bbb-warns-personal-loan-scams-have-increased-500-in-3-years/article_f7e7351b-671d-45a4-890e-808269566998.html",
-      "source": "ktvo.com",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Bitcoin weakens as macro headwinds compound security concerns",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/bitcoin-weakens-as-macro-headwinds-compound-security-concerns/article71816408.ece",
-      "source": "thehindubusinessline.com",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "India - US trade deal to boost textile exports , improve competitiveness against Vietnam , Bangladesh",
-      "url": "https://www.thehindubusinessline.com/economy/india-us-trade-deal-to-boost-textile-exports-improve-competitiveness-against-vietnam-bangladesh/article71816444.ece",
-      "source": "thehindubusinessline.com",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "We go inside Myer new multimillion - dollar Beauty Hall : Retailer opens new floor after weeks of construction delays - and it features spa - style rooms and Champagne while you shop",
-      "url": "https://www.dailymail.com/lifestyle/article-16369721/Myer-multimillion-dollar-Beauty-Hall.html",
-      "source": "dailymail.com",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "RBI may hold rates until April 2027 as inflation pressures begin to ease : SBI Research",
-      "url": "https://timesofoman.com/article/180385-rbi-may-hold-rates-until-april-2027-as-inflation-pressures-begin-to-ease-sbi-research",
-      "source": "timesofoman.com",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "India Inc may see 9 % pay rise in 2027 amid a  reshaping of jobs",
-      "url": "https://economictimes.indiatimes.com/jobs/fresher/india-inc-may-see-9-pay-rise-in-2027-amid-a-reshaping-of-jobs/articleshow/136745524.cms",
-      "source": "economictimes.indiatimes.com",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Free Virtual Home Buying Workshop : Buy with Confidence",
-      "url": "https://www.arlnow.com/events/free-virtual-home-buying-workshop-buy-with-confidence-100982",
-      "source": "arlnow.com",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Chairman Corner : The 2027 Columbia County budget",
-      "url": "https://www.dailygazette.com/hv360/hv360/chairmans-corner-the-2027-columbia-county-budget/article_6fdee700-f5a6-4dce-b205-2763adce4fec.html",
-      "source": "dailygazette.com",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Market may open positive on India - US deal but inflation may temper bulls",
-      "url": "https://www.thehindubusinessline.com/markets/market-may-open-positive-on-india-us-deal-but-inflation-may-temper-bulls/article71816400.ece",
-      "source": "thehindubusinessline.com",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Rabi crop risks cloud inflation outlook , food prices seen elevated until Q1 FY28 : ICICI",
-      "url": "http://www.cambodiantimes.com/news/279504459/rabi-crop-risks-cloud-inflation-outlook-food-prices-seen-elevated-until-q1-fy28-icici",
-      "source": "cambodiantimes.com",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "PM Modi joins Trump - hosted G20 dinner after landmark India - US trade deal breakthrough",
-      "url": "http://www.indiagazette.com/news/279504194/pm-modi-joins-trump-hosted-g20-dinner-after-landmark-india-us-trade-deal-breakthrough",
-      "source": "indiagazette.com",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Economists raise Singapore full - year 2026 growth forecast , lower inflation projections after Q3 data",
-      "url": "https://www.businesstimes.com.sg/singapore/economists-raise-singapore-full-year-2026-growth-forecast-lower-inflation-projections-after-q3-data",
-      "source": "businesstimes.com.sg",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Two Northeast Texas Employers Recognized at Annual Texas Workforce Conference",
-      "url": "https://easttexasradio.com/two-northeast-texas-employers-recognized-at-annual-texas-workforce-conference",
-      "source": "easttexasradio.com",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Study recommends increase in Danville utility rates",
-      "url": "https://www.wdbj7.com/2026/12/15/study-recommends-increase-danville-utility-rates",
-      "source": "wdbj7.com",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "New Bedford Leaders Slam Choquette CPA Tax Repeal Motion",
-      "url": "https://wbsm.com/pereira-morad-slam-choquette-cpa-repeal",
-      "source": "wbsm.com",
-      "published": "2026-12-15T04:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "PM differing messages on Ukraine and Iran wars at G20",
-      "url": "https://www.juneesoutherncross.com.au/story/9409136/pms-differing-messages-on-ukraine-and-iran-wars-at-g20",
-      "source": "juneesoutherncross.com.au",
-      "published": "2026-12-15T03:30:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "TCOM INVESTOR ALERT : Trip . com Group Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 29 , 2027 Deadline",
-      "url": "https://www.prnewswire.com/news-releases/tcom-investor-alert-tripcom-group-limited-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-january-29-2027-deadline-302964145.html",
-      "source": "prnewswire.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "NVIDIA ROIC Hits 80 %: Why Its 2027 Growth Story Isnt Over",
-      "url": "https://www.ibtimes.com/nvidia-roic-hits-80-why-its-2027-growth-story-isnt-over-3810829",
-      "source": "ibtimes.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "The Essex Files : Kroger Probe Raises Broader Questions About the Hidden Costs of Offshoring",
-      "url": "https://redstate.com/brad-essex/2026/12/13/the-essex-files-kroger-probe-raises-broader-questions-about-the-hidden-costs-of-offshoring-n2210402",
-      "source": "redstate.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "HMRC confirms Personal Allowance boost to £13 , 830 for  backdating  | Personal Finance | Finance",
-      "url": "https://www.express.co.uk/finance/personalfinance/2273364/hmrc-confirms-taxfree-personal-allowance-boost",
-      "source": "express.co.uk",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Upendra Kushwaha RLM Split : 3 Of 4 MLAs Move EC , Claim Party Name & Symbol",
-      "url": "https://www.outlookindia.com/national/upendra-kushwaha-rlm-split-rebel-mlas-election-commission-party-symbol",
-      "source": "outlookindia.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "December 15 is Suddenly an Exciting Day for Halo Players",
-      "url": "https://gamerant.com/halo-campaign-evolved-firefight-update-december-15-2026",
-      "source": "gamerant.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lego buys all of Legoland , Gardaland , the London Eye and Madame Tussauds",
-      "url": "https://www.thevermilion.com/lego-buys-all-of-legoland-gardaland-the-london-eye-and-madame-tussauds/article_23855",
-      "source": "thevermilion.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "6 Must - Watch Anime Like Sword Art Online With Real Stakes",
-      "url": "https://gamerant.com/anime-like-sword-art-online-real-world-game-stakes",
-      "source": "gamerant.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Value stocks beat growth by widest margin since 2000",
-      "url": "https://www.financial-news.co.uk/value-stocks-beat-growth-by-widest-margin-since-2000",
-      "source": "financial-news.co.uk",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "INVESTOR ALERT : Guggenheim Strategic Opportunities Fund ( GOF ) Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 25 , 2027 Deadline",
-      "url": "https://www.prnewswire.com/news-releases/investor-alert-guggenheim-strategic-opportunities-fund-gof-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-january-25-2027-deadline-302964135.html",
-      "source": "prnewswire.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "India , Canada agree on annual summits , sign pacts for CEPA implementation",
-      "url": "https://www.business-standard.com/economy/news/india-canada-agree-on-annual-summits-sign-pacts-for-cepa-implementation-126121300752_1.html",
-      "source": "business-standard.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Man City appeal hearing starts Monday as verdict timeline revealed",
-      "url": "https://www.thenews.com.pk/latest/1427528-man-city-appeal-hearing-starts-monday-as-verdict-timeline-is-laid-bare",
-      "source": "thenews.com.pk",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Eisenkot announces an Israeli inquiry into Oct . 7 security failures , and other Mideast news",
-      "url": "https://www.whec.com/ap-top-news/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-and-other-mideast-news",
-      "source": "whec.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Serbian rescuers find more bodies after explosives factory blast",
-      "url": "https://www.herefordtimes.com/news/national/26813867.serbian-rescuers-find-bodies-explosives-factory-blast",
-      "source": "herefordtimes.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Tragically predictable  attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims",
-      "url": "https://www.whec.com/ap-top-news/tragically-predictable-attack-at-milwaukee-mosque-caps-a-year-of-trauma-and-triumph-for-us-muslims",
-      "source": "whec.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Last Week At The Sh * t Show – 13Dec26",
-      "url": "https://lobotero.com/2026/12/13/last-week-at-the-sht-show-13dec26",
-      "source": "lobotero.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Estwick proposes fuel price stabilisation fund",
-      "url": "https://barbadostoday.bb/2026/12/13/estwick-proposes-fuel-price-stabilisation-fund",
-      "source": "barbadostoday.bb",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Mexico could face US trade action over manufacturing policies",
-      "url": "http://www.austinglobe.com/news/279500119/mexico-could-face-us-trade-action-over-manufacturing-policies",
-      "source": "austinglobe.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Pelosi : Trump  Will Never Have Anything Great to Describe Himself",
-      "url": "https://www.breitbart.com/clips/2026/12/13/pelosi-trump-will-never-have-anything-great-to-describe-himself",
-      "source": "breitbart.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Mexico could face US trade action over manufacturing policies",
-      "url": "http://www.saltlakecitysun.com/news/279500119/mexico-could-face-us-trade-action-over-manufacturing-policies",
-      "source": "saltlakecitysun.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Diversity for Thee , Not for Me : Notice Anything About LA Mayor - Elect Team ?",
-      "url": "https://redstate.com/bobhoge/2026/12/13/diversity-for-thee-not-for-me-la-mayor-elects-team-raises-eyebrows-n2210428",
-      "source": "redstate.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Dual Republican Victories in Louisiana Officially Bring Midterms to an End",
-      "url": "https://townhall.com/news/frank-camp/2026/12/13/dual-republican-victories-in-louisiana-officially-bring-midterms-to-an-end-n2687989",
-      "source": "townhall.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
-      "url": "https://www.whec.com/ap-top-news/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown",
-      "source": "whec.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Mexico could face US trade action over manufacturing policies",
-      "url": "http://www.dallassun.com/news/279500119/mexico-could-face-us-trade-action-over-manufacturing-policies",
-      "source": "dallassun.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Mexico could face US trade action over manufacturing policies",
-      "url": "http://www.bangladeshsun.com/news/279500119/mexico-could-face-us-trade-action-over-manufacturing-policies",
-      "source": "bangladeshsun.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Gachanga and Sifuna Meet in Bungoma to Advance Opposition Unity Ahead of 2027 Election",
-      "url": "https://kenya-today.com/report-gachanga-and-sifuna-meet-in-bungoma-to-advance-opposition-unity-ahead-of-2027-election-42233",
-      "source": "kenya-today.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Democrats Are Swooning Over Jon Ossoff , Whether He Likes It or Not",
-      "url": "https://redstate.com/wardclark/2026/12/13/democrats-are-swooning-over-jon-ossoff-whether-he-likes-it-or-not-n2210433",
-      "source": "redstate.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "2027 Elections : APC Accuses Atiku Of Attacking Nigeria Image Over Anti - Tinubu Advert Trucks In Miami , ADC Denies Sponsoring Them",
-      "url": "https://www.informationng.com/2026/12/2027-elections-apc-accuses-atiku-of-attacking-nigerias-image-over-anti-tinubu-advert-trucks-in-miami-adc-denies-sponsoring-them.html",
-      "source": "informationng.com",
-      "published": "2026-12-13T16:45:00+00:00",
-      "category": "Politics"
     }
   ]
 }
