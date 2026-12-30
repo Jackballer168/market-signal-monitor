@@ -1,12 +1,361 @@
 {
-  "updated": "2026-12-29T19:59+00:00",
+  "updated": "2026-12-30T06:33+00:00",
   "errors": [
-    "Markets: HTTPError",
     "Business: HTTPError",
     "Politics: HTTPError",
     "Economy: HTTPError"
   ],
   "stories": [
+    {
+      "title": "Kyrgyzstan agriculture overview highlights 2026 growth and investment",
+      "url": "https://www.trend.az/casia/kyrgyzstan/4262699.html",
+      "source": "trend.az",
+      "published": "2026-12-30T06:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Beyond high returns : 4 equity mutual funds that consistently beat their benchmarks",
+      "url": "https://www.moneycontrol.com/news/business/personal-finance/beyond-high-returns-4-equity-mutual-funds-that-consistently-beat-their-benchmarks-14113375.html",
+      "source": "moneycontrol.com",
+      "published": "2026-12-30T06:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Hecla , Pan American , or First Majestic : Which Silver Miner Has the Lowest Costs Heading Into 2027 ?",
+      "url": "https://www.aol.com/articles/hecla-pan-american-first-majestic-040502000.html",
+      "source": "aol.com",
+      "published": "2026-12-30T06:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Why Energy Fuels ( UUUU ) Is Getting Dumped Before New Year",
+      "url": "https://www.insidermonkey.com/news/why-energy-fuels-uuuu-is-getting-dumped-before-new-year-1882963",
+      "source": "insidermonkey.com",
+      "published": "2026-12-30T06:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower",
+      "url": "http://www.sitkasentinel.com/stories/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower,196276",
+      "source": "sitkasentinel.com",
+      "published": "2026-12-30T06:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Smallcaps bounce back in 2026 , delivering 19 multibaggers , but 153 stocks remain 20 % below peaks",
+      "url": "https://www.moneycontrol.com/news/business/markets/smallcaps-bounce-back-in-2026-delivering-19-multibaggers-but-153-stocks-remain-20-below-peaks-14113242.html",
+      "source": "moneycontrol.com",
+      "published": "2026-12-30T06:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Post - IPO Selloff Sets Up Opportunity In Space Stocks : Rocket Lab ( RKLB ), Space Exploration Technologies ( NYSE : SPCX ) And ASTS",
+      "url": "https://www.foreignpolicyjournal.com/2026/12/29/post-ipo-selloff-sets-up-opportunity-in-space-stocks-rocket-lab-rklb-space-exploration-technologies-nyse-spcx-and-asts",
+      "source": "foreignpolicyjournal.com",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower",
+      "url": "https://www.clickorlando.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower",
+      "source": "clickorlando.com",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "BlackRock® Canada Announces Final December Cash Distributions for the iShares® ETFs",
+      "url": "https://www.brantfordexpositor.ca/press-releases/globe-newswire/blackrock-canada-announces-final-december-cash-distributions-for-the-ishares-etfs",
+      "source": "brantfordexpositor.ca",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "5 Stocks I Like More Than Nvidia for 2027",
+      "url": "https://www.fool.com/investing/2026/12/30/5-stocks-i-like-more-than-nvidia-for-2027",
+      "source": "fool.com",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Court approves bonds , replat , Meals on Wheels vehicle",
+      "url": "https://cedarnews.net/newstasks/1370214/court-approves-bonds-replat-meals-wheels-vehicle",
+      "source": "cedarnews.net",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower",
+      "url": "http://www.reflector.com/news/national/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/article_2839a0fa-66bc-5ec0-b336-1f913cfe4c1f.html",
+      "source": "reflector.com",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Indian equity markets open higher despite weak global cues",
+      "url": "https://www.prokerala.com/news/articles/a1855166.html",
+      "source": "prokerala.com",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "252 IPOs raise over Rs 1 . 6 lakh crore in first eight months of FY27 : SEBI Chairman",
+      "url": "https://timesofoman.com/article/181009-252-ipos-raise-over-rs-16-lakh-crore-in-first-eight-months-of-fy27-sebi-chairman",
+      "source": "timesofoman.com",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "BlackRock® Canada Announces Final Annual Reinvested Capital Gains Distributions for the iShares® ETFs",
+      "url": "https://www.nugget.ca/press-releases/globe-newswire/blackrock-canada-announces-final-annual-reinvested-capital-gains-distributions-for-the-ishares-etfs",
+      "source": "nugget.ca",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Wednesday Economic Calendar",
+      "url": "https://seekingalpha.com/news/4687126-wednesdays-economic-calendar",
+      "source": "seekingalpha.com",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Seoul stocks sharply down late Wednesday morning on chip losses",
+      "url": "https://www.koreatimes.co.kr/economy/20261230/seoul-stocks-sharply-down-late-wednesday-morning-on-chip-losses",
+      "source": "koreatimes.co.kr",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Sensex , Nifty open higher amid continued FII inflows ; global rate concerns cap gains",
+      "url": "http://www.greekherald.com/news/279532817/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains",
+      "source": "greekherald.com",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Prediction : Down 60 %, This Is What a $10 , 000 Investment in IonQ Could Be Worth by Year - End 2027",
+      "url": "https://www.fool.com/investing/2026/12/29/prediction-down-60-this-is-what-a-usd10-000-investment-in-ionq-could-be-worth-by-year-end-2027",
+      "source": "fool.com",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Hecla , Pan American , or First Majestic : Which Silver Miner Has the Lowest Costs Heading Into 2027 ?",
+      "url": "https://www.fool.com/investing/2026/12/29/hecla-pan-american-or-first-majestic-which-silver-miner-has-the-lowest-costs-heading-into-2027",
+      "source": "fool.com",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "AppLovin vs . Snap : Revenue Trends Provide Key Insights for Investors About These Digital Ad Companies",
+      "url": "https://www.fool.com/coverage/charts/2026/12/30/applovin-vs-snap-revenue-trends-provide-key-insights-for-investors-about-these-digital-ad-companies",
+      "source": "fool.com",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "BlackRock® Canada Announces Final December Cash Distributions for the iShares® ETFs",
+      "url": "https://www.nugget.ca/press-releases/globe-newswire/blackrock-canada-announces-final-december-cash-distributions-for-the-ishares-etfs",
+      "source": "nugget.ca",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "If Part of Your Money Is in Dollars or Crypto , How Do You Budget for Trotro Fares in Cedis ? – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/30/if-part-of-your-money-is-in-dollars-or-crypto-how-do-you-budget-for-trotro-fares-in-cedis-75",
+      "source": "ghanamma.com",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "BlackRock® Canada Announces Final Annual Reinvested Capital Gains Distributions for the iShares® ETFs",
+      "url": "https://www.brantfordexpositor.ca/press-releases/globe-newswire/blackrock-canada-announces-final-annual-reinvested-capital-gains-distributions-for-the-ishares-etfs",
+      "source": "brantfordexpositor.ca",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower",
+      "url": "https://www.clickondetroit.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower",
+      "source": "clickondetroit.com",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Sensex , Nifty open higher amid continued FII inflows ; global rate concerns cap gains",
+      "url": "http://www.asiabulletin.com/news/279532817/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains",
+      "source": "asiabulletin.com",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower",
+      "url": "https://www.winknews.com/news/international/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/article_769c5477-247d-5b0d-a92e-786659c5f597.html",
+      "source": "winknews.com",
+      "published": "2026-12-30T05:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Investors gain N2 . 10 trillion as stock market extends bullish run",
+      "url": "https://www.premiumtimesng.com/business/business-news/935613-investors-gain-n2-10-trillion-as-stock-market-extends-bullish-run.html",
+      "source": "premiumtimesng.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Sensex , Nifty open higher amid continued FII inflows ; global rate concerns cap gains",
+      "url": "http://www.massachusettssun.com/news/279532817/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains",
+      "source": "massachusettssun.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Zerodha warns investors about whatsApp and Telegram stock market scams ; asks users to turn on this WhatsApp setting",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/zerodha-warns-investors-about-whatsapp-and-telegram-stock-market-scams-asks-users-to-turn-on-this-whatsapp-setting/articleshow/137157733.cms",
+      "source": "timesofindia.indiatimes.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Adrian Lee & Partner Global Macro UCITS · The Hedge Fund Journal",
+      "url": "https://thehedgefundjournal.com/adrian-lee-partners-global-macro-ucits-currency",
+      "source": "thehedgefundjournal.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "How forex challenges disrupted businesses",
+      "url": "https://mwnation.com/how-forex-challenges-disrupted-businesses",
+      "source": "mwnation.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+      "url": "http://www.thedailytimes.com/ap/business/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on/article_786fdfda-9b13-5656-a184-54f734e836fd.html",
+      "source": "thedailytimes.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "India crosses 300 GW non - fossil energy capacity in 2026",
+      "url": "https://organiser.org/2026/12/30/435316/bharat/bharat-crosses-300-gw-non-fossil-energy-capacity-milestone-in-2026-renewable-power-capacity-reaches-309-70-gw",
+      "source": "organiser.org",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "If Part of Your Money Is in Dollars or Crypto , How Do You Budget for Trotro Fares in Cedis ? – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/30/if-part-of-your-money-is-in-dollars-or-crypto-how-do-you-budget-for-trotro-fares-in-cedis-72",
+      "source": "ghanamma.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Hong Kong Stock Market May Hand Back Tuesday Gains",
+      "url": "https://www.rttnews.com/3725951/hong-kong-stock-market-may-hand-back-tuesday-s-gains.aspx",
+      "source": "rttnews.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Sensex , Nifty open higher amid continued FII inflows ; global rate concerns cap gains",
+      "url": "https://news.webindia123.com/news/Articles/Business/20261230/4538357.html",
+      "source": "news.webindia123.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Rupee logs steepest weekly fall since September , faces further pressure from oil , dollar demand : UBI",
+      "url": "https://news.webindia123.com/news/Articles/Business/20261230/4538325.html",
+      "source": "news.webindia123.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Landing - Africa News",
+      "url": "https://africa.mongabay.com/",
+      "source": "africa.mongabay.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Stolen Passco wheat cost Pakistan Rs6bn , lawmakers told",
+      "url": "https://www.lhrtimes.com/2026/12/30/hafizabad-passco-wheat-scandal-rs6-billion-loss-fia-33-arrested",
+      "source": "lhrtimes.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Lulu Group : Owners , Stores and How the Retailer Earns",
+      "url": "https://www.theislamicmonthly.com/guides/companies/lulu-group-company-profile",
+      "source": "theislamicmonthly.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Despite its collapsing economy Iran boosts cash and arms to its Iraqi proxy militia – Ya Libnan",
+      "url": "https://yalibnan.com/2026/12/30/despite-its-collapsing-economy-iran-boosts-cash-and-arms-to-its-iraqi-proxy-militia",
+      "source": "yalibnan.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Colombia passes landmark cattle traceability law to combat illegal deforestation",
+      "url": "https://news.mongabay.com/short-article/2026/06/colombia-passes-landmark-cattle-traceability-law-to-combat-illegal-deforestation",
+      "source": "news.mongabay.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Thai Stock Market May Open In The Red On Wednesday",
+      "url": "https://www.rttnews.com/3725949/thai-stock-market-may-open-in-the-red-on-wednesday.aspx",
+      "source": "rttnews.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Lahore to seize underage driver vehicles on New Year Eve",
+      "url": "https://www.lhrtimes.com/2026/12/30/lahore-new-year-eve-traffic-plan-120-checkpoints-underage-drivers",
+      "source": "lhrtimes.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Malaysia Palm Oil Exports : How 2026 Is Ending",
+      "url": "https://www.theislamicmonthly.com/guides/markets/malaysia-palm-oil-exports-december-2026",
+      "source": "theislamicmonthly.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Losing Streak May Continue For Indonesia Stock Market",
+      "url": "https://www.rttnews.com/3725952/losing-streak-may-continue-for-indonesia-stock-market.aspx",
+      "source": "rttnews.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Asian Shares Mixed As Tech Stocks Fall On AI Worries",
+      "url": "https://www.rttnews.com/3725962/asian-shares-mixed-as-tech-stocks-fall-on-ai-worries.aspx",
+      "source": "rttnews.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Criminal probes continue as audit flags $898K in Charlotte - Mecklenburg school consulting fees",
+      "url": "https://www.sanfordherald.com/news/state/criminal-probes-continue-as-audit-flags-898k-in-charlotte-mecklenburg-school-consulting-fees/article_3df0796e-9eca-56a9-b5dd-da3c5f829c5f.html",
+      "source": "sanfordherald.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "JBS and Danantara Venture Clears Australian Review",
+      "url": "https://www.theislamicmonthly.com/guides/halal/jbs-danantara-australia-approval-halal-protein",
+      "source": "theislamicmonthly.com",
+      "published": "2026-12-30T05:00:00+00:00",
+      "category": "Markets"
+    },
     {
       "title": "Tamil Nadu blue economy beyond the boats - News Today",
       "url": "https://newstodaynet.com/2026/12/29/tamil-nadus-blue-economy-beyond-the-boats",
@@ -6656,356 +7005,6 @@
       "source": "artdaily.com",
       "published": "2026-12-19T01:00:00+00:00",
       "category": "Business"
-    },
-    {
-      "title": "City hammers out operating budget",
-      "url": "https://edmontonsun.com/edmonton-news/night-economy-arts-and-public-safety-take-centre-stage-as-edmonton-hammers-out-operating-budget",
-      "source": "edmontonsun.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "EQS - Adhoc : Steyr Motors AG : Information on the ongoing public tender offer by SMOT Acquisition GmbH",
-      "url": "https://www.ots.at/presseaussendung/EQS_20261218_EQS0012/eqs-adhoc-steyr-motors-ag-information-on-the-ongoing-public-tender-offer-by-smot-acquisition-gmbh",
-      "source": "ots.at",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Nike Issues Hiring Freeze , Further Costs Cuts for Fiscal 2027",
-      "url": "https://wwd.com/footwear-news/shoe-industry-news/nike-hiring-freeze-costs-cuts-fiscal-2027-1239506340",
-      "source": "wwd.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "County - Sited $10 Billion Data Center Passes Major ERCOT Hurdle",
-      "url": "https://sanangelolive.com/news/business/2026-12-18/county-sited-10-billion-data-center-passes-major-ercot-hurdle",
-      "source": "sanangelolive.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "J . L . Clark increases planned layoffs at Lancaster plant",
-      "url": "https://lancasteronline.com/news/local/j-l-clark-increases-planned-layoffs-at-lancaster-plant/article_fbb33463-e8fe-463b-bc87-7432f4ade1c8.html",
-      "source": "lancasteronline.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Solid Waste & Recycling News",
-      "url": "https://www.wastedive.com/?page=2&_sp=7c0a71ce-f3d8-4d72-afab-4025bd32faae",
-      "source": "wastedive.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Avengers : Doomsday  star Simu Liu kept in the dark about ending",
-      "url": "https://edmontonsun.com/entertainment/movies/avengers-doomsday-star-simu-liu-kept-in-the-dark-about-ending",
-      "source": "edmontonsun.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "KLIA monitoring operations closely to ensure smoother travel",
-      "url": "https://www.thestar.com.my/news/nation/2026/12/19/klia-monitoring-operations-closely-to-ensure-smoother-travel",
-      "source": "thestar.com.my",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "The Crucible Could Have a Second Life as New Board Takes Over After Sudden Closure",
-      "url": "https://sfist.com/2026/12/18/the-crucible-could-have-a-second-life-as-new-board-takes-over-after-sudden-closure",
-      "source": "sfist.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Doctor , two others sentenced to share 21 years in jail in hard labour over baby - selling syndicate – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/19/doctor-two-others-sentenced-to-share-21-years-in-jail-in-hard-labour-over-baby-selling-syndicate-25",
-      "source": "ghanamma.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro ouster | 100 . 7 MIX - FM | Today Hit Music",
-      "url": "https://mymixfm.com/2026/12/18/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster",
-      "source": "mymixfm.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Soldier convicted of fraud over bets on Maduro ouster | Honolulu Star - Advertiser",
-      "url": "https://www.staradvertiser.com/2026/12/18/breaking-news/soldier-convicted-of-fraud-over-bets-on-maduros-ouster",
-      "source": "staradvertiser.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "U . S . stocks end week on high , Nasdaq jumps 468 points",
-      "url": "http://www.pakistantelegraph.com/news/279512269/u-s-stocks-end-week-on-high-nasdaq-jumps-468-points",
-      "source": "pakistantelegraph.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro ouster | HOT 96 | The Tri State # 1 Hit Music Station",
-      "url": "https://hot96.com/2026/12/18/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster",
-      "source": "hot96.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "TRAFO Center for Contemporarty Art in Szczecin presents Katarzyna G ? rna : You No Longer Have to Turn Off the Light",
-      "url": "https://artdaily.com/news/204212/TRAFO-Center-for-Contemporarty-Art-in-Szczecin-presents-Katarzyna-G-rna--You-No-Longer-Have-to-Turn-Off-the-Light",
-      "source": "artdaily.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Kmart becomes latest victim of ongoing cyberattacks",
-      "url": "https://www.tenterfieldstar.com.au/story/9412155/kmart-becomes-latest-victim-of-ongoing-cyberattacks",
-      "source": "tenterfieldstar.com.au",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "No holiday cheer as costs bite gadget sellers - Economy",
-      "url": "http://www.thejakartapost.com/business/2026/12/19/no-holiday-cheer-as-costs-bite-gadget-sellers",
-      "source": "thejakartapost.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
-      "url": "https://www.taylorvilledailynews.com/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification",
-      "source": "taylorvilledailynews.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
-      "url": "https://hot96.com/2026/12/18/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification",
-      "source": "hot96.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "How Index Spread Betting Works - Novinite . com - Sofia News Agency",
-      "url": "https://www.novinite.com/view_news.php?id=242142",
-      "source": "novinite.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Goldman banker rakes in Pentagon deals creating trouble for his firm",
-      "url": "https://www.mining.com/web/goldman-banker-rakes-in-pentagon-deals-creating-trouble-for-his-firm",
-      "source": "mining.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Texas farmers and ranchers relieved after Congress passes new farm bill",
-      "url": "https://www.ksat.com/news/texas/2026/12/18/texas-farmers-and-ranchers-relieved-after-congress-passes-new-farm-bill",
-      "source": "ksat.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Soldier who bet on Maduro capture is found guilty of wire fraud – NBC10 Philadelphia",
-      "url": "https://www.nbcphiladelphia.com/news/national-international/soldier-polymarket-maduro-capture-verdict/4514890",
-      "source": "nbcphiladelphia.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
-      "url": "https://wiky.com/2026/12/18/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification",
-      "source": "wiky.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Farm bill passes , providing much - needed help to Texas farmers",
-      "url": "https://www.texastribune.org/2026/12/18/texas-farm-bill-approved-congress",
-      "source": "texastribune.org",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
-      "url": "https://mymixfm.com/2026/12/18/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification",
-      "source": "mymixfm.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro ouster | 104 . 1 WIKY",
-      "url": "https://wiky.com/2026/12/18/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster",
-      "source": "wiky.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Kmart becomes latest victim of ongoing cyberattacks",
-      "url": "https://www.gloucesteradvocate.com.au/story/9412155/kmart-becomes-latest-victim-of-ongoing-cyberattacks",
-      "source": "gloucesteradvocate.com.au",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "What A Cradle Cannot Replace",
-      "url": "https://kashmirreader.com/2026/12/19/what-a-cradle-cannot-replace",
-      "source": "kashmirreader.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Stock picks of the week : 5 stocks with consistent score improvement and upside potential of up to 34 % in 1 year , according to analysts",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/5-stocks-with-consistent-score-improvement-and-upside-potential-of-up-to-34-in-1-year-according-to-analysts/articleshow/136866324.cms",
-      "source": "economictimes.indiatimes.com",
-      "published": "2026-12-19T01:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Dell Is Down 49 %. Is It a Buy for 2027 ?",
-      "url": "https://www.fool.com/investing/2026/12/17/dell-is-down-49-is-it-a-buy-for-2027",
-      "source": "fool.com",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Is a Recession Coming in 2027 ? 3 Recession - Resistant Consumer Stocks to Own Either Way .",
-      "url": "https://www.fool.com/investing/2026/12/17/is-a-recession-coming-in-2027-3-recession-resistant-consumer-stocks-to-own-either-way",
-      "source": "fool.com",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "New fishing rules considered as Welsh crab catches plummet",
-      "url": "https://www.cambrian-news.co.uk/news/new-fishing-rules-considered-as-welsh-crab-catches-plummet-981250",
-      "source": "cambrian-news.co.uk",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Data protection pleas as hoarding calls hosed down",
-      "url": "https://www.westernadvocate.com.au/story/9410794/data-protection-pleas-as-hoarding-calls-hosed-down",
-      "source": "westernadvocate.com.au",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Oil nears US$88 as Gulf tanker attacks spread – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/17/oil-nears-us88-as-gulf-tanker-attacks-spread-2",
-      "source": "ghanamma.com",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Data protection pleas as hoarding calls hosed down",
-      "url": "https://www.maitlandmercury.com.au/story/9410794/data-protection-pleas-as-hoarding-calls-hosed-down",
-      "source": "maitlandmercury.com.au",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Global economy enters 2027 increasingly dependent on AI investment , Atradius says",
-      "url": "https://www.intelligencer.ca/press-releases/pr-newswire/global-economy-enters-2027-increasingly-dependent-on-ai-investment-atradius-says",
-      "source": "intelligencer.ca",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Here What I Think of Apple Stock for 2027",
-      "url": "https://www.aol.com/articles/heres-think-apple-stock-2027-090102000.html",
-      "source": "aol.com",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Data protection pleas as hoarding calls hosed down",
-      "url": "https://www.therural.com.au/story/9410794/data-protection-pleas-as-hoarding-calls-hosed-down",
-      "source": "therural.com.au",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Data protection pleas as hoarding calls hosed down",
-      "url": "https://www.oberonreview.com.au/story/9410794/data-protection-pleas-as-hoarding-calls-hosed-down",
-      "source": "oberonreview.com.au",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Nvidia Trades for Less Than 8 Times Forward Earnings While Growing Revenue 103 %. Is It the Bargain of the Decade ?",
-      "url": "https://www.fool.com/investing/2026/12/17/nvidia-trades-for-less-than-10-times-forward-earnings-while-growing-revenue-103-is-it-the-bargain-of-the-decade",
-      "source": "fool.com",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Asian stocks rally as AI trades roar back , central banks loom",
-      "url": "https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom",
-      "source": "thestar.com.my",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Japan Household Financial Assets Hit Record 2 , 522 T . Yen",
-      "url": "https://www.nippon.com/en/articles/-/59100",
-      "source": "nippon.com",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Long - term Insurance Investment Income Falls From N$2 . 5 billion to N$894 million",
-      "url": "https://www.thevillager.com.na/finance/2026/long-term-insurance-investment-income-falls-from-n2-5-billion-to-n894-million",
-      "source": "thevillager.com.na",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "The world oldest gunmaker marks 500 years under the same family",
-      "url": "https://www.aol.com/articles/italy-family-run-beretta-marks-194000000.html",
-      "source": "aol.com",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Thinking of Claiming Social Security in 2027 ? 3 Questions to Ask Yourself First",
-      "url": "https://www.fool.com/retirement/2026/12/17/thinking-of-claiming-social-security-in-2027-3-questions-to-ask-yourself-first",
-      "source": "fool.com",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Inner Ear : The Best Central and Eastern European Music of 2026",
-      "url": "https://thequietus.com/tq-charts/columns-of-the-year/inner-ear-the-best-central-and-eastern-european-music-of-2026",
-      "source": "thequietus.com",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Jakarta deploys cheap food trucks ahead of holidays - Jakarta",
-      "url": "http://www.thejakartapost.com/indonesia/2026/12/17/jakarta-deploys-cheap-food-trucks-ahead-of-holidays",
-      "source": "thejakartapost.com",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Data protection pleas as hoarding calls hosed down",
-      "url": "https://www.armidaleexpress.com.au/story/9410794/data-protection-pleas-as-hoarding-calls-hosed-down",
-      "source": "armidaleexpress.com.au",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Data protection pleas as hoarding calls hosed down",
-      "url": "https://www.standard.net.au/story/9410794/data-protection-pleas-as-hoarding-calls-hosed-down",
-      "source": "standard.net.au",
-      "published": "2026-12-17T10:00:00+00:00",
-      "category": "Markets"
     }
   ]
 }
