@@ -1,12 +1,354 @@
 {
-  "updated": "2026-12-31T19:53+00:00",
+  "updated": "2027-01-01T06:58+00:00",
   "errors": [
-    "Markets: HTTPError",
     "Business: HTTPError",
     "Politics: HTTPError",
     "Economy: HTTPError"
   ],
   "stories": [
+    {
+      "title": "Radio One Rewind : The Biggest Interviews of The Year",
+      "url": "https://mycolumbuspower.com/4910011/radio-one-rewind-the-biggest-interviews-of-the-year",
+      "source": "mycolumbuspower.com",
+      "published": "2027-01-01T06:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "New Year 2027 brings these new Florida laws , including Amendment 3",
+      "url": "https://www.wmnf.org/new-year-2027-brings-these-new-florida-laws-amendment-3",
+      "source": "wmnf.org",
+      "published": "2027-01-01T06:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Indian shares to open lower as Mideast worries push oil above $90",
+      "url": "https://www.thehindubusinessline.com/markets/indian-shares-to-open-lower-as-mideast-worries-push-oil-above-90/article71878886.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2027-01-01T06:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Rupee starts 2027 in the red , falls 44 paise to 93 . 90 as oil surges on Iran tensions",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-starts-2027-in-the-red-falls-44-paise-to-9390-as-oil-surges-on-iran-tensions/article71879018.ece",
+      "source": "thehindubusinessline.com",
+      "published": "2027-01-01T06:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "AI turbulent 2026 : Rogue agents , an intensifying US - China tech race and Nvidia scandal | AP Business",
+      "url": "http://www.greenevillesun.com/business/ap_business/ai-s-turbulent-2026-rogue-agents-an-intensifying-us-china-tech-race-and-nvidia-s/article_28154e9e-50a4-50a4-a908-3084cf3ba033.html",
+      "source": "greenevillesun.com",
+      "published": "2027-01-01T06:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Sensex falls over 450 points , Nifty slips below 25 , 150 in early deals",
+      "url": "https://www.prokerala.com/news/articles/a1855991.html",
+      "source": "prokerala.com",
+      "published": "2027-01-01T06:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Indonesia advances village - driven development under 12 key programs",
+      "url": "https://en.antaranews.com/news/452283/indonesia-advances-village-driven-development-under-12-key-programs",
+      "source": "en.antaranews.com",
+      "published": "2027-01-01T06:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Three moves you can make today to save on your 2026 taxes , according to experts",
+      "url": "https://www.independent.co.uk/us/money/tax-moves-before-2027-irs-taxes-b3110808.html",
+      "source": "independent.co.uk",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Peso record lows , stock slump mark turbulent 2026 - BusinessWorld Online",
+      "url": "http://bworldonline.com/top-stories/2026/12/29/803851/pesos-record-lows-stock-slump-mark-turbulent-2026",
+      "source": "bworldonline.com",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "External Affairs Minister S Jaishankar extends National Day greetings to Cuba amid US - Cuba tensions",
+      "url": "http://www.caribbeanherald.com/news/279536669/external-affairs-minister-s-jaishankar-extends-national-day-greetings-to-cuba-amid-us-cuba-tensions",
+      "source": "caribbeanherald.com",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Some loyal Gucci customers shun brand as company stands by CEO",
+      "url": "https://www.asiaone.com/money/some-loyal-gucci-customers-shun-brand-company-stands-ceo",
+      "source": "asiaone.com",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Steady growth or rough landing ? What City and Wall Street analysts are predicting for 2027",
+      "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+      "source": "theguardian.com",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Sensex falls over 450 points , Nifty slips below 25 , 150 in early deals",
+      "url": "https://ianslive.in/sensex-falls-over-450-points-nifty-slips-below-25150-in-early-deals--20270101094708",
+      "source": "ianslive.in",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "10 Visionary Leaders Who Made a Difference in 2026 and Are Worth Watching in 2027",
+      "url": "http://www.bignewsnetwork.com/news/279536810/10-visionary-leaders-who-made-a-difference-in-2026-and-are-worth-watching-in-2027",
+      "source": "bignewsnetwork.com",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "BSP says inflation likely eased in December - BusinessWorld Online",
+      "url": "http://bworldonline.com/top-stories/2026/12/29/803715/bsp-says-inflation-likely-eased-in-december",
+      "source": "bworldonline.com",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Tanveer stresses timely availability of fertilizers at reasonable prices",
+      "url": "https://www.radio.gov.pk/01-01-2027/tanveer-stresses-timely-availability-of-fertilizers-at-reasonable-prices",
+      "source": "radio.gov.pk",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "10 Visionary Leaders Who Made a Difference in 2026 and Are Worth Watching in 2027",
+      "url": "http://www.calcuttanews.net/news/279536810/10-visionary-leaders-who-made-a-difference-in-2026-and-are-worth-watching-in-2027",
+      "source": "calcuttanews.net",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "External Affairs Minister S Jaishankar extends National Day greetings to Cuba amid US - Cuba tensions",
+      "url": "http://www.nigeriasun.com/news/279536669/external-affairs-minister-s-jaishankar-extends-national-day-greetings-to-cuba-amid-us-cuba-tensions",
+      "source": "nigeriasun.com",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Oil surges 7 % as Trump weighs resuming Iran strikes",
+      "url": "https://www.asiaone.com/money/oil-surges-7-trump-weighs-resuming-iran-strikes",
+      "source": "asiaone.com",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "External Affairs Minister S Jaishankar extends National Day greetings to Cuba amid US - Cuba tensions",
+      "url": "http://www.calcuttanews.net/news/279536669/external-affairs-minister-s-jaishankar-extends-national-day-greetings-to-cuba-amid-us-cuba-tensions",
+      "source": "calcuttanews.net",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "2026 was the year that AI became impossible to ignore – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2027/01/01/2026-was-the-year-that-ai-became-impossible-to-ignore-24",
+      "source": "ghanamma.com",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Airlines seen facing sustained cost pressures in 2027 - BusinessWorld Online",
+      "url": "http://bworldonline.com/corporate/2026/12/29/803767/airlines-seen-facing-sustained-cost-pressures-in-2027",
+      "source": "bworldonline.com",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "ProphetX Referral Code ROTOWIRE : Get $40 Sign Up Bonus from ProphetX",
+      "url": "https://www.rotowire.com/news/prophetx-referral-code-extended-rotowire-gets-40-bonus-today-december-31-155202",
+      "source": "rotowire.com",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "The enchanting , little - known coffee trail through Brazil mountains",
+      "url": "https://www.thetimes.com/travel/destinations/south-america-travel/brazil/brazils-coffee-road-tour-qg2s20l77",
+      "source": "thetimes.com",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "How PSEi member stocks performed December 29 , 2026 - BusinessWorld Online",
+      "url": "http://bworldonline.com/corporate/2026/12/29/803753/how-psei-member-stocks-performed-december-29-2026",
+      "source": "bworldonline.com",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "10 Visionary Leaders Who Made a Difference in 2026 and Are Worth Watching in 2027",
+      "url": "http://www.nigeriasun.com/news/279536810/10-visionary-leaders-who-made-a-difference-in-2026-and-are-worth-watching-in-2027",
+      "source": "nigeriasun.com",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Can Asia pull off another great escape ? - BusinessWorld Online",
+      "url": "http://bworldonline.com/bloomberg/2026/12/28/803617/can-asia-pull-off-another-great-escape",
+      "source": "bworldonline.com",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Ukraine Training Al - Qaeda - Linked Separatist Militants Fighting Russians In Mali",
+      "url": "https://news.antiwar.com/2026/12/31/ukraine-training-al-qaeda-linked-separatist-militants-fighting-russians-in-mali",
+      "source": "news.antiwar.com",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "El Niño damage estimate creeps up to P11 . 15 billion - BusinessWorld Online",
+      "url": "http://bworldonline.com/economy/2026/12/29/803872/el-nino-damage-estimate-creeps-up-to-p11-15-billion",
+      "source": "bworldonline.com",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "SEC audit rules risk low initial benchmarks ICCP president",
+      "url": "http://bworldonline.com/corporate/2026/12/29/803790/sec-audit-rules-risk-low-initial-benchmarks-iccp-president",
+      "source": "bworldonline.com",
+      "published": "2027-01-01T05:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Judge finds Kalshi in contempt for violation of state gambling laws",
+      "url": "https://www.spokesman.com/stories/2026/dec/31/judge-finds-kalshi-in-contempt-for-violation-of-st",
+      "source": "spokesman.com",
+      "published": "2027-01-01T04:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Panama Didnt Buy the Canal for a Dollar ; Here What Actually Happened .",
+      "url": "https://newsroompanama.com/2026/12/31/panama-didnt-buy-the-canal-for-a-dollar-heres-what-actually-happened",
+      "source": "newsroompanama.com",
+      "published": "2027-01-01T04:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Ideas & Opinions George Rebane : The growing pie and the wealth gap : Rebutting a confused progressive",
+      "url": "https://www.theunion.com/news/community/ideas-opinions-george-rebane-the-growing-pie-and-the-wealth-gap-rebutting-a-confused-progressive/article_d3965080-cbc3-4ee2-a60e-cf7207ff04e9.html",
+      "source": "theunion.com",
+      "published": "2027-01-01T04:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Tata Trusts sends RBI response on draft NBFC rules seeking nod for new trustee additions",
+      "url": "https://www.businesstoday.in/latest/corporate/story/tata-trusts-sends-rbi-response-on-draft-nbfc-rules-seeking-nod-for-new-trustee-additions-576711-2027-01-01",
+      "source": "businesstoday.in",
+      "published": "2027-01-01T04:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Flathead Reservation in Review : July - December 2026",
+      "url": "https://www.charkoosta.com/news/flathead-reservation-in-review-july-december-2026/article_0654da21-868c-439e-ac64-1706c7d50e82.html",
+      "source": "charkoosta.com",
+      "published": "2027-01-01T04:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "L & T Technology Services share in focus as firm wins inks five year agreement from a global player",
+      "url": "https://www.businesstoday.in/markets/stocks/story/lt-technology-services-share-in-focus-as-firm-wins-inks-five-year-agreement-from-a-global-player-576718-2027-01-01",
+      "source": "businesstoday.in",
+      "published": "2027-01-01T04:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "2026 was the year that AI became impossible to ignore – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2027/01/01/2026-was-the-year-that-ai-became-impossible-to-ignore-22",
+      "source": "ghanamma.com",
+      "published": "2027-01-01T04:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Cedi closes 2026 at GH¢12 . 03 to the dollar",
+      "url": "https://www.myjoyonline.com/cedi-closes-2026-at-gh%C2%A212-03-to-the-dollar",
+      "source": "myjoyonline.com",
+      "published": "2027-01-01T04:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Is Walmart Open on New Year Day 2027 ? Costco , Aldi , Banks and Post Offices Are Closed on Jan . 1 [ FULL LIST ]",
+      "url": "https://www.ibtimes.com.au/whats-open-closed-new-years-day-2027-1882580",
+      "source": "ibtimes.com.au",
+      "published": "2027-01-01T04:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Markets slides , oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+      "url": "https://www.journalgazette.net/business/markets-slides-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent/article_bb0661f8-f5ff-5a51-9b0c-eb265cac67a1.html",
+      "source": "journalgazette.net",
+      "published": "2027-01-01T04:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "2026 was the year that AI became impossible to ignore – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2027/01/01/2026-was-the-year-that-ai-became-impossible-to-ignore-21",
+      "source": "ghanamma.com",
+      "published": "2027-01-01T04:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Coffee prices rebound as Brazil dry weather fuels supply concerns",
+      "url": "https://vietnamnet.vn/en/coffee-prices-rebound-as-brazil-s-dry-weather-fuels-supply-concerns-2590370.html",
+      "source": "vietnamnet.vn",
+      "published": "2027-01-01T04:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Vietnam 2026 budget revenue hits $120 . 8 billion , nearly 24 % above target",
+      "url": "https://vietnamnet.vn/en/vietnam-s-2026-budget-revenue-hits-120-8-billion-nearly-24-above-target-2590413.html",
+      "source": "vietnamnet.vn",
+      "published": "2027-01-01T04:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Vietnam seeks to measure the true value of culture beyond GDP",
+      "url": "https://vietnamnet.vn/en/vietnam-seeks-to-measure-the-true-value-of-culture-beyond-gdp-2590367.html",
+      "source": "vietnamnet.vn",
+      "published": "2027-01-01T04:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Cedi closes 2026 at GH¢12 . 03 to the dollar – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2027/01/01/cedi-closes-2026-at-gh%C2%A212-03-to-the-dollar-2",
+      "source": "ghanamma.com",
+      "published": "2027-01-01T04:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Indian Shares Look Headed For Weak Start",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/indian-shares-look-headed-for-weak-start-1036857884",
+      "source": "finanzen.ch",
+      "published": "2027-01-01T04:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever ?",
+      "url": "https://www.fool.com/investing/2026/12/31/should-you-sell-the-semiconductor-etf-after-one-of-its-worst-quarters-ever?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-01T03:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "3 Key Takeaways Investors Should Know About Iron Mountain Stock",
+      "url": "https://www.fool.com/earnings/takeaways/2026/12/31/3-key-takeaways-investors-should-know-about-iron-mountain-stock?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-01T03:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Indian Shares Look Headed For Weak Start",
+      "url": "https://www.rttnews.com/story.aspx?Id=3726363",
+      "source": "rttnews.com",
+      "published": "2027-01-01T03:45:00+00:00",
+      "category": "Markets"
+    },
     {
       "title": "Fed officials see further rate hikes , warn larger increases possible if inflation persists",
       "url": "http://www.arabherald.com/news/279534890/fed-officials-see-further-rate-hikes-warn-larger-increases-possible-if-inflation-persists",
@@ -6663,349 +7005,6 @@
       "source": "ghanamma.com",
       "published": "2026-12-20T17:45:00+00:00",
       "category": "Politics"
-    },
-    {
-      "title": "DougCo State of the County doesnt mention contested board changes",
-      "url": "https://www.westword.com/news/dougco-state-of-county-no-mention-3-to-5-board-changes-40976169",
-      "source": "westword.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "MAR - A - LAGO PREVIEW : Rubio Signals Warm Ties Ahead Of Trump First Summit With Prime Minister Eisenkot – The Yeshiva World",
-      "url": "https://www.theyeshivaworld.com/news/israel-news/2639262/mar-a-lago-preview-rubio-signals-warm-ties-ahead-of-trumps-first-summit-with-prime-minister-eisenkot.html",
-      "source": "theyeshivaworld.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Meet the grandmother living out of a 400 - ft  granny pod  to save money and help with child care",
-      "url": "https://fortune.com/article/meet-the-grandmother-living-out-of-a-400-ft-granny-pod-to-save-money-and-help-with-child-care-its-become-an-american-economic-necessity",
-      "source": "fortune.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Fewer offers , lower pay , longer bonds : Tech campus hiring falls up to 50 % at Indian colleges amid AI shift",
-      "url": "https://www.livemint.com/education/fewer-offers-lower-pay-longer-bonds-tech-campus-hiring-falls-up-to-50-at-indian-colleges-amid-ai-shift-11797780590371.html",
-      "source": "livemint.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Duffuor Foundation supports 2 , 560 vulnerable people in Sekyere Afram Plains communities – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/20/duffuor-foundation-supports-2560-vulnerable-people-in-sekyere-afram-plains-communities-16",
-      "source": "ghanamma.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Gen Z is not a generation in any way that were used to thinking about it , researchers say",
-      "url": "https://fortune.com/2026/12/20/gen-z-not-a-generation-electric-twin-muthukrishna-warner-harris-poll-ogilvy",
-      "source": "fortune.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Why many Americans plan to skip holiday travel this year",
-      "url": "https://greatbendpost.com/posts/75abe16d-16ab-4f67-ae30-b04d9aa29608",
-      "source": "greatbendpost.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "US Senate fails to vote on Trump EEOC pick",
-      "url": "https://www.933thedrive.com/2026/12/20/us-senate-fails-to-vote-on-trumps-eeoc-pick",
-      "source": "933thedrive.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Delhi to create 123 - post GST executive cadre to tackle tax evasion and revenue loss : Details here",
-      "url": "https://www.livemint.com/news/india/delhi-to-create-123-post-gst-executive-cadre-to-tackle-tax-evasion-and-revenue-loss-details-here-11797774758386.html",
-      "source": "livemint.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Levi & Korsinsky Reminds Shareholders of a Lead Plaintiff Deadline ...",
-      "url": "https://www.pr-inside.com/levi-korsinsky-reminds-shareholders-of-a-lead-plaintiff-deadline-r5255507.htm",
-      "source": "pr-inside.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Growing at 7 . 9 % is not good enough : Niranjan Hiranandani makes a case for inclusive growth",
-      "url": "https://www.businesstoday.in/latest/economy/story/growing-at-7-9-is-not-good-enough-niranjan-hiranandani-makes-a-case-for-inclusive-growth-574582-2026-12-20",
-      "source": "businesstoday.in",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Ownly to pass delivery costs to customers while keeping restaurant commissions at zero : Rapido co - founder",
-      "url": "https://www.livemint.com/companies/news/ownly-to-pass-delivery-costs-to-customers-while-keeping-restaurant-commissions-at-zero-rapido-cofounder-11797780828621.html",
-      "source": "livemint.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Avengers : Doomsday  Leads Biggest Box Office Weekend Ever With $975 Million Global Opening",
-      "url": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening",
-      "source": "thewrap.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Ashok Khemka on Tukaram Mundhe tenure :  Political support  key to officers taking on powerful people",
-      "url": "https://www.livemint.com/news/india/ashok-khemka-on-tukaram-mundhe-s-tenure-political-support-key-to-officers-taking-on-powerful-people-11797784415107.html",
-      "source": "livemint.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Government raises ₹60 , 262 cr through disinvestment in 2026 , highest in 8 years ; IDBI Bank sale emerges as biggest deal",
-      "url": "https://www.livemint.com/companies/news/government-raises-rs-60-262-cr-through-disinvestment-in-2026-highest-in-8-years-idbi-bank-sale-emerges-as-biggest-deal-11797775436175.html",
-      "source": "livemint.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "High Cost Of Credit , Collateral Demands Choking Women - Led Businesses Egbesola",
-      "url": "https://leadership.ng/high-cost-of-credit-collateral-demands-choking-women-led-businesses-egbesola",
-      "source": "leadership.ng",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Vedanta Anil Agarwal plans ₹1 lakh crore investment in Bihar , pitches for state own IPL team",
-      "url": "https://www.livemint.com/companies/news/vedanta-plans-rs-1-lakh-crore-investment-in-bihar-eyes-manufacturing-facility-and-critical-mineral-reserves-11797778553636.html",
-      "source": "livemint.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Why polls matter , what the statistics mean , and how political actors can use them to change electoral outcomes – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/20/why-polls-matter-what-the-statistics-mean-and-how-political-actors-can-use-them-to-change-electoral-outcomes-4",
-      "source": "ghanamma.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "I made $7 . 50 an hour at Kmart . Now I charge $750 as a psychotherapist . I felt ashamed of both",
-      "url": "https://fortune.com/2026/12/20/kmart-cashier-psychotherapist-750-session-shame-pay-worth",
-      "source": "fortune.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "100 - year - old Sheikhpura Kothi gets Haryana farm stay licence : Why foreign tourists flock to this Hansi mansion",
-      "url": "https://www.livemint.com/news/india/100yearold-sheikhpura-kothi-gets-haryana-farm-stay-licence-why-foreign-tourists-flock-to-this-hansi-mansion-11797784532210.html",
-      "source": "livemint.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Brutal job market hits Black women hardest , with long - term unemployment soaring",
-      "url": "https://www.wboc.com/news/national/brutal-job-market-hits-black-women-hardest-with-long-term-unemployment-soaring/article_1fc1cfc4-da5e-504a-80f8-d96b1b0b6346.html",
-      "source": "wboc.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Brutal job market hits Black women hardest , with long - term unemployment soaring",
-      "url": "https://www.wral.com/news/ap/52e96-brutal-job-market-hits-black-women-hardest-with-long-term-unemployment-soaring",
-      "source": "wral.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Senate to probe how Trump took US to war in Iran",
-      "url": "https://www.westhawaiitoday.com/2026/12/20/nation-world-news/senate-to-probe-how-trump-took-us-to-war-in-iran",
-      "source": "westhawaiitoday.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Job discrimination forcing PwDs onto streets to beg – GFD – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/20/job-discrimination-forcing-pwds-onto-streets-to-beg-gfd-8",
-      "source": "ghanamma.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Cayman News Service - Cayman Islands Headline News - 20 / 12 / 2026",
-      "url": "https://caymannewsservice.com/2026/12/20",
-      "source": "caymannewsservice.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Ghana political economy at the midpoint : Macroeconomic healing meets the street - level test – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/20/ghanas-political-economy-at-the-midpoint-macroeconomic-healing-meets-the-street-level-test-125",
-      "source": "ghanamma.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Who is MA Siddique ? Meet IAS officer with AIR 2 in UPSC , set to become Tamil Nadu Chief Secretary",
-      "url": "https://www.livemint.com/news/india/who-is-ma-siddique-meet-ias-officer-with-air-2-in-upsc-set-to-become-tamil-nadu-chief-secretary-11797779114035.html",
-      "source": "livemint.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Drum - Tidbit - Post Courier",
-      "url": "https://www.postcourier.com.pg/drum21-12-26",
-      "source": "postcourier.com.pg",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Supreme Court ruling on Kalshi sports betting likely to come in June",
-      "url": "https://fortune.com/2026/12/20/kalshi-supreme-court",
-      "source": "fortune.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "For job - seeking Black women , difficult market prolongs unemployment",
-      "url": "https://www.wsbradio.com/news/business/brutal-job-market/DM5XG5B4OQYMJGX7YAGOZS2UUI",
-      "source": "wsbradio.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Financial Services Lead CP Issuance As Corporate Bond Yields Climb To 21 . 50 %",
-      "url": "https://leadership.ng/financial-services-lead-cp-issuance-as-corporate-bond-yields-climb-to-21-50",
-      "source": "leadership.ng",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "5 investments you dont really need",
-      "url": "https://www.coloradohometownweekly.com/2026/12/20/investments-not-needed",
-      "source": "coloradohometownweekly.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "No holiday from hacks as cyber attacks hobble retailers",
-      "url": "https://www.portnews.com.au/story/9412567/no-holiday-from-hacks-as-cyber-attacks-hobble-retailers",
-      "source": "portnews.com.au",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "No holiday from hacks as cyber attacks hobble retailers",
-      "url": "https://www.armidaleexpress.com.au/story/9412567/no-holiday-from-hacks-as-cyber-attacks-hobble-retailers",
-      "source": "armidaleexpress.com.au",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "No holiday from hacks as cyber attacks hobble retailers",
-      "url": "https://www.areanews.com.au/story/9412567/no-holiday-from-hacks-as-cyber-attacks-hobble-retailers",
-      "source": "areanews.com.au",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Top 3 stocks to buy on Mon , Dec 21 : Stock market expert recommends Poly Medicure , ACI and Union Bank shares - Targets",
-      "url": "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-on-mon-dec-21-stock-market-expert-recommends-poly-medicure-aci-and-union-bank-shares-targets-11797774921706.html",
-      "source": "livemint.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "5 investments you dont really need",
-      "url": "https://www.dailypress.com/2026/12/20/investments-not-needed",
-      "source": "dailypress.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "The New York Times hardcover bestseller list , week ended Dec . 5",
-      "url": "https://www.dailypress.com/2026/12/20/the-new-york-times-hardcover-bestseller-list-week-ended-dec-5",
-      "source": "dailypress.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "No holiday from hacks as cyber attacks hobble retailers",
-      "url": "https://www.katherinetimes.com.au/story/9412567/no-holiday-from-hacks-as-cyber-attacks-hobble-retailers",
-      "source": "katherinetimes.com.au",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Why gold clams could change how we enjoy Rotorua lakes – Editorial",
-      "url": "https://www.nzherald.co.nz/nz/why-gold-clams-could-change-how-we-enjoy-rotorua-lakes-editorial/premium/6QUVSITUCZCQFNXPOZZ5CFEPI4",
-      "source": "nzherald.co.nz",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "OpenAI faces tougher lending terms amid growing financial concerns : Report",
-      "url": "https://aa.com.tr/en/artificial-intelligence/openai-faces-tougher-lending-terms-amid-growing-financial-concerns-report/4165327",
-      "source": "aa.com.tr",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Chinese assets becoming a must - have for global investors , says HKEX CEO",
-      "url": "http://www.chinanationalnews.com/news/279515032/chinese-assets-becoming-a-must-have-for-global-investors-says-hkex-ceo",
-      "source": "chinanationalnews.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "No holiday from hacks as cyber attacks hobble retailers",
-      "url": "https://www.southernhighlandnews.com.au/story/9412567/no-holiday-from-hacks-as-cyber-attacks-hobble-retailers",
-      "source": "southernhighlandnews.com.au",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "SEBI board may scrap additional FPI disclosures , halve SME IPO entry size",
-      "url": "https://www.thehindubusinessline.com/markets/sebi-board-may-scrap-additional-fpi-disclosures-halve-sme-ipo-entry-size/article71838348.ece",
-      "source": "thehindubusinessline.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "High - frequency traders drive trading surge in new 10 - year benchmark bond",
-      "url": "https://www.thehindubusinessline.com/markets/high-frequency-traders-drive-trading-surge-in-new-10-year-benchmark-bond/article71830334.ece",
-      "source": "thehindubusinessline.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Punjab polls : Cong promises free power , Rs 2 , 100 for women",
-      "url": "https://www.rediff.com/news/report/punjab-polls-cong-promises-free-power-rs-2100-for-women/20261220.htm",
-      "source": "rediff.com",
-      "published": "2026-12-20T12:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "4 major DWP State Pension changes in 2027 and what they mean for you - full list",
-      "url": "https://www.somersetlive.co.uk/news/uk-world-news/4-major-dwp-state-pension-11286798",
-      "source": "somersetlive.co.uk",
-      "published": "2026-12-20T12:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "MKP condemns NERSA 2027 / 28 electricity tariff hikes",
-      "url": "https://www.politicsweb.co.za/news/mkp-condemns-nersas-2027-28-electricity-tariff-hikes",
-      "source": "politicsweb.co.za",
-      "published": "2026-12-20T12:15:00+00:00",
-      "category": "Economy"
-    },
-    {
-      "title": "Giving experience true value : Ageism against working women",
-      "url": "https://bworldonline.com/economy/2026/12/20/802412/giving-experience-true-value-ageism-against-working-women",
-      "source": "bworldonline.com",
-      "published": "2026-12-20T12:15:00+00:00",
-      "category": "Economy"
     }
   ]
 }
