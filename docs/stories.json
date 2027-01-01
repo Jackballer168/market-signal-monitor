@@ -1,11 +1,570 @@
 {
-  "updated": "2027-01-01T06:58+00:00",
+  "updated": "2027-01-01T19:54+00:00",
   "errors": [
-    "Business: HTTPError",
     "Politics: HTTPError",
     "Economy: HTTPError"
   ],
   "stories": [
+    {
+      "title": "Why Arqit Quantum Stock Surged 21 % This Week",
+      "url": "https://www.fool.com/coverage/market-movers/2027/01/01/why-arqit-quantum-stock-surged-21-this-week",
+      "source": "fool.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "OGRA issues fresh decision on petrol and diesel prices",
+      "url": "https://arynews.tv/ogra-issues-fresh-decision-on-petrol-and-diesel-prices",
+      "source": "arynews.tv",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Luv FM Family Party in the Park renews family bonds in 2027 in style",
+      "url": "https://www.myjoyonline.com/luv-fm-family-party-in-the-park-renews-family-bonds-in-2027-in-style",
+      "source": "myjoyonline.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Tesla Is About to Do Something It Hasnt Done in 3 Years . Is the Stock a Buy ?",
+      "url": "https://www.fool.com/investing/2027/01/01/tesla-is-about-to-do-something-it-hasn-t-done-in-3-years-is-the-stock-a-buy",
+      "source": "fool.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Oracle vs . Alphabet : Which Is the Better AI Cloud Stock to Own for the Next 3 Years ?",
+      "url": "https://www.fool.com/investing/2027/01/01/oracle-vs-alphabet-which-is-the-better-ai-cloud-stock-to-own-for-the-next-3-years",
+      "source": "fool.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "DC Anantnag visits Pahalgam , reviews restoration of Services , Winter Preparedness",
+      "url": "https://scoopnews.in/dc-anantnag-visits-pahalgam-reviews-restoration-services-winter-preparedness",
+      "source": "scoopnews.in",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "What open and closed on New Year Day ?",
+      "url": "https://www.wbng.com/2027/01/01/whats-open-closed-new-years-day-most-retailers-open-hours-may-change",
+      "source": "wbng.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Inflation fears push up Treasury yields",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2027/01/02/2003870473",
+      "source": "taipeitimes.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Around Maui , Hawaii , humpback whales transform shallow winter waters into a giant courtship arena and nursery , and January 2027 should open the season when visitors may see breaching adults and mothers with calves",
+      "url": "https://www.ecoportal.net/en/maui-humpback-whales-winter-nursery/48135",
+      "source": "ecoportal.net",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Uranium Fell From $136 a Pound to $18 After Its Last Boom . Here What Happened to Cameco Shareholders .",
+      "url": "https://www.fool.com/investing/2027/01/01/uranium-fell-from-136-a-pound-to-18-after-its-last-boom-heres-what-happened-to-cameco-shareholders",
+      "source": "fool.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "UnitedHealth Stock First Up Year Since 2022 Ends in a Florida Breakup",
+      "url": "https://www.aol.com/articles/unitedhealth-stock-first-since-2022-190220000.html",
+      "source": "aol.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "120th Congress To Convene Sunday | News Talk 99 . 5 WRNO",
+      "url": "https://wrno.iheart.com/content/2027-01-01-120th-congress-to-convene-sunday",
+      "source": "wrno.iheart.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "JK CM conducts review meeting to take stock of rescue & relief efforts in avalanche - hit areas of Tulail , Gurez",
+      "url": "https://scoopnews.in/jk-cm-conducts-review-meeting-take-stock-rescue-relief-efforts-avalanche-hit",
+      "source": "scoopnews.in",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "This Vital Resource Could Be the Next Great Investment",
+      "url": "https://www.aol.com/articles/vital-could-next-great-investment-183501000.html",
+      "source": "aol.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Billionaire Chris Hohn Has $4 . 9 Billion Invested in These 2 Railroad Stocks , More Than His Entire Google Stake",
+      "url": "https://www.aol.com/articles/billionaire-chris-hohn-4-9-182701000.html",
+      "source": "aol.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "ChatGPT Predicts XRP Price if Its ETF Assets Double in 2027",
+      "url": "https://www.aol.com/articles/chatgpt-predicts-xrp-price-etf-185245000.html",
+      "source": "aol.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Luv FM Family Party in the Park renews family bonds in 2027 in style – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2027/01/01/luv-fm-family-party-in-the-park-renews-family-bonds-in-2027-in-style-2",
+      "source": "ghanamma.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Murugan criticises TVK - led government over administrative failures , accuses it of wasting taxpayer money",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/murugan-criticises-tvk-led-government-over-governance-issues-accuses-it-of-wasting-taxpayers-money/article71880278.ece",
+      "source": "thehindu.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Why $4 , 800 in Extra ACA Subsidies Can Erase a Tax Refund",
+      "url": "https://www.aol.com/articles/why-4-800-extra-aca-183024000.html",
+      "source": "aol.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "India forex reserves rise by USD 1 . 56 billion to USD 702 . 43 billion : RBI",
+      "url": "http://www.indiagazette.com/news/279537347/india-forex-reserves-rise-by-usd-156-billion-to-usd-70243-billion-rbi",
+      "source": "indiagazette.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Trump GOP faces social security showdown as crisis looms",
+      "url": "https://www.alternet.org/msn-uk/social-security-2678915523",
+      "source": "alternet.org",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "The Best Growth Stocks to Buy in 2027 With $1 , 000",
+      "url": "https://www.fool.com/investing/2027/01/01/the-best-growth-stocks-to-buy-in-2027-with-usd1-000",
+      "source": "fool.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Worried That the Market Is Overvalued ? History Says This Is the Smartest Long - Term Move .",
+      "url": "https://www.fool.com/investing/2027/01/01/worried-that-the-market-is-overvalued-history-says-this-is-the-smartest-long-term-move",
+      "source": "fool.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Another year , another weird economy . Let unpack – Pottsville Republican Herald",
+      "url": "https://www.republicanherald.com/2027/01/01/another-year-another-weird-economy-lets-unpack",
+      "source": "republicanherald.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "The HOA Dues Were Only $25 a Month . Then the Retired Teacher in Arizona Planned a Garden and a Dog Fence , and She Says the HOA Asked for $4 , 000 in Fees",
+      "url": "https://www.aol.com/articles/hoa-dues-were-only-25-184637000.html",
+      "source": "aol.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "AppLovin vs . Reddit : A Look at Which Growth Stock Is a Better Buy for 2027",
+      "url": "https://www.fool.com/coverage/better-buy/2027/01/01/applovin-vs-reddit-a-look-at-which-growth-stock-is-a-better-buy-for-2027",
+      "source": "fool.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "3 Quantum Computing Stocks That Could Help Make You a Fortune",
+      "url": "https://www.fool.com/investing/2027/01/01/3-quantum-computing-stocks-that-could-help-make-you-a-fortune",
+      "source": "fool.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Is SpaceX Stock a Buy Below $160 ? | The Motley Fool",
+      "url": "https://www.fool.com/investing/2027/01/01/is-spacex-stock-a-buy-below-160",
+      "source": "fool.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "This Vital Resource Could Be the Next Great Investment",
+      "url": "https://www.fool.com/investing/2027/01/01/this-vital-resource-could-be-the-next-great-investment",
+      "source": "fool.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "120th Congress To Convene Sunday | News Radio 830 KHVH",
+      "url": "https://khvhradio.iheart.com/content/2027-01-01-120th-congress-to-convene-sunday",
+      "source": "khvhradio.iheart.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "120th Congress To Convene Sunday | News Radio 1470",
+      "url": "https://newsradio1470.iheart.com/content/2027-01-01-120th-congress-to-convene-sunday",
+      "source": "newsradio1470.iheart.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "How to Invest in Rare Earths in 2027 : 3 Stocks to Know",
+      "url": "https://www.fool.com/investing/2027/01/01/how-to-invest-in-rare-earths-in-2027-3-stocks-to-know",
+      "source": "fool.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "120th Congress To Convene Sunday | Talk Radio 105 . 9",
+      "url": "https://talkradio1059.iheart.com/content/2027-01-01-120th-congress-to-convene-sunday",
+      "source": "talkradio1059.iheart.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "If a Recession Is Coming in 2027 , History Says There a Silver Lining for Patient Investors",
+      "url": "https://www.fool.com/investing/2027/01/01/if-a-recession-is-coming-in-2027-history-says-theres-a-silver-lining-for-patient-investors",
+      "source": "fool.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Stellar Price Prediction for January 2027",
+      "url": "https://www.aol.com/articles/stellar-price-prediction-january-2027-182434000.html",
+      "source": "aol.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Is Now the  Right Time  to Invest in the S & P 500 ? Here Are 3 Questions to Find Out .",
+      "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out",
+      "source": "fool.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "The Worst - Performing  Magnificent Seven  Stock of 2026 Could Be the List Best in 2027",
+      "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027",
+      "source": "fool.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "3 Reasons to Buy Viking Therapeutics Before 2027 -- and 1 Reason to Wait",
+      "url": "https://www.fool.com/investing/2027/01/01/3-reasons-to-buy-viking-therapeutics-before-2027-and-1-reason-to-wait",
+      "source": "fool.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Another year , another weird economy . Let unpack – Akron News - Reporter",
+      "url": "https://www.akronnewsreporter.com/2027/01/01/another-year-another-weird-economy-lets-unpack",
+      "source": "akronnewsreporter.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Here How Much to Put Into These 4 High - Yield Financial Stocks to Collect $1 , 000 a Month in 2027",
+      "url": "https://www.fool.com/investing/2027/01/01/heres-how-much-to-put-into-these-4-high-yield-financial-stocks-to-collect-1000-a-month-in-2027",
+      "source": "fool.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Saudi Arabia sets $67bn borrowing plan for 2027 amid economic pressures",
+      "url": "https://middle-east-online.com/en/saudi-arabia-sets-67bn-borrowing-plan-2027-amid-economic-pressures",
+      "source": "middle-east-online.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Uranium Fell From $136 a Pound to $18 After Its Last Boom . Here What Happened to Cameco Shareholders .",
+      "url": "https://www.aol.com/articles/uranium-fell-136-pound-18-190501000.html",
+      "source": "aol.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Britain Warren Buffett , Chris Hohn , Holds Just 12 Stocks in The Children Investment Fund . Here Are the Most Interesting Ones .",
+      "url": "https://www.fool.com/investing/2027/01/01/britains-warren-buffett-chris-hohn-holds-just-12-stocks-in-the-childrens-investment-fund-here-are-the-most-interesting-ones",
+      "source": "fool.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "How to Invest in Rare Earths in 2027 : 3 Stocks to Know",
+      "url": "https://www.aol.com/articles/invest-rare-earths-2027-3-190501000.html",
+      "source": "aol.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "120th Congress To Convene Sunday | News Radio 1400 WRAK",
+      "url": "https://wrak.iheart.com/content/2027-01-01-120th-congress-to-convene-sunday",
+      "source": "wrak.iheart.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "SYK Shareholder Alert : February 22 , 2027 Lead Plaintiff Deadline in ...",
+      "url": "https://www.pr-inside.com/syk-shareholder-alert-february-22-2027-lead-plaintiff-deadline-in-r5259221.htm",
+      "source": "pr-inside.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "New Year : Egungbohun calls for youth inclusion , unity , backs Tinubu , Adeola mandates – The Sun Nigeria",
+      "url": "https://thesun.ng/new-year-egungbohun-calls-for-youth-inclusion-unity-backs-tinubu-adeolas-mandates",
+      "source": "thesun.ng",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Bigger social security checks , higher Medicare costs and new tax rules : What 2027 changes mean for Charlotte families",
+      "url": "https://www.aol.com/articles/bigger-social-security-checks-higher-175618000.html",
+      "source": "aol.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "TCOM Shareholder Alert : Trip . com Group Limited Securities Class Action ...",
+      "url": "https://www.pr-inside.com/tcom-shareholder-alert-trip-com-group-limited-securities-class-action-r5259219.htm",
+      "source": "pr-inside.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "What Mark Cuban Said About Social Security Should Have Retirees Paying Attention",
+      "url": "https://www.aol.com/articles/mark-cuban-said-social-security-180500000.html",
+      "source": "aol.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Astronomers finally cracked the mystery of Webb strangest early - universe objects , and the answer was hiding in plain sight for billions of years",
+      "url": "https://www.ecoportal.net/en/webb-little-red-dots-globular-clusters/51257",
+      "source": "ecoportal.net",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Rob Cros five - year ban , wedding for £999 and devastating split from darts star wife",
+      "url": "https://www.aol.co.uk/articles/rob-cross-five-ban-wedding-190000000.html",
+      "source": "aol.co.uk",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "INOD UPCOMING DEADLINE : Levi & Korsinsky Alerts Innodata Inc . Stockholders ...",
+      "url": "https://www.pr-inside.com/inod-upcoming-deadline-levi-korsinsky-alerts-innodata-inc-stockholders-r5259224.htm",
+      "source": "pr-inside.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Securities Lawsuit Alert : Arbor Realty Trust , Inc . ( ABR ) - Contact ...",
+      "url": "https://www.pr-inside.com/securities-lawsuit-alert-arbor-realty-trust-inc-abr-contact-r5259233.htm",
+      "source": "pr-inside.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Plateau killings : Army brokers peace between Berom , Fulani",
+      "url": "https://dailytrust.com/plateau-killings-army-brokers-peace-between-berom-fulani",
+      "source": "dailytrust.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "SRXH LAWSUIT ALERT : Levi & Korsinsky Notifies SRX Global Inc . f / k / a ...",
+      "url": "https://www.pr-inside.com/srxh-lawsuit-alert-levi-korsinsky-notifies-srx-global-inc-fka-r5259236.htm",
+      "source": "pr-inside.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Plane Crash : Gov Lawal commiserates with XEjet over of crew members – Daily Trust",
+      "url": "https://dailytrust.com/plane-crash-gov-lawal-commiserates-with-xejet-over-of-crew-members",
+      "source": "dailytrust.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "2027 :  Our People Are Behind You , Southern Kaduna Monarch Assures Uba Sani – Daily Trust",
+      "url": "https://dailytrust.com/2027-our-people-are-behind-you-southern-kaduna-monarch-assures-uba-sani",
+      "source": "dailytrust.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Horse racing : Here are the best of 2026 in America and California",
+      "url": "https://www.sgvtribune.com/2026/12/31/horse-racing-here-are-the-best-of-2026-in-america-and-california",
+      "source": "sgvtribune.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "ACF engages Tinubu , Atiku over North , invites other candidates – Daily Trust",
+      "url": "https://dailytrust.com/acf-engages-tinubu-atiku-over-north-invites-other-candidates",
+      "source": "dailytrust.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "India spending  31K cr to boost underground assets along border – The Navhind Times",
+      "url": "https://navhindtimes.in/national-news/india-spending-31k-cr-to-boost-underground-assets-along-borders",
+      "source": "navhindtimes.in",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "DWP confirms Universal Credit increase - new 2027 rates",
+      "url": "https://www.newsandstar.co.uk/news/26859701.dwp-confirms-universal-credit-increase---new-2027-rates",
+      "source": "newsandstar.co.uk",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Levi & Korsinsky Reminds ServiceNow , Inc . Investors of The Pending ...",
+      "url": "https://www.pr-inside.com/levi-korsinsky-reminds-servicenow-inc-investors-of-the-pending-r5259235.htm",
+      "source": "pr-inside.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Clemency : Uba Sani Has Freed Over 600 Prisoners In Three Years Commissioner – Daily Trust",
+      "url": "https://dailytrust.com/clemency-uba-sani-has-freed-over-600-prisoners-in-three-years-commissioner",
+      "source": "dailytrust.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "LEN Shareholder Alert : Lennar Corporation Securities Class Action Lawsuit ...",
+      "url": "https://www.pr-inside.com/len-shareholder-alert-lennar-corporation-securities-class-action-lawsuit-r5259213.htm",
+      "source": "pr-inside.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "AADX Shareholder Alert : February 22 , 2027 Lead Plaintiff Deadline in ...",
+      "url": "https://www.pr-inside.com/aadx-shareholder-alert-february-22-2027-lead-plaintiff-deadline-in-r5259222.htm",
+      "source": "pr-inside.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Kelley Drye Merger : Boutique Chair Now Listed as Partner",
+      "url": "https://www.jdjournal.com/2027/01/01/kelley-drye-merger-lewis-baach",
+      "source": "jdjournal.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "What attorneys should ask when their law firm announces a merger",
+      "url": "https://www.jdjournal.com/2027/01/01/what-attorneys-should-ask-when-their-law-firm-announces-a-merger",
+      "source": "jdjournal.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "MNTN DEADLINE : Levi & Korsinsky Reminds MNTN , Inc . Investors of Upcoming ...",
+      "url": "https://www.pr-inside.com/mntn-deadline-levi-korsinsky-reminds-mntn-inc-investors-of-upcoming-r5259210.htm",
+      "source": "pr-inside.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Rob Cros huge ban , unpaid tax bill and heartbreaking split from wife",
+      "url": "https://www.aol.co.uk/articles/rob-cross-huge-ban-unpaid-190000000.html",
+      "source": "aol.co.uk",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "App Growth Marketer Ar . Bhavesh Panse on Hiring Top Growth Talent in San Francisco",
+      "url": "http://www.indiagazette.com/news/279537362/app-growth-marketer-arbhavesh-panse-on-hiring-top-growth-talent-in-san-francisco",
+      "source": "indiagazette.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "INOD Shareholder Alert : Innodata Inc . Securities Class Action Lawsuit ...",
+      "url": "https://www.pr-inside.com/inod-shareholder-alert-innodata-inc-securities-class-action-lawsuit-r5259220.htm",
+      "source": "pr-inside.com",
+      "published": "2027-01-01T19:30:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "New N . B . SPCA boss says keeping pets safe starts with helping their humans",
+      "url": "https://www.cbc.ca/news/canada/new-brunswick/new-nb-spca-wendy-macdermott-9.7478421",
+      "source": "cbc.ca",
+      "published": "2027-01-01T19:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Trump attack on Cuba : Why his high - stakes gamble has consequences for us all",
+      "url": "https://www.brisbanetimes.com.au/world/north-america/why-trump-s-high-stakes-gamble-on-cuba-has-consequences-for-us-all-20270102-p61p7v.html",
+      "source": "brisbanetimes.com.au",
+      "published": "2027-01-01T19:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "New Year Resolution : Save Your Money By Spending It All On Horses",
+      "url": "https://chronofhorse.com/en/article/new-years-resolution-save-your-money-by-spending-it-all-on-horses",
+      "source": "chronofhorse.com",
+      "published": "2027-01-01T19:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Another year , another weird economy . Let unpack – Marin Independent Journal",
+      "url": "https://www.marinij.com/2027/01/01/another-year-another-weird-economy-lets-unpack",
+      "source": "marinij.com",
+      "published": "2027-01-01T19:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Beyond the Iron Age : Australia miners place their next big bet",
+      "url": "https://www.brisbanetimes.com.au/business/companies/beyond-the-iron-age-australia-s-miners-place-their-next-big-bet-20270102-p61nhp.html",
+      "source": "brisbanetimes.com.au",
+      "published": "2027-01-01T19:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "EQS - PVR : AIXTRON SE : Release according to Article 40 , Section 1 of the WpHG [ the German Securities Trading Act ] with the objective of Europe - wide distribution",
+      "url": "https://www.finanznachrichten.de/nachrichten-2027-01/70501597-eqs-pvr-aixtron-se-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-dist-023.htm",
+      "source": "finanznachrichten.de",
+      "published": "2027-01-01T19:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "Mo Abudu  Secret Lives of Baba Segi Wive grosses N1bn at box office in 30 days - Latest News In Nigeria , Nigeria News Today , Your Online Nigerian Newspaper",
+      "url": "https://www.nigerianeye.com/2027/01/mo-abudus-secret-lives-of-baba-segis.html",
+      "source": "nigerianeye.com",
+      "published": "2027-01-01T19:15:00+00:00",
+      "category": "Business"
+    },
+    {
+      "title": "EQS - PVR : AIXTRON SE : Release according to Article 40 , Section 1 of the WpHG [ the German Securities Trading Act ] with the objective of Europe - wide distribution",
+      "url": "https://www.finanznachrichten.de/nachrichten-2027-01/70501589-eqs-pvr-aixtron-se-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-dist-023.htm",
+      "source": "finanznachrichten.de",
+      "published": "2027-01-01T19:15:00+00:00",
+      "category": "Business"
+    },
     {
       "title": "Radio One Rewind : The Biggest Interviews of The Year",
       "url": "https://mycolumbuspower.com/4910011/radio-one-rewind-the-biggest-interviews-of-the-year",
@@ -6445,566 +7004,6 @@
       "source": "pr-inside.com",
       "published": "2026-12-21T23:15:00+00:00",
       "category": "Business"
-    },
-    {
-      "title": "Commentary : How is 2026 like 1929 ? Check worker share of the economy",
-      "url": "https://www.citizensvoice.com/2026/12/21/commentary-how-is-2026-like-1929-check-workers-share-of-the-economy",
-      "source": "citizensvoice.com",
-      "published": "2026-12-21T23:15:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Maddd Equities Secures $61M Refi for South Bronx School Facility",
-      "url": "https://commercialobserver.com/2026/12/maddd-equities-61m-refi-20-bruckner-boulevard",
-      "source": "commercialobserver.com",
-      "published": "2026-12-21T23:15:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lions Bay Resource Attempted Acquisition of the Barbrook Mine Has Failed , as Highlighted by Recent Developments",
-      "url": "https://www.owensoundsuntimes.com/press-releases/newsfile/lions-bay-resources-attempted-acquisition-of-the-barbrook-mine-has-failed-as-highlighted-by-recent-developments",
-      "source": "owensoundsuntimes.com",
-      "published": "2026-12-21T23:15:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "2026 : The images that stayed with us",
-      "url": "https://www.kcbx.org/npr-top-news/2026-12-21/2026-the-images-that-stayed-with-us",
-      "source": "kcbx.org",
-      "published": "2026-12-21T23:15:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Strait of Hormuz disruptions leave developing economies facing higher costs and slower growth in 2027",
-      "url": "https://www.hellenicshippingnews.com/strait-of-hormuz-disruptions-leave-developing-economies-facing-higher-costs-and-slower-growth-in-2027",
-      "source": "hellenicshippingnews.com",
-      "published": "2026-12-21T23:15:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "US stocks extend their rebound , but AI chip export restrictions weigh on semiconductor shares",
-      "url": "https://investinglive.com/stocks/us-stocks-extend-their-rebound-but-ai-chip-export-restrictions-weigh-on-semiconductor-shares",
-      "source": "investinglive.com",
-      "published": "2026-12-21T23:15:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lions Bay Resource Attempted Acquisition of the Barbrook Mine Has Failed , as Highlighted by Recent Developments",
-      "url": "https://www.elliotlakestandard.ca/press-releases/newsfile/lions-bay-resources-attempted-acquisition-of-the-barbrook-mine-has-failed-as-highlighted-by-recent-developments",
-      "source": "elliotlakestandard.ca",
-      "published": "2026-12-21T23:15:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Current price of silver as of Monday , Dec . 21 , 2026",
-      "url": "https://fortune.com/article/current-price-of-silver-12-21-2026",
-      "source": "fortune.com",
-      "published": "2026-12-21T13:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
-      "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
-      "source": "cnbc.com",
-      "published": "2026-12-21T13:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "GOP - led Congress tackles its last priorities . And , Israel protests turn violent",
-      "url": "https://www.wglt.org/2026-12-21/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
-      "source": "wglt.org",
-      "published": "2026-12-21T13:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Bitcoin Slips Below $46K After $902M in Weekly ETF Outflows",
-      "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
-      "source": "cointelegraph.com",
-      "published": "2026-12-21T13:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Fortune Tech : What really holding the AI boom back",
-      "url": "https://fortune.com/2026/12/21/whats-really-holding-ai-boom-back",
-      "source": "fortune.com",
-      "published": "2026-12-21T13:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Special forces soldier guilty of betting on Maduro removal",
-      "url": "http://www.heraldglobe.com/news/279513470/special-forces-soldier-guilty-of-betting-on-maduro-removal",
-      "source": "heraldglobe.com",
-      "published": "2026-12-21T13:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Outlook 2027 : Todd Lopez , UBS Global Markets - Traders Magazine",
-      "url": "https://www.tradersmagazine.com/departments/brokerage/outlook-2027-todd-lopez-ubs-global-markets",
-      "source": "tradersmagazine.com",
-      "published": "2026-12-21T13:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "What Restrainers Miss About the United State Position in Asia",
-      "url": "https://foreignpolicy.com/2026/12/21/restrainers-miss-asia-united-states?tpcc=recirc_trending062921",
-      "source": "foreignpolicy.com",
-      "published": "2026-12-21T13:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Krispy Kreme Completes Canada Refranchising , Advancing Capital - Light Growth Strategy",
-      "url": "https://www.nugget.ca/press-releases/business-wire/krispy-kreme-completes-canada-refranchising-advancing-capital-light-growth-strategy",
-      "source": "nugget.ca",
-      "published": "2026-12-21T13:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Meet Daniela Amodei , America Richest SelfMade Woman ; How a Flute Player Built a $2 Trillion Company ?",
-      "url": "https://www.jagranjosh.com/general-knowledge/meet-daniela-amodei-americas-richest-selfmade-woman-how-a-flute-player-built-anthropic-company-check-her-net-worth-biography-1820015081-1",
-      "source": "jagranjosh.com",
-      "published": "2026-12-21T13:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "LabEX Makes Custom Label Selection and Online Ordering Easy for Australian Businesses",
-      "url": "https://www.briefingwire.com/pr/labex-makes-custom-label-selection-and-online-ordering-easy-for-australian-businesses",
-      "source": "briefingwire.com",
-      "published": "2026-12-21T13:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Behind the Scenes With West Paces Racing at Tattersalls",
-      "url": "https://www.bloodhorse.com/horse-racing/articles/296647/behind-the-scenes-with-west-paces-racing-at-tattersalls",
-      "source": "bloodhorse.com",
-      "published": "2026-12-21T13:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Forex Today 21 / 12 : Dollar Holds Near 21 - Month High",
-      "url": "https://www.dailyforex.com/forex-news/2026/12/forex-today-21-december-2026/252982",
-      "source": "dailyforex.com",
-      "published": "2026-12-21T13:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Stocks to buy in 2027 : HDFC Bank , Nestle India among Nirmal Bang top six bets for New Year ; sees up to 36 % upside",
-      "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-buy-in-2027-hdfc-bank-nestle-india-among-nirmal-bang-s-top-six-bets-for-new-year-sees-up-to-36-upside-14108612.html",
-      "source": "moneycontrol.com",
-      "published": "2026-12-21T13:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "GOP - led Congress tackles its last priorities . And , Israel protests turn violent",
-      "url": "https://www.northernpublicradio.org/2026-12-21/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
-      "source": "northernpublicradio.org",
-      "published": "2026-12-21T13:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Imperial Brands suitors sweeten offer for FTSE tobacco giant to £29bn",
-      "url": "https://www.cityam.com/imperial-brands-suitors-sweeten-offer-for-ftse-tobacco-giant",
-      "source": "cityam.com",
-      "published": "2026-12-21T13:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Chinese assets becoming a must - have for global investors , says HKEX CEO",
-      "url": "https://www.globaltimes.cn/page/202612/1376609.shtml",
-      "source": "globaltimes.cn",
-      "published": "2026-12-21T06:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Rupee recent rebound could give international travellers a Rs 25 , 000 breather",
-      "url": "https://economictimes.indiatimes.com/nri/invest/rupees-recent-rebound-could-give-international-travellers-a-rs-25000-breather/articleshow/136911676.cms",
-      "source": "economictimes.indiatimes.com",
-      "published": "2026-12-21T06:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Retail flow moderation can trigger market volatility : Sandip Bansal",
-      "url": "https://www.business-standard.com/markets/news/retail-flow-moderation-can-trigger-market-volatility-sandip-bansal-ask-investment-managers-126122100161_1.html",
-      "source": "business-standard.com",
-      "published": "2026-12-21T06:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "£70 hot chocolate maker that helps with  café - style finish  is £15 with deal",
-      "url": "https://www.birminghammail.co.uk/whats-on/shopping/70-hot-chocolate-maker-helps-35080970",
-      "source": "birminghammail.co.uk",
-      "published": "2026-12-21T06:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Weekly policy watch : Infra output , bank deposits , forex reserves in focus",
-      "url": "https://www.business-standard.com/economy/news/infrastructure-output-bank-deposit-growth-forex-reserves-december-126122100166_1.html",
-      "source": "business-standard.com",
-      "published": "2026-12-21T06:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Home Depot Stock in 2030 : The Bull , Base , and Bear Cases",
-      "url": "https://www.aol.com/articles/home-depot-stock-2030-bull-045002000.html",
-      "source": "aol.com",
-      "published": "2026-12-21T06:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Rajiv Jain GQG faces test of conviction after $41 billion exodus",
-      "url": "https://www.business-standard.com/companies/news/rajiv-jain-s-gqg-faces-test-of-conviction-after-41-billion-exodus-126122100114_1.html",
-      "source": "business-standard.com",
-      "published": "2026-12-21T06:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "A rough year for Nifty , a big opportunity in 2027 : 10 bold moves to make money",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/a-rough-year-for-nifty-a-big-opportunity-in-2027-10-bold-moves-to-make-money/articleshow/136911445.cms",
-      "source": "economictimes.indiatimes.com",
-      "published": "2026-12-21T06:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "22 , 080 : The Nasdaq Level Where a Correction Becomes a Bear Market",
-      "url": "https://www.aol.com/articles/22-080-nasdaq-level-where-040501000.html",
-      "source": "aol.com",
-      "published": "2026-12-21T06:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Nelly Blasts AllHipHop Over Byron Donalds Performance",
-      "url": "https://allhiphop.com/news/nelly-allhiphop-byron-donalds-performance",
-      "source": "allhiphop.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "To Those Who Lost , Youre Still Valuable To The Party – Mahama Says … Congratulates Newly Elected Executives – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/20/to-those-who-lost-youre-still-valuable-to-the-party-mahama-says-congratulates-newly-elected-executives-41",
-      "source": "ghanamma.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Trump : Election fraud and foreign interference report submitted , to be  declassified at the appropriate time",
-      "url": "https://www.oann.com/newsroom/trump-election-fraud-and-foreign-interference-report-submitted-to-be-declassified-at-the-appropriate-time",
-      "source": "oann.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Andrew DeMillo : Arkansas has two very different paths to the 2028 White House race",
-      "url": "https://www.magnoliareporter.com/news_and_business/opinion/article_bd8dcd6b-27e3-45e1-ae6a-30125eec3b9a.html",
-      "source": "magnoliareporter.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "No country has succeeded without good export : Montek Singh Ahluwalia welcomes India trade deals",
-      "url": "https://www.businesstoday.in/latest/economy/story/no-country-has-succeeded-without-good-exports-montek-singh-ahluwalia-welcomes-indias-trade-deals-574586-2026-12-20",
-      "source": "businesstoday.in",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "CDD - Ghana finds gaps in political partie audited accounts and wants a financing law – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/20/cdd-ghana-finds-gaps-in-political-parties-audited-accounts-and-wants-a-financing-law-264",
-      "source": "ghanamma.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Growing monetisation of Ghanaian politics weakens democratic institutions – Sarpong – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/20/growing-monetisation-of-ghanaian-politics-weakens-democratic-institutions-sarpong-493",
-      "source": "ghanamma.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Treaty protest to overshadow parliament opening",
-      "url": "https://www.armidaleexpress.com.au/story/9412566/treaty-protest-to-overshadow-parliament-opening",
-      "source": "armidaleexpress.com.au",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Hochul vetoes New York  ghost job bill that would have required hiring timelines",
-      "url": "https://www.fingerlakes1.com/2026/12/20/hochul-vetoes-new-yorks-ghost-jobs-bill-that-would-have-required-hiring-timelines",
-      "source": "fingerlakes1.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "ASCP Applauds Inclusion of Pharmacist Provider Status in Year - End Healthcare Package",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70433057-ascp-applauds-inclusion-of-pharmacist-provider-status-in-year-end-healthcare-package-200.htm",
-      "source": "finanznachrichten.de",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Tories and Reform pressure Government over unauthorised briefings against King",
-      "url": "https://www.leaderlive.co.uk/news/national/26833667.tories-reform-pressure-government-unauthorised-briefings-king",
-      "source": "leaderlive.co.uk",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Sunday Sports Headlines and Scores presented by Barton Community College",
-      "url": "https://greatbendpost.com/posts/336266e1-d1f1-4141-b3c1-532075238cdf",
-      "source": "greatbendpost.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
-      "url": "http://www.dailyadvance.com/news/national/jordan-executes-9-including-3-convicted-in-church-attack-and-other-mideast-news/article_27472910-801d-5663-aa28-a26172755fb4.html",
-      "source": "dailyadvance.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Tories and Reform pressure Government over unauthorised briefings against King",
-      "url": "https://www.dudleynews.co.uk/news/national/26833667.tories-reform-pressure-government-unauthorised-briefings-king",
-      "source": "dudleynews.co.uk",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "French FM urges Israel to withdraw troops from Lebanon , slams settlement expansion",
-      "url": "https://www.al-monitor.com/originals/2026/12/french-fm-urges-israel-withdraw-troops-lebanon-slams-settlement-expansion",
-      "source": "al-monitor.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Divided by Party , United in Suffering : Ghana dilemma of blind partisan loyalty – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/20/divided-by-party-united-in-suffering-ghanas-dilemma-of-blind-partisan-loyalty-468",
-      "source": "ghanamma.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Senate Extends FISA Powers Until June 2027 | NewsRadio 1450 / 1370 WKIP",
-      "url": "https://1450wkip.iheart.com/content/2026-12-20-senate-extends-fisa-powers-until-june-2027",
-      "source": "1450wkip.iheart.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Tel Aviv , Israel protests news : Israel new prime minister Gadi Eisenkot condemns violence during pro - Benjamin Netanyahu protest",
-      "url": "https://abc7ny.com/post/tel-aviv-israel-protests-news-israels-new-prime-minister-gadi-eisenkot-condemns-violence-during-pro-benjamin-netanyahu-protest/20181693",
-      "source": "abc7ny.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "VANCE HECKLED : Security Escorts Protesters Out After They Interrupt His AmericaFest Speech Over Cost Of Living And War With Iran",
-      "url": "https://www.theyeshivaworld.com/news/israel-news/2639172/vance-heckled-security-escorts-protesters-out-after-they-interrupt-his-americafest-speech-over-cost-of-living-and-war-with-iran.html",
-      "source": "theyeshivaworld.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Myles v Bryan immigration battle rages on - Cayman Islands Headline News",
-      "url": "https://caymannewsservice.com/2026/12/myles-v-bryan-immigration-battle-rages-on",
-      "source": "caymannewsservice.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "US military strike kills 4 alleged drug traffickers in Caribbean",
-      "url": "https://aa.com.tr/en/americas/us-military-strike-kills-4-alleged-drug-traffickers-in-caribbean/4165293",
-      "source": "aa.com.tr",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "US spy powers are set for a temporary extension as Congress gives final approval",
-      "url": "https://www.wral.com/news/ap/1f4e0-us-spy-powers-set-for-temporary-extension-as-congress-gives-final-approval",
-      "source": "wral.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Defense bill fails to advance despite a 6 - decade streak of passage in Congress",
-      "url": "http://www.dailyadvance.com/news/national/defense-bill-fails-to-advance-despite-a-6-decade-streak-of-passage-in-congress/article_4d4da70b-5416-521d-9df5-e40639cebeb6.html",
-      "source": "dailyadvance.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "US steps up crackdown on Southeast Asia scam networks , says Americans lost USD 18 . 2 billion",
-      "url": "http://www.chinanationalnews.com/news/279515168/us-steps-up-crackdown-on-southeast-asia-scam-networks-says-americans-lost-usd-182-billion",
-      "source": "chinanationalnews.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "TV Licencing rules say  you cant be sent to prison  - but there a catch",
-      "url": "https://www.stokesentinel.co.uk/news/uk-world-news/tv-licencing-rules-say-you-11287422",
-      "source": "stokesentinel.co.uk",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "NDC congress :  Im not happy about the ostentation , opulence Im witnessing  Haruna Iddrisu on money politics – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/20/ndc-congress-im-not-happy-about-the-ostentation-opulence-im-witnessing-haruna-iddrisu-on-money-politics-4",
-      "source": "ghanamma.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Treaty protest to overshadow parliament opening",
-      "url": "https://www.portnews.com.au/story/9412566/treaty-protest-to-overshadow-parliament-opening",
-      "source": "portnews.com.au",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Tories and Reform pressure Government over unauthorised briefings against King",
-      "url": "https://www.runcornandwidnesworld.co.uk/news/national/26833667.tories-reform-pressure-government-unauthorised-briefings-king",
-      "source": "runcornandwidnesworld.co.uk",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Government Unanimously Approves First Step Toward New Draft Law ; Shkedi Committee Given Two Months To Submit Recommendations",
-      "url": "https://www.theyeshivaworld.com/news/israel-news/2639148/government-unanimously-approves-first-step-toward-new-draft-law-shkedi-committee-given-two-months-to-submit-recommendations.html",
-      "source": "theyeshivaworld.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Treaty protest to overshadow parliament opening",
-      "url": "https://www.katherinetimes.com.au/story/9412566/treaty-protest-to-overshadow-parliament-opening",
-      "source": "katherinetimes.com.au",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Nii Lantey Vanderpuye elected NDC National chairman – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/20/nii-lantey-vanderpuye-elected-ndc-national-chairman-40",
-      "source": "ghanamma.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "NDC Congress : Ewura Adams Karim , Sammy Ayeh elected Deputy Communications Officers – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/20/ndc-congress-ewura-adams-karim-sammy-ayeh-elected-deputy-communications-officers-42",
-      "source": "ghanamma.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "2027 :  Death Penalty For Drug Barons If Elected  Kano ADC Governorship Candidate Vows",
-      "url": "https://leadership.ng/2027-kano-adc-governorship-candidate-vows-death-penalty-for-drug-barons",
-      "source": "leadership.ng",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Tories and Reform pressure Government over unauthorised briefings against King",
-      "url": "https://www.hampshirechronicle.co.uk/news/national/26833667.tories-reform-pressure-government-unauthorised-briefings-king",
-      "source": "hampshirechronicle.co.uk",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "President al - Sharaa issues decree establishing Syria Higher Health Council",
-      "url": "https://sana.sy/en/syria/2370174",
-      "source": "sana.sy",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "We Have A Country To Govern … A Party To Rebuild – Nii Lante Rallies Newly Elected NDC Executives – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/20/we-have-a-country-to-governa-party-to-rebuild-nii-lante-rallies-newly-elected-ndc-executives-41",
-      "source": "ghanamma.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Senate Extends FISA Powers Until June 2027",
-      "url": "https://1440wgig.iheart.com/content/2026-12-20-senate-extends-fisa-powers-until-june-2027",
-      "source": "1440wgig.iheart.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Cuban Diplomat Ousted from Colombia Targets Marco Rubio , Gets Shut Down by Carlos Giménez",
-      "url": "https://www.cubaheadlines.com/articles/348752",
-      "source": "cubaheadlines.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "US senator sees  no indication  Trump interested in invading Cuba",
-      "url": "https://aa.com.tr/en/americas/us-senator-sees-no-indication-trump-interested-in-invading-cuba/4165336",
-      "source": "aa.com.tr",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Defense bill fails to advance in Susan Collin final Senate vote",
-      "url": "https://www.bangordailynews.com/2026/12/20/politics/washington/defense-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress",
-      "source": "bangordailynews.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Nii Lante Vanderpuye Elected New NDC Chairman … Takes Over From Asiedu Nketiah – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/20/nii-lante-vanderpuye-elected-new-ndc-chairman-takes-over-from-asiedu-nketiah-48",
-      "source": "ghanamma.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Tories and Reform pressure Government over unauthorised briefings against King",
-      "url": "https://www.keighleynews.co.uk/news/national/26833667.tories-reform-pressure-government-unauthorised-briefings-king",
-      "source": "keighleynews.co.uk",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Tories and Reform pressure Government over unauthorised briefings against King",
-      "url": "https://www.surreycomet.co.uk/news/national/26833667.tories-reform-pressure-government-unauthorised-briefings-king",
-      "source": "surreycomet.co.uk",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Tories and Reform pressure Government over unauthorised briefings against King",
-      "url": "https://www.edp24.co.uk/news/national/26833667.tories-reform-pressure-government-unauthorised-briefings-king",
-      "source": "edp24.co.uk",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Atiku Says Bloomberg 2027 Projection Explains  Plot  To Remove Him From Ballot",
-      "url": "https://leadership.ng/atiku-says-bloomberg-2027-projection-explains-plot-to-remove-him-from-ballot",
-      "source": "leadership.ng",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Yorba Linda , California father Richard Eyssallenne fights felony charges after 12 - year - old son electric motorcycle crash , wants case against him dismissed",
-      "url": "https://abc7ny.com/story/yorba-linda-california-father-richard-eyssallenne-fights-felony-charges-12-year-old-sons-electric-motorcycle-crash-wants-case-dismissed/20181815",
-      "source": "abc7ny.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Two teenagers arrested over arson attack on police car during anti - govt protests in Israel",
-      "url": "https://www.hindustantimes.com/world-news/two-teenagers-arrested-over-arson-attack-on-police-car-during-anti-govt-protests-in-israel-101797786981708.html",
-      "source": "hindustantimes.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Paris airport sets €1 tax on passengers to cover cost of new express train – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/20/paris-airport-sets-e1-tax-on-passengers-to-cover-cost-of-new-express-train-3",
-      "source": "ghanamma.com",
-      "published": "2026-12-20T17:45:00+00:00",
-      "category": "Politics"
     }
   ]
 }
