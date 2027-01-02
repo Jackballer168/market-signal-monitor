@@ -1,10 +1,361 @@
 {
-  "updated": "2027-01-01T19:54+00:00",
+  "updated": "2027-01-02T06:22+00:00",
   "errors": [
+    "Business: HTTPError",
     "Politics: HTTPError",
     "Economy: HTTPError"
   ],
   "stories": [
+    {
+      "title": "ProphetX Referral Code ROTOWIRE : Get $40 Sign Up Bonus",
+      "url": "https://www.rotowire.com/news/prophetx-referral-code-rotowire-trade-40-get-40-for-january-2027-155453",
+      "source": "rotowire.com",
+      "published": "2027-01-02T06:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Microsoft , Costco , and Micron Have Gone Decades Without a Stock Split . Here the One I Think Goes First .",
+      "url": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first",
+      "source": "fool.com",
+      "published": "2027-01-02T05:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "International Business : Jobs data could provide early jolt for US stocks",
+      "url": "https://www.gdnonline.com:443/Details/1417431/Jobs-data-could-provide-early-jolt-for-US-stocks",
+      "source": "gdnonline.com",
+      "published": "2027-01-02T05:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Bahrain News : Ban on shrimp fishing using outlawed nets  will continue",
+      "url": "https://www.gdnonline.com:443/Details/1417419/Ban-on-shrimp-fishing-using-outlawed-nets-%E2%80%98will-continue%E2%80%99",
+      "source": "gdnonline.com",
+      "published": "2027-01-02T05:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Boeing Stock Fell 27 % in 2026 While Its Backlog Hit a Record . 1 of Those Numbers Is Wrong .",
+      "url": "https://www.fool.com/investing/2027/01/01/boeings-stock-fell-27-in-2026-while-its-backlog-hit-a-record-1-of-those-numbers-is-wrong",
+      "source": "fool.com",
+      "published": "2027-01-02T05:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "This Quantum Computing Stock Could Jump 56 %, According to 1 Wall Street Firm",
+      "url": "https://www.fool.com/investing/2027/01/01/this-quantum-computing-stock-could-jump-56-according-to-1-wall-street-firm",
+      "source": "fool.com",
+      "published": "2027-01-02T05:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Nvidia Is Down 28 % for 2026 . Here What History Says About the Year After a Down Year . ( Hint : It a Smart Time to Buy )",
+      "url": "https://www.aol.com/articles/nvidia-down-28-2026-heres-032002000.html",
+      "source": "aol.com",
+      "published": "2027-01-02T05:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Indonesia 2027 Coal Export Fees : Impact of Danantara DSI",
+      "url": "https://www.indonesia-investments.com/business/business-columns/indonesia-s-new-2027-coal-export-tariffs-how-danantara-s-fees-affect-miners/item10086",
+      "source": "indonesia-investments.com",
+      "published": "2027-01-02T05:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Nvidia Is Down 28 % for 2026 . Here What History Says About the Year After a Down Year . ( Hint : It a Smart Time to Buy )",
+      "url": "https://www.fool.com/investing/2027/01/01/nvidia-is-down-28-for-2026-heres-what-history-says-about-the-year-after-a-down-year",
+      "source": "fool.com",
+      "published": "2027-01-02T05:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Vanguard Growth ETF Finished 2026 Within a Penny of Where It Started . Here Why I Think That Good News for Buyers .",
+      "url": "https://www.fool.com/investing/2027/01/01/vanguard-s-growth-etf-finished-2026-within-a-penny-of-where-it-started-here-s-why-i-think-that-s-good-news-for-buyers",
+      "source": "fool.com",
+      "published": "2027-01-02T05:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Why Police Keep Buying More From Axon | The Motley Fool",
+      "url": "https://www.fool.com/investing/2027/01/01/why-police-keep-buying-more-from-axon",
+      "source": "fool.com",
+      "published": "2027-01-02T05:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Vanguard Growth ETF Finished 2026 Within a Penny of Where It Started . Here Why I Think That Good News for Buyers .",
+      "url": "https://www.aol.com/articles/vanguards-growth-etf-finished-2026-043202000.html",
+      "source": "aol.com",
+      "published": "2027-01-02T05:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Should You Sell Your Stocks When the Market Is Shaky ? Here What 100 Years of History Suggest .",
+      "url": "https://www.fool.com/investing/2027/01/01/should-you-sell-your-stocks-when-the-market-is-shaky-here-s-what-100-years-of-history-suggest",
+      "source": "fool.com",
+      "published": "2027-01-02T05:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Her Late Mother Kept 24 Gold Coins in a Box of Christmas Ornaments After Paying About $7 , 595 for Them in 2002 . Her 66 - Year - Old Daughter Found Them Worth $87 , 282 , and the IRS Counts Her Cost as $80 , 124",
+      "url": "https://www.aol.com/articles/her-mother-kept-24-gold-041900000.html",
+      "source": "aol.com",
+      "published": "2027-01-02T05:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "El Niño Is Peaking : What It Could Do to Rice , Sugar and Food Budgets in 2027",
+      "url": "https://www.latintimes.com/strong-el-nino-food-prices-hunger-risks-2027-603791",
+      "source": "latintimes.com",
+      "published": "2027-01-02T05:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Top bank resets gold price target for 2027",
+      "url": "https://www.aol.com/articles/top-bank-resets-gold-price-003300000.html",
+      "source": "aol.com",
+      "published": "2027-01-02T05:15:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Glaring administrative mess as Gurez area toll rises to 72",
+      "url": "https://www.newindianexpress.com/india/2027/Jan/01/glaring-administrative-mess-as-gurez-area-toll-rises-to-72-2",
+      "source": "newindianexpress.com",
+      "published": "2027-01-02T04:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "The Pacific Highway : The global fight against the cartels",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3405813/the-pacific-highway-part-3",
+      "source": "rnz.co.nz",
+      "published": "2027-01-02T04:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "The Pacific Highway : How international drug syndicates are targeting NZ",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3405340/the-pacific-highway-part-1",
+      "source": "rnz.co.nz",
+      "published": "2027-01-02T04:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Bright Future For Queensland New Sunshine Oyster",
+      "url": "https://www.miragenews.com/bright-future-for-queenslands-new-sunshine-1801416",
+      "source": "miragenews.com",
+      "published": "2027-01-02T04:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Five Canadian blue chip stocks for a volatile 2027",
+      "url": "https://www.wellandtribune.ca/business/here-are-5-canadian-blue-chip-stocks-that-can-weather-trump-tariffs-and-a-volatile-2027/article_3a60ccab-376f-57cc-8abf-fdbbd2275e4e.html",
+      "source": "wellandtribune.ca",
+      "published": "2027-01-02T03:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Five defence stocks to watch ahead of Budget 2027",
+      "url": "https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html",
+      "source": "livemint.com",
+      "published": "2027-01-02T03:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "What world investors fear most in 2027",
+      "url": "https://www.news24.com/business/investing/what-world-investors-fear-most-in-2027-20270102",
+      "source": "news24.com",
+      "published": "2027-01-02T03:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Bitcoin Stalls Below $50 , 000 as Geopolitical Tensions Escalate",
+      "url": "https://www.livemint.com/market/bitcoin-stalls-below-50-000-as-geopolitical-tensions-escalate-11798858351525.html",
+      "source": "livemint.com",
+      "published": "2027-01-02T03:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Gold , silver prices today , 2 January : Check retail rates of 24K , 22K gold , 999 silver in Delhi , Mumbai and Kolkata",
+      "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-2-january-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11798590558238.html",
+      "source": "livemint.com",
+      "published": "2027-01-02T03:45:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Could $5 , 000 in Avalanche or Solana Become $25 , 000 by 2030 ?",
+      "url": "https://247wallst.com/investing/cryptocurrency/2027/01/01/could-5000-in-avalanche-or-solana-become-25000-by-2030",
+      "source": "247wallst.com",
+      "published": "2027-01-02T03:30:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Amprius Raises 2026 Revenue Target to $145 Million",
+      "url": "https://www.fool.com/earnings/takeaways/2027/01/01/amprius-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "3 Key Takeaways Investors Should Know About Steven Madden Stock",
+      "url": "https://www.fool.com/earnings/takeaways/2027/01/01/3-key-takeaways-investors-should-know-about-steven-madden-stock?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Boeing Stock Fell 27 % in 2026 While Its Backlog Hit a Record . 1 of Those Numbers Is Wrong .",
+      "url": "https://www.fool.com/investing/2027/01/01/boeings-stock-fell-27-in-2026-while-its-backlog-hit-a-record-1-of-those-numbers-is-wrong?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Satellogic Posts Record Q3 Revenue of $16 Million",
+      "url": "https://www.fool.com/earnings/takeaways/2027/01/01/satellogic-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Lithium Argentina Holds Costs Under $6 , 000 a Tonne",
+      "url": "https://www.fool.com/earnings/takeaways/2027/01/01/lithium-argentina-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Saylor Reckless Strategy | Daily Reckoning",
+      "url": "http://dailyreckoning.com/post/saylors-reckless-strategy",
+      "source": "dailyreckoning.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Energy Vault Sees 2027 Revenue of $600M - $700M",
+      "url": "https://www.fool.com/earnings/takeaways/2027/01/01/energy-vault-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Viant Links Its Ad Platform to ChatGPT and Claude",
+      "url": "https://www.fool.com/earnings/takeaways/2027/01/01/viant-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "10 Rising Chinese AI Companies to Watch in 2027 : DeepSeek , Moonshot , Unitree Robots and the Chip Challengers",
+      "url": "https://www.ibtimes.com.au/chinese-ai-companies-watch-2027-1882691",
+      "source": "ibtimes.com.au",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Father ( 2027 ) | Father Kannada Movie | Movie Reviews , Showtimes",
+      "url": "https://www.nowrunning.com/movie/32932/father",
+      "source": "nowrunning.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Brilliant Earth Stock : 3 Key Takeaways Investors Should Know About the Jewelry Giant",
+      "url": "https://www.fool.com/earnings/takeaways/2027/01/01/brilliant-earth-stock-3-key-takeaways-investors-should-know-about-the-jewelry-giant?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Inflation Is Running Hot . 3 Ways Retirees Can Protect Their Income in 2027 .",
+      "url": "https://www.fool.com/retirement/2027/01/01/inflation-is-running-hot-3-ways-retirees-can-protect-their-income-in-2027?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "TIM Billing AI Cuts Call Handling Time by 86 %",
+      "url": "https://www.fool.com/earnings/takeaways/2027/01/01/tim-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Aebi Order Backlog Climbs 16 % to $1 . 3 Billion",
+      "url": "https://www.fool.com/earnings/takeaways/2027/01/01/aebi-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "American Integrity Net Income More Than Doubles",
+      "url": "https://www.fool.com/earnings/takeaways/2027/01/01/american-integrity-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "HighPeak Refinancing Would Cut Debt to $650M",
+      "url": "https://www.fool.com/earnings/takeaways/2027/01/01/highpeak-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Intercorp Provisions PEN 185M for El Niño",
+      "url": "https://www.fool.com/earnings/takeaways/2027/01/01/intercorp-financial-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "3 Key Insights Investors Should Know About Cogent Communications Stock",
+      "url": "https://www.fool.com/earnings/takeaways/2027/01/01/3-key-insights-investors-should-know-about-cogent-communications-stock?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Microsoft , Costco , and Micron Have Gone Decades Without a Stock Split . Here the One I Think Goes First .",
+      "url": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Should You Sell Your Stocks When the Market Is Shaky ? Here What 100 Years of History Suggest .",
+      "url": "https://www.fool.com/investing/2027/01/01/should-you-sell-your-stocks-when-the-market-is-shaky-here-s-what-100-years-of-history-suggest?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Want to Make $10 , 000 in Passive Income in 2027 ? Here How Much to Invest in These 4 Ultra - High - Yield Stocks .",
+      "url": "https://www.fool.com/investing/2027/01/01/want-to-make-usd10-000-in-passive-income-in-2027-here-s-how-much-to-invest-in-these-4-ultra-high-yield-stocks?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Why Police Keep Buying More From Axon | The Motley Fool",
+      "url": "https://www.fool.com/investing/2027/01/01/why-police-keep-buying-more-from-axon?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "Bain Capital Specialty Finance Reviews Dividend",
+      "url": "https://www.fool.com/earnings/takeaways/2027/01/01/bain-capital-specialty-finance-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
+    {
+      "title": "This Quantum Computing Stock Could Jump 56 %, According to 1 Wall Street Firm",
+      "url": "https://www.fool.com/investing/2027/01/01/this-quantum-computing-stock-could-jump-56-according-to-1-wall-street-firm?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2027-01-02T03:00:00+00:00",
+      "category": "Markets"
+    },
     {
       "title": "Why Arqit Quantum Stock Surged 21 % This Week",
       "url": "https://www.fool.com/coverage/market-movers/2027/01/01/why-arqit-quantum-stock-surged-21-this-week",
@@ -6654,356 +7005,6 @@
       "source": "aol.com",
       "published": "2026-12-22T18:15:00+00:00",
       "category": "Markets"
-    },
-    {
-      "title": "Nvidia Just Gained $349 Billion in a Single Day . How Much Higher Could the Stock Realistically Go ?",
-      "url": "https://www.fool.com/investing/2026/12/22/nvidia-just-gained-usd349-billion-in-a-single-day-how-much-higher-could-the-stock-realistically-go?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-22T18:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Holiday shoppers step up spending at a surprising pace despite some economic pressures",
-      "url": "https://www.wpsdlocal6.com/news/holiday-shoppers-step-up-spending-at-a-surprising-pace-despite-some-economic-pressures/article_aad9824a-6df4-4afa-ac1a-1d9851f505ec.html",
-      "source": "wpsdlocal6.com",
-      "published": "2026-12-22T18:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Coinbase Global vs . Morningstar : Which Company Is Seeing the Better Revenue Trend ?",
-      "url": "https://www.fool.com/coverage/charts/2026/12/22/coinbase-global-vs-morningstar-which-company-is-seeing-the-better-revenue-trend?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-22T18:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Endava Gives Investors 3 Reasons to Celebrate",
-      "url": "https://www.fool.com/investing/2026/12/22/endava-gives-investors-3-reasons-to-celebrate?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-22T18:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "4 Megacaps Cathie Wood Just Sold , and Why She Might Be Wrong",
-      "url": "https://www.fool.com/investing/2026/12/22/4-megacaps-cathie-wood-just-sold-and-why-she-might-be-wrong?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-22T18:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "10 Next Generation Stocks to Buy According to Hedge Funds",
-      "url": "https://www.insidermonkey.com/news/10-next-generation-stocks-to-buy-according-to-hedge-funds-1880270",
-      "source": "insidermonkey.com",
-      "published": "2026-12-22T18:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Alight : 3 Key Takeaways for Long - Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/22/alight-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-22T18:15:00+00:00",
-      "category": "Markets"
-    },
-    {
-      "title": "Homebuilders should watch these six policy pressure points in 2027",
-      "url": "https://www.housingwire.com/articles/2027-homebuilder-housing-policy-outlook",
-      "source": "housingwire.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Gold vs . the Dollar : The Tug - of - War of the Century",
-      "url": "https://www.wealthdaily.com/gold-vs-the-dollar-the-tug-of-war-of-the-century",
-      "source": "wealthdaily.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Freshworks : 3 Key Takeaways for Long - Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/21/freshworks-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Neostellar Capital : 3 Key Takeaways for Long - Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/21/neostellar-capital-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Most employers want to reskill – but only half have a plan",
-      "url": "https://www.hcamag.com/nz/news/general/most-employers-want-to-reskill-but-only-half-have-a-plan/601780",
-      "source": "hcamag.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Micron Is Moving Beyond Memory Chips Into Custom HBM . Here Why It Matters .",
-      "url": "https://www.fool.com/investing/2026/12/21/micron-moving-beyond-memory-chips-custom-hbm-why-matters?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "FMC Corporation Suspends Quarterly Dividend to Reinforce Liquidity , Reaffirms Fourth - Quarter 2026 Adjusted EBITDA Outlook",
-      "url": "https://www.prnewswire.com/news-releases/fmc-corporation-suspends-quarterly-dividend-to-reinforce-liquidity-reaffirms-fourth-quarter-2026-adjusted-ebitda-outlook-302973183.html",
-      "source": "prnewswire.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Josh Brown Says Insurers Are a Place to Hide When Tech Gets Shaky . Here What MetLife and W . R . Berkley Pay Retirees",
-      "url": "https://www.aol.com/articles/josh-brown-says-insurers-place-220708000.html",
-      "source": "aol.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Stock Market Today , Dec . 21 : Stellantis Rises as It Focuses on Core Business and May Raise U . S . Prices",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-stellantis-rises-as-it-focuses-on-core-business-and-may-raise-u-s-prices?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "2026 : The images that stayed with us",
-      "url": "https://knpr.org/npr/2026-12-21/2026-the-images-that-stayed-with-us",
-      "source": "knpr.org",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "K92 Mining Names Saurabh Handa to Succeed John Lewins as Chair and Promotes Stanley Komunt to Executive Vice President , Government and External Relations",
-      "url": "https://www.timminspress.com/press-releases/globe-newswire/k92-mining-names-saurabh-handa-to-succeed-john-lewins-as-chair-and-promotes-stanley-komunt-to-executive-vice-president-government-and-external-relations",
-      "source": "timminspress.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "U . S . FDA Approves Intravenous ENTYVIO® ( vedolizumab ) as First and Only Gut - Focused Treatment for Pediatric Moderately to Severely Active Ulcerative Colitis and Crohn Disease",
-      "url": "https://www.timminspress.com/press-releases/business-wire/u-s-fda-approves-intravenous-entyvio-vedolizumab-as-first-and-only-gut-focused-treatment-for-pediatric-moderately-to-severely-active-ulcerative-colitis-and-crohns-disease",
-      "source": "timminspress.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "JALC lists its highlights of 2026",
-      "url": "https://www.wsiu.org/community-updates/2026-12-21/jalc-lists-its-highlights-of-2026",
-      "source": "wsiu.org",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Black Hawk helicopters : U . S . approves sale to Canada",
-      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/21/us-approves-sale-of-16-black-hawk-helicopters-to-canada-in-18-billion-package",
-      "source": "bnnbloomberg.ca",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Cathie Wood Is Selling Palantir . Is the AI Stock Still a Buy for 2027 ?",
-      "url": "https://www.fool.com/investing/2026/12/21/cathie-wood-selling-palantir-is-ai-stock-still-buy-2027?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Minneapolis Mayor Vetoes Budget Over Cuts to Police Department Funding",
-      "url": "https://www.officer.com/command-hq/news/55426667/minneapolis-mayor-vetoes-budget-over-cuts-to-police-department-funding",
-      "source": "officer.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Bill Ackman Just Called Stocks  Stupid Cheap . Here Are the Billionaire 3 Biggest Bets",
-      "url": "https://www.fool.com/investing/2026/12/21/bill-ackman-just-called-stocks-stupid-cheap-here-are-the-billionaire-s-3-biggest-bets?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Prediction : Nvidia Stock Will Be Here 1 Year From Now",
-      "url": "https://www.fool.com/investing/2026/12/21/prediction-nvidia-stock-will-be-here-1-year-from-now?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Sprout Social : 3 Key Takeaways for Long - Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/21/sprout-social-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "2026 : The images that stayed with us",
-      "url": "https://www.ktep.org/arts/2026-12-21/2026-the-images-that-stayed-with-us",
-      "source": "ktep.org",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "With Services Growth Slowing , Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades . Will It Pay Off ?",
-      "url": "https://www.fool.com/investing/2026/12/21/with-services-growth-slowing-apple-is-capping-free-siri-ai-usage-to-push-icloud-upgrades-will-it-pay-off?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "2026 : The images that stayed with us",
-      "url": "https://www.wvxu.org/news-from-npr/2026-12-21/2026-the-images-that-stayed-with-us",
-      "source": "wvxu.org",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "K92 Mining Names Saurabh Handa to Succeed John Lewins as Chair and Promotes Stanley Komunt to Executive Vice President , Government and External Relations",
-      "url": "https://edmontonsun.com/press-releases/globe-newswire/k92-mining-names-saurabh-handa-to-succeed-john-lewins-as-chair-and-promotes-stanley-komunt-to-executive-vice-president-government-and-external-relations",
-      "source": "edmontonsun.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Senate Democrat Cantwell raises concerns about proposed US railroad merger",
-      "url": "https://wiky.com/2026/12/21/senate-democrat-cantwell-raises-concerns-about-proposed-us-railroad-merger",
-      "source": "wiky.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "How does Nick Cannon earn his $100 million per year ?",
-      "url": "https://thetab.com/realityshrine/2026/12/21/nick-cannon-says-he-has-to-make-100-million-a-year-and-this-is-how-he-earns-it",
-      "source": "thetab.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Blue & You Foundation opens Arkansas grants up to $250K to boost family financial security",
-      "url": "https://katv.com/news/local/blue-you-foundation-opens-arkansas-grants-up-to-250k-to-boost-family-financial-security-asset-credit-building-financial-assistance-coaching-upskilling-career-coaching",
-      "source": "katv.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "New Santa Barbara trustee arrested on 32 felony charges",
-      "url": "https://nypost.com/2026/12/21/us-news/new-santa-barbara-trustee-arrested-on-32-felony-charges",
-      "source": "nypost.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Australian horror Leviticus among critic best films of 2026 | Gloucester Advocate",
-      "url": "https://www.gloucesteradvocate.com.au/story/9409867/australian-horror-leviticus-among-critics-best-films-of-2026",
-      "source": "gloucesteradvocate.com.au",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Micron Is Moving Beyond Memory Chips Into Custom HBM . Here Why It Matters .",
-      "url": "https://www.aol.com/articles/micron-moving-beyond-memory-chips-220902000.html",
-      "source": "aol.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Tarsus : 3 Key Takeaways for Long - Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/21/tarsus-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Lions Bay Resource Attempted Acquisition of the Barbrook Mine Has Failed , as Highlighted by Recent Developments",
-      "url": "https://www.timminspress.com/press-releases/newsfile/lions-bay-resources-attempted-acquisition-of-the-barbrook-mine-has-failed-as-highlighted-by-recent-developments",
-      "source": "timminspress.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "McLaren confirms £500m investment and it building an SUV",
-      "url": "https://www.evo.co.uk/mclaren/209105/mclaren-confirms-ps500m-investment-and-its-building-an-suv",
-      "source": "evo.co.uk",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "The Pentagon Ban on Chinese Rare - Earth Magnets Starts Jan . 1 . Here the Stock With the Most to Gain -- and It Down About 80 %.",
-      "url": "https://www.fool.com/investing/2026/12/21/the-pentagon-s-ban-on-chinese-rare-earth-magnets-starts-jan-1-here-s-the-stock-with-the-most-to-gain-and-it-s-down-about-80?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "More Than 250 Souls Cast Adrift on Thailand Islands",
-      "url": "https://maritime-executive.com/article/more-than-250-souls-cast-adrift-on-desert-islands",
-      "source": "maritime-executive.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "2026 : The images that stayed with us",
-      "url": "https://www.wkms.org/npr-news/2026-12-21/2026-the-images-that-stayed-with-us",
-      "source": "wkms.org",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "2026 : The images that stayed with us",
-      "url": "https://www.kmuw.org/2026-12-21/2026-the-images-that-stayed-with-us",
-      "source": "kmuw.org",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Why Sandisk Stock Is Still Going Down | The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/21/why-sandisk-stock-is-still-going-down?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "U . S . FDA Approves Intravenous ENTYVIO® ( vedolizumab ) as First and Only Gut - Focused Treatment for Pediatric Moderately to Severely Active Ulcerative Colitis and Crohn Disease",
-      "url": "https://edmontonsun.com/press-releases/business-wire/u-s-fda-approves-intravenous-entyvio-vedolizumab-as-first-and-only-gut-focused-treatment-for-pediatric-moderately-to-severely-active-ulcerative-colitis-and-crohns-disease",
-      "source": "edmontonsun.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "2026 : The images that stayed with us",
-      "url": "https://www.kbia.org/2026-12-21/2026-the-images-that-stayed-with-us",
-      "source": "kbia.org",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Fortune Brands Innovations : 3 Key Takeaways for Long - Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/21/fortune-brands-innovations-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "2026 : The images that stayed with us",
-      "url": "https://www.wkyufm.org/news/2026-12-21/2026-the-images-that-stayed-with-us",
-      "source": "wkyufm.org",
-      "published": "2026-12-21T23:30:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "Largo Physical Vanadium Appoints Alonso Checa Gomez Sanchez as Co - CEO",
-      "url": "https://www.pr-inside.com/largo-physical-vanadium-appoints-alonso-checa-gomez-sanchez-as-co-ceo-r5255913.htm",
-      "source": "pr-inside.com",
-      "published": "2026-12-21T23:15:00+00:00",
-      "category": "Business"
-    },
-    {
-      "title": "ABR Shareholder Alert : Investors With Losses May Seek to Lead The Class ...",
-      "url": "https://www.pr-inside.com/abr-shareholder-alert-investors-with-losses-may-seek-to-lead-the-class-r5255926.htm",
-      "source": "pr-inside.com",
-      "published": "2026-12-21T23:15:00+00:00",
-      "category": "Business"
     }
   ]
 }
